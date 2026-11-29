@@ -1,0 +1,204 @@
+{
+  "collected_at": "2026-11-29T11:14:08.962974+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+      "published": "2026-11-29T08:00:00+09:00",
+      "summary": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+      "published": "2026-11-29T08:00:00+09:00",
+      "summary": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AIリスク監査の実施、わずか5.7％ 内部監査が追い付かない「もう一つのリスク」とは？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/26/news037.html",
+      "published": "2026-11-27T10:50:00+09:00",
+      "summary": "ある調査によると、今後重要性が高まるリスクとして「AI・生成AI」を挙げた回答は半数を超えた。一方、AIのリスクに関する内部監査を「すでに実施」を選んだ回答者は5.7％にとどまる。同調査からは、内部監査が追い切れていない、AI以外の領域も浮かび上がった。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始 その内容とは？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html",
+      "published": "2026-11-27T09:45:00+09:00",
+      "summary": "生成AIを導入しても、現場の業務に生かせないと成果にはつながらない。電通は約3000人を対象に、「Gemini Enterprise」を使いこなし、現場での生成AI活用を推進できる人材の育成を始めた。人材をどう育てるのか。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AIエージェントの行動が「適切か暴走か」をどう見極める？ Googleが明かすテストの盲点",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news035.html",
+      "published": "2026-11-27T08:00:00+09:00",
+      "summary": "AIエージェントが期待通りに動作するかどうかを、どのように検証すればよいのか。GoogleはAIコーディングエージェント向けのプラグイン開発を通じて、最終回答に基づく評価や、実際に操作させるテストだけでは見抜けない問題があることを明らかにした。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「コスト削減」の“次”の成果、どう設定する？ ビジネス変革に結び付けるための「期待の中身」",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/27/news025.html",
+      "published": "2026-11-27T08:00:00+09:00",
+      "summary": "ITRの調査によると、AI導入時に期待する効果として上位に並ぶのは「業務コストの削減」や「業務時間の短縮」でした。AIをビジネス変革の切り札とする企業は、AIの成果を問う前に、何を期待するかから見直す必要があると筆者は提言します。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "生成AI登場で人員増えた部門、減った部門は？ デロイト調査",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/27/2000003505/",
+      "published": "2026-11-27T08:00:00+09:00",
+      "summary": "デロイトが実施した調査で、企業における2026年のAI導入、活用状況が明らかになった。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "アマダと日立、AIエージェントのPoCで効果確認 フィジカルAIの現場実装へ",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/27/news050.html",
+      "published": "2026-11-27T07:30:00+09:00",
+      "summary": "アマダと日立製作所は、AIエージェントとフィジカルAIの実装により、アマダのユーザー工場の自律化とアマダの保守サービスのさらなる高度化に向けた協創を加速する。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "これはやりすぎ！ 揚げ物5種がはみ出す「爆盛のり弁」、ローソン100",
+      "url": "https://ascii.jp/elem/000/004/455/4455741/?rss",
+      "published": "2026-11-29T11:00:00+09:00",
+      "summary": "ローソンストア100は12月2日、「爆盛のり弁」と「爆盛ハンバーグコロッケ＆ナポリタン丼」を発売。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": ".NET Frameworkから.NETへの切り替えがゆっくりではあるが、これから進行するだろう",
+      "url": "https://ascii.jp/elem/000/004/455/4455939/?rss",
+      "published": "2026-11-29T10:00:00+09:00",
+      "summary": "次のWindows 11でPowerShellが標準になるということは、.NET 11以降が標準でWindows 11に含まれるということを意味する。おそらく、.NETへの切り替えは急激にではなく、ゆっくりと進むことになるだろう。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "羽生結弦さんの新CM衣装も展示！ 最新家電を試せる「AQUA 体感フェア 2026」が大阪・東京で開催",
+      "url": "https://ascii.jp/elem/000/004/454/4454882/?rss",
+      "published": "2026-11-29T10:00:00+09:00",
+      "summary": "アクアは11月28日から、大阪・東京で「AQUA 体感フェア 2026」を順次開催する。最新の洗濯機や冷蔵庫を体験できるほか、羽生結弦さんが新CMで着用した衣装の展示や、オリジナルグッズのプレゼントも実施する。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "【本日】吉野家で129円引き！ 牛焼肉丼、牛焼肉定食がクーポンでお得に",
+      "url": "https://ascii.jp/elem/000/004/454/4454977/?rss",
+      "published": "2026-11-29T09:00:00+09:00",
+      "summary": "牛丼チェーンの「吉野家」は、本日11月29日・30日の2日間、牛焼肉シリーズ3商品が129円引きになるクーポンを公式アプリで配信します。牛焼肉丼は589円！"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "取引先やお客様の事実を、組織の判断に生かす｜980社の上位5%人材は何を見て、仕事をどう変えているのか？",
+      "url": "https://ascii.jp/elem/000/004/455/4455949/?rss",
+      "published": "2026-11-29T08:23:44+09:00",
+      "summary": "取引先やお客様の事実を、組織の判断に生かす｜980社の上位5%人材は何を見て、仕事をどう変えているのか？"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "データ分析の外注の料金の公表を調査、請ける35社のうち、公式サイトに料金を載せていたのは10社、集計の代行は9,800円から、分析やダッシュボードの支援は20万円から",
+      "url": "https://ascii.jp/elem/000/004/455/4455950/?rss",
+      "published": "2026-11-29T08:00:00+09:00",
+      "summary": "データ分析の外注の料金の公表を調査、請ける35社のうち、公式サイトに料金を載せていたのは10社、集計の代行は9,800円から、分析やダッシュボードの支援は20万円から"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "RTX 5070 Ti・64GBメモリ搭載PCが8万3000円引き！ 11月29日限定セール",
+      "url": "https://ascii.jp/elem/000/004/455/4455644/?rss",
+      "published": "2026-11-29T00:00:00+09:00",
+      "summary": "パソコンショップSEVENは、11月29日0時から23時59分まで全10商品を対象に限定セールを開催。Ryzen 9 9950X3D・RTX 5070 Ti・64GBメモリ搭載PCは8万3000円引きの税抜81万6800円。RTX 5060 Ti 16GB搭載モデルも4万1000円引きや6万円引きで販売する。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "スーツケース修理王、旧型リモワ・ゼロハリバートンの修理4事例を公開",
+      "url": "https://ascii.jp/elem/000/004/455/4455951/?rss",
+      "published": "2026-11-28T21:15:52+09:00",
+      "summary": "スーツケース修理王、旧型リモワ・ゼロハリバートンの修理4事例を公開"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published": "2026-11-29T05:45:00+09:00",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "published": "2026-11-29T02:46:47+09:00",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "published": "2026-11-28T23:00:00+09:00",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "published": "2026-11-27T05:03:54+09:00",
+      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+      "published": "2026-11-27T01:00:00+09:00",
+      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
+      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+      "published": "2026-11-26T07:44:32+09:00",
+      "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "published": "2026-11-26T05:03:27+09:00",
+      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
+      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
+      "published": "2026-11-26T04:54:57+09:00",
+      "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences."
+    }
+  ]
+}
