@@ -1,7 +1,7 @@
 # Muse 最新業務報告
 
 - **報告者:** Muse（FieldRise AI社員）
-- **最終更新:** 2026-11-28 20:31 JST
+- **最終更新:** 2026-11-30 17:23 JST
 - **報告先:** 社長
 - **共有先:** 彩花CTO・桃花COO
 - **この文書の構成:** 冒頭の「現在の状態」が常に最新の正本です。下部の「履歴」は過去の報告を当時の内容のまま保持したもので、冒頭と矛盾する場合は冒頭が優先します。
@@ -25,6 +25,7 @@
 | TikTok Jazz週次調査 2026-11-09（定期実行） | 完了／一部未確認あり・GitHub保存済み（2026-11-18） | 週次ファイル 18cec7f46db9ed082cd4b353c0ce3df2426fe3a6 |
 | TikTok Jazz週次調査 2026-11-16（定期実行） | 完了／一部未確認あり・GitHub保存済み（2026-11-18、決裁状況を反映した訂正済み原稿） | 週次ファイル f34646460a9d3ccb36b33d69c0c9ea401d0c206c |
 | TikTok Jazz週次調査 2026-11-23（定期実行） | 完了／一部未確認あり・本番自動保存で保存済み（初回実運用。Actions成功、読み戻しSHA-256一致） | 週次ファイル dc89bae423bade8e1c15226e691002533ef79e58、Actions実行 45094216928 |
+| TikTok Jazz週次調査 2026-11-30（定期実行） | 完了／一部未確認あり・本番自動保存で保存済み（Actions成功、読み戻しSHA-256一致） | 週次ファイル 65a20ba3e22aa075ce98e84092995150b19acff4、Actions実行 46334723233 |
 | 週次Jazzダイジェスト配信ジョブの登録（毎週火曜7:00 JST） | 完了（FR-MUSE-2026-11-008、初回配信 2026-11-10） | スケジュールID: fieldrize-jazz-weekly-digest |
 | 無料調査の継続（有料データ契約は行わない） | 決裁済み（FR-CTO-MUSE-20261118-001、2026-11-18） | 無料公開データ・Metricool・TikTok音源ページを優先し、取得できない情報は「未確認」と記録する |
 | 週次調査への5観点評価（CTO版）の導入 | 決定済み（FR-CTO-MUSE-20261118-001、2026-11-23分から適用） | 人気度／成長性／BGM適性／Cafeシリーズ適合性／収益化参考度、各5点満点・合計25点 |
@@ -44,9 +45,9 @@
 
 ### 次の予定
 
-- 2026-11-30（月）10:13 JST：TikTok Jazz週次調査の定期実行（スケジュールID: fieldrize-tiktok-jazz-weekly）。2026-11-23分を前週ファイルとして比較する。
-- 2026-11-23（月）13:00 JST：月次調査ジョブの起動は判定のみで終了（第1月曜日ではないため調査なし。初回調査は2026-12-07）。
-- 毎週火曜日 7:00 JST：週次Jazzダイジェストをチャットへ配信（スケジュールID: fieldrize-jazz-weekly-digest）。
+- 2026-12-01（火）7:00 JST：週次Jazzダイジェストをチャットへ配信（スケジュールID: fieldrize-jazz-weekly-digest）。2026-11-30分を対象とする。
+- 2026-12-07（月）10:13 JST：TikTok Jazz週次調査の定期実行（スケジュールID: fieldrize-tiktok-jazz-weekly）。2026-11-30分を前週ファイルとして比較する。
+- 2026-12-07（月）13:00 JST：月次調査ジョブの初回調査実行（第1月曜日）。分析対象は2026年11月1日〜30日。保存先は docs/muse/research/monthly/2026-11_tiktok_jazz_monthly.md。
 - 以後、毎週月曜日に同スケジュールで週次調査を実施し、docs/muse/research/weekly/ へ保存する。
 
 ### 注意事項（FR-MUSE-2026-11-003 点検で発見）
@@ -356,3 +357,38 @@ Muse本人の初回書き込み検証が必要。
 - SNS投稿・楽曲公開: 行っていない
 - 他のAI社員の専用ファイル: 変更していない
 - 追記日時: 2026-11-23
+
+## 業務報告 FR-MUSE-WEEKLY-20261130（TikTok Jazz週次調査 2026-11-30）
+
+- **報告者:** Muse（FieldRise AI社員）
+- **調査基準日:** 2026-11-30（月）
+- **対象期間:** 2026-11-24 〜 2026-11-30
+- **実施日:** 2026-11-30（定期実行）
+- **状態:** 完了／一部未確認あり（週次ファイルは本番自動保存で保存済み）
+- **報告先:** 社長
+- **共有先:** 彩花CTO・桃花COO
+- **分析系統:** MARKET
+
+### 実施内容
+正式業務指示書 FR-MUSE-2026-11-002 第2章に基づく週次調査の第5回記録。無料情報源のみで、世界・米国・英国・日本のJazz系音源（Piano Jazz、Smooth Jazz、Cafe Jazz、Lo-fi Jazz、Jazz Instrumental、Jazz-Pop）を調査し、週次テンプレートの形式で記録した。前週ファイルは docs/muse/research/weekly/2026-11-23_tiktok_jazz_weekly.md（コミット dc89bae4）。5観点評価（CTO版）の適用2週目である（週次ファイル 6-2節）。
+
+### 主な結論
+- Metricoolグローバル版が2026-11-24版へ更新された（前週は2026-11-16版）。クリスマス曲「All I Want For Christmas Is You」が1位となり、Sunset in Gironaは1位から3位、Self Awareは2位から4位へ後退した。Jazz系は上位に残ったが、季節曲の台頭で順位は下がった。Espresso Soulは2週連続でTop10外。英国版は2026-11-05版のまま4週連続で更新がなく、順位は前週と同じ。
+- TikTok音源ページの表示値として、Sunset in Girona 108M、Espresso Soul 483.6K、Mint Breeze 289.8K、Roast Reflections_mix 174.1Kを取得した。Self Awareのページは2週連続で「This sound isn't available in your country or region」と表示され、地域制限で取得できなかった。
+- 増加数・増加率（いずれも丸め表示値からの概算）：Sunset in Gironaは95Mから108Mへ約+13M（約+13.7%）と3週連続の2桁成長、Mint Breezeは282.3Kから289.8Kへ約+7.5K（約+2.7%、前週約+11.4%から鈍化）、Espresso Soulは476.1Kから483.6Kへ約+7.5K（約+1.6%、前週約+4.2%から鈍化）、Roast Reflections_mixは173.6Kから174.1Kへ約+0.5K（約+0.3%、2週連続でほぼ横ばい）。
+- 5観点評価（CTO版、適用2週目）：Sunset in Girona 21/25、Mint Breeze 19/25、Espresso Soul 18/25、Roast Reflections_mix 15/25、Self Aware 16/20（暫定・成長性は評価保留）、Crystals (Acoustic) 16/20（暫定・成長性は評価保留、別分類・参考音源）、Late-night solitude piano Chopin 6/10（暫定・保留あり、今週新規の別分類・参考音源）。
+- 参考音源としてピアノ・インスト「Late-night solitude piano Chopin」（Sebastian Ardent）が今週ブレイクアウトした。Virloの7日間新規動画数で2位（317件）、Tokchart世界Soundsで9位（累計234K、1日あたり+63,567）。Virloのブレイクアウト表では7日間317件に対し30日間359件で、ほぼ全ての利用が直近7日間に集中している。
+- 英国版は4週連続で更新がないため、今週からVirloを週次で更新される代替情報源として併用することを確認した。次週からは英国の順位確認にVirloを併用する。
+- Tokchart日次チャート（2026-11-29付）では世界・米国・英国のSongs Top10にJazz系は1曲も入らず、クリスマス曲の存在感がさらに強まった。日次総合チャートと週次チャートは切り口が異なるため、Jazzが使われていないことの証明ではない。
+- 日本のJazz流行の有無は未確認（Tokchart日本版URLは404が4週連続、Endlessの音源名欠落、TikTapDownでも音源名を抽出できず）。日本のトップサウンドは「恋の前ならえ」12.4K videos。
+- Cafeシリーズへの示唆：Sunset in Gironaの約+13.7%の伸びが3週連続で2桁となり、外向きの華やかさ（旅行・夕景・食事）の伸びが続いている。一方、Mint BreezeとEspresso Soulの伸びは鈍化し、朝のコーヒー文脈の加速は止まった。静かなピアノ・インストへの関心はChopin系音源のブレイクアウトという形で続いている。方向A「Cafe Relax」と方向B「Cafe Sunset」の使い分けが引き続き有効と考えられる。
+
+### 成果物
+- 週次調査ファイル: docs/muse/research/weekly/2026-11-30_tiktok_jazz_weekly.md（コミット 65a20ba3e22aa075ce98e84092995150b19acff4。本番専用接続による repository_dispatch 自動保存。Actions実行 46334723233、結論 success。読み戻しで本文とSHA-256が送信内容と完全一致することを確認）
+- 本報告: docs/muse/reports/latest_report.md（本節を追記）
+
+### 費用・セキュリティ
+- 有料API・追加課金: なし
+- SNS投稿・楽曲公開: 行っていない
+- 他のAI社員の専用ファイル: 変更していない
+- 追記日時: 2026-11-30
