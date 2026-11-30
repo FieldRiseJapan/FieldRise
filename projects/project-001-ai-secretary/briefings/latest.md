@@ -1,6 +1,6 @@
-# 2026-11-29（日）朝の定時報告
+# 2026-11-30（月）朝の定時報告
 
-**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 11:37 JST
+**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 11:45 JST
 
 ---
 
@@ -16,14 +16,11 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 | 日付 | 天気 | 最高/最低気温 | 降水量 | 降水確率 | 最大風速 |
 |---|---|---|---|---|---|
-| 2026-11-29（日） | 霧雨（弱） | 11.4°C / 5.2°C | 1.4mm | 100% | 18.8km/h |
-| 2026-11-30（月） | 快晴 | 14.6°C / 5.0°C | 0.0mm | 0% | 9.5km/h |
-| 2026-12-01（火） | 快晴 | 19.0°C / 8.0°C | 0.0mm | 2% | 11.3km/h |
-| 2026-12-02（水） | 曇り | 17.6°C / 8.1°C | 0.0mm | 0% | 7.3km/h |
-| 2026-12-03（木） | 霧雨 | 18.7°C / 8.0°C | 3.6mm | 49% | 9.0km/h |
-
-**【農業アラート】**
-- 降水確率70%以上。屋外作業の予定調整をおすすめします。
+| 2026-11-30（月） | 快晴 | 14.2°C / 4.8°C | 0.0mm | 0% | 9.0km/h |
+| 2026-12-01（火） | 晴れ | 19.4°C / 10.0°C | 0.0mm | 0% | 12.3km/h |
+| 2026-12-02（水） | 晴れ | 18.5°C / 10.8°C | 0.0mm | 0% | 6.9km/h |
+| 2026-12-03（木） | にわか雨 | 19.9°C / 9.3°C | 7.2mm | 65% | 11.0km/h |
+| 2026-12-04（金） | 霧雨 | 15.1°C / 8.0°C | 0.5mm | 35% | 12.2km/h |
 
 
 ---
@@ -32,21 +29,21 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 **国内AIニュース**
 
-- [「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方](https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html) — ITmedia AI+
-- [SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」](https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html) — ITmedia AI+
-- [AIリスク監査の実施、わずか5.7％ 内部監査が追い付かない「もう一つのリスク」とは？](https://www.itmedia.co.jp/enterprise/articles/2611/26/news037.html) — ITmedia AI+
-- [電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始 その内容とは？](https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html) — ITmedia AI+
-- [AIエージェントの行動が「適切か暴走か」をどう見極める？ Googleが明かすテストの盲点](https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news035.html) — ITmedia AI+
-- [「コスト削減」の“次”の成果、どう設定する？ ビジネス変革に結び付けるための「期待の中身」](https://www.itmedia.co.jp/enterprise/articles/2611/27/news025.html) — ITmedia AI+
+- [さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定](https://www.itmedia.co.jp/news/article/2611/30/2000003548/) — ITmedia AI+
+- [「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く](https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html) — ITmedia AI+
+- [AI時代の「緊急パッチ」、どう対応？ 企業が事前に決めておくべき3つのこと](https://www.itmedia.co.jp/aiplus/article/2611/30/2000003499/) — ITmedia AI+
+- [プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方](https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/) — ITmedia AI+
+- [点群から設計モデルへ、鉄道設計を支えるAutodeskの「3層技術戦略」](https://monoist.itmedia.co.jp/mn/articles/2611/30/news003.html) — ITmedia AI+
+- [参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み](https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html) — ITmedia AI+
 
 **海外AIニュース**
 
+- [From smart contact lenses to smart bandages, tech is getting closer to the human body](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/) — TechCrunch AI
+- [Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) — TechCrunch AI
+- [Rocket, an Indian rival to Lovable and Replit, is shutting down](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/) — TechCrunch AI
 - [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) — TechCrunch AI
 - [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) — TechCrunch AI
 - [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/) — TechCrunch AI
-- [Nvidia hits pause on chip shipments to Southeast Asia](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/) — TechCrunch AI
-- [Grand Theft Auto VI proves why efficiency isn’t a virtue](https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/) — TechCrunch AI
-- [S&P considers Nvidia credit downgrade over governance and ‘key man’ risks](https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/) — TechCrunch AI
 
 
 ---
@@ -65,10 +62,10 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 ## 4. 本日のワンポイントコメント
 
 🌾 **農業**
-雨の予報です。屋外作業の予定調整をおすすめします。
+良好な天気が予想されます。農作業を進めるのに適した一日です。
 
 🎵 **音楽**
-週末です。Cafeシリーズのアイデアを整理するのに適した一日です。
+朝です。Cafeシリーズのコンセプト整理に集中するのに適した時間帯です。
 
 🤖 **システム**
 GitHub・各システムは正常稼働中です。

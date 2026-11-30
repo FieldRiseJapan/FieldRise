@@ -1,0 +1,204 @@
+{
+  "collected_at": "2026-11-30T11:45:39.018648+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定",
+      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
+      "published": "2026-11-30T11:00:49+09:00",
+      "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
+      "published": "2026-11-30T09:00:00+09:00",
+      "summary": "システムの標準機能に業務を合わせる「Fit to Standard」は日本企業にどの程度根付いているのか。AI時代におけるERPの役割とともに、矢野経済研究所のアナリストに聞いた。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AI時代の「緊急パッチ」、どう対応？ 企業が事前に決めておくべき3つのこと",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003499/",
+      "published": "2026-11-30T08:00:00+09:00",
+      "summary": "AI時代に相次ぐ「緊急パッチ」にどのように対応すれば良いのか。直近の事例を踏まえ、企業が決めておくべきことを解説する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
+      "url": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/",
+      "published": "2026-11-30T07:00:00+09:00",
+      "summary": "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。今、エンジニアの役割にどのような変化が生まれているのか。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "点群から設計モデルへ、鉄道設計を支えるAutodeskの「3層技術戦略」",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news003.html",
+      "published": "2026-11-30T07:00:00+09:00",
+      "summary": "米Autodeskは、イタリア・ローマで開催した鉄道業界向けの年次カンファレンス「Autodesk Rail Summit 2026」で、現行製品を連携させた鉄道設計のライブデモや開発中の機能を披露した。「データ基盤」「インテリジェントモデリング」「AI」の3層からなる技術戦略を軸に、点群からの線路形状の抽出や設計変更に追従するモデルの構築、AIによる設計支援などの取り組みを紹介する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
+      "published": "2026-11-30T06:30:00+09:00",
+      "summary": "眼科領域の医薬品で知られる参天製薬は、マイクロソフトのMicrosoft Copilotを導入して現場主導の活用を進めている。約1年で約4000個のAIエージェントを生み出し、導入後の約1年でプラスのROIを達成。MRの面談練習を担う医師役AIの運用や、1人当たりの業務時間削減を実現した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+      "published": "2026-11-29T08:00:00+09:00",
+      "summary": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+      "published": "2026-11-29T08:00:00+09:00",
+      "summary": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "これはドリア？ ココイチ約900店舗で「焼きカレー」登場！ チーズがとろ～り",
+      "url": "https://ascii.jp/elem/000/004/456/4456060/?rss",
+      "published": "2026-11-30T11:40:00+09:00",
+      "summary": "カレーハウスCoCo壱番屋（ココイチ）は、店舗限定で「えびとあさりのシーフード焼きカレー」「たっぷりチーズのビーフ焼きカレー」を12月1日から販売します。およそ1200店舗のうちの900店舗限定"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "【本日発売】カップヌードル「濃厚ミルクシーフード」が復活！ 実は19年選手",
+      "url": "https://ascii.jp/elem/000/004/456/4456066/?rss",
+      "published": "2026-11-30T11:35:00+09:00",
+      "summary": "日清食品は、カップ麺「カップヌードル 冬の濃厚ミルクシーフードヌードル」を本日11月30日に発売します。内容量は80gで、価格は267円です。冬の定番が帰ってきた！"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "過去1ヵ月で2000点以上売れた超コスパの27型WQHDゲーミングディスプレーがブラックフライデー先行セールで27％オフ",
+      "url": "https://ascii.jp/elem/000/004/455/4455972/?rss",
+      "published": "2026-11-30T11:30:00+09:00",
+      "summary": "Amazon.co.jpにて、KTCの27型WQHDゲーミングディスプレー「H27T22C-3」が販売中だ。参考価格は3万2000円だが、ブラックフライデーセールにより27％オフの2万3382円で購入できる（11月29日時点）。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "【12月1日発売】ココイチの冬野菜カレーが復活！ かぼちゃもゴロゴロ",
+      "url": "https://ascii.jp/elem/000/004/456/4456056/?rss",
+      "published": "2026-11-30T11:05:00+09:00",
+      "summary": "カレーハウスCoCo壱番屋（ココイチ）は、12月1日から「かぼちゃと冬野菜カレー」「かぼちゃと冬野菜スープカレー」を数量限定で販売します。野菜ゴロゴロでうまそ！"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "先進的なデザインと機能が詰め込まれた一味違うスマートウォッチ「HUAWEI WATCH 6」が気になるので、徹底レビュー！",
+      "url": "https://ascii.jp/elem/000/004/451/4451351/?rss",
+      "published": "2026-11-30T11:00:00+09:00",
+      "summary": "今回レビューするファーウェイのスマートウォッチ「HUAWEI WATCH 6」は、同社の先端技術によって生み出された新機能をいち早く導入するフラグシップ製品であり、同時にハイエンドモデルでもあるという位置づけだ。その先進的なデザインと機能を詳しく見ていこう。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "研究室の技術はどうすれば社会に届くのか？ 沖縄・OISTでの1日",
+      "url": "https://ascii.jp/elem/000/004/456/4456065/?rss",
+      "published": "2026-11-30T10:56:06+09:00",
+      "summary": "那覇から車で1時間、国道58号線から1本入った丘の上に、沖縄科学技術大学院大学（OIST）がある。19件の研究発表と14社のスタートアップのピッチを1日で聞き、社会課題の解決につながる技術がすでに生まれていると感じた。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "冷却液の流れを見せる透明設計！ ASRock、デュアルポンプ搭載水冷「Taichi AQUA 360 LCD」発表",
+      "url": "https://ascii.jp/elem/000/004/456/4456012/?rss",
+      "published": "2026-11-30T10:15:00+09:00",
+      "summary": "ASRockは、簡易水冷CPUクーラー「Taichi AQUA 360 LCD」を発表。透明フローチャンバーとデュアルポンプ、38mm厚ラジエーターを採用する。着脱式3.4インチ液晶はケースや付属スタンドにも設置可能。G1/4インチ拡張ポートを備え、出荷時のオールインワン構成で6年保証を提供する。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "AI・ロボットでビル管理を省人化！ ソフトバンクとSynapSpark、JAPAN BUILD TOKYOに出展",
+      "url": "https://ascii.jp/elem/000/004/456/4456005/?rss",
+      "published": "2026-11-30T10:00:00+09:00",
+      "summary": "ソフトバンクとSynapSparkは、12月2〜4日に東京ビッグサイトで開催されるJAPAN BUILD TOKYOに出展。ビルOS「SYNAPSMART」とAI・IoTを組み合わせた「Autonomous Building」を紹介する。映像解析、清掃ロボット連携、省エネ自動制御などを展示。ブースは33-24、入場には来場登録が必要。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "published": "2026-11-30T06:54:57+09:00",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "published": "2026-11-30T06:29:31+09:00",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published": "2026-11-30T00:36:00+09:00",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published": "2026-11-29T05:45:00+09:00",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "published": "2026-11-29T02:46:47+09:00",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "published": "2026-11-28T23:00:00+09:00",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "published": "2026-11-27T05:03:54+09:00",
+      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+      "published": "2026-11-27T01:00:00+09:00",
+      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
+    }
+  ]
+}
