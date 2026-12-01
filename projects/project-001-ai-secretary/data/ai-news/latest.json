@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-30T11:56:20.851623+09:00",
+  "collected_at": "2026-12-01T18:59:43.272981+09:00",
   "total_items": 24,
   "errors": [
     {
@@ -11,194 +11,194 @@
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定",
-      "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
-      "published": "2026-11-30T11:00:49+09:00",
-      "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。"
+      "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+      "published": "2026-12-01T16:00:00+09:00",
+      "summary": "日立製作所はHMAX Industryの新製品「設計製造ナレッジプラットフォーム」を提供開始した。部門ごとに分散したモノづくりの知識を統合オントロジーと生成AIで一元管理し、意思決定を高度化する。日立ハイテクでの実証では、検索時間の月14時間削減などを確認した。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
-      "published": "2026-11-30T09:00:00+09:00",
-      "summary": "システムの標準機能に業務を合わせる「Fit to Standard」は日本企業にどの程度根付いているのか。AI時代におけるERPの役割とともに、矢野経済研究所のアナリストに聞いた。"
+      "title": "AIも歓迎「星新一賞」終了 最終回の応募、3割増の2725編 創設14年で「役割果たした」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003593/",
+      "published": "2026-12-01T13:07:26+09:00",
+      "summary": "ここ数年は応募数・AIを活用した作品数ともに増え続けていた。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "AI時代の「緊急パッチ」、どう対応？ 企業が事前に決めておくべき3つのこと",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003499/",
-      "published": "2026-11-30T08:00:00+09:00",
-      "summary": "AI時代に相次ぐ「緊急パッチ」にどのように対応すれば良いのか。直近の事例を踏まえ、企業が決めておくべきことを解説する。"
+      "title": "Cursorが「Grok Build」にリニューアル 「イチから書き直した」ことで高速化",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
+      "published": "2026-12-01T11:24:24+09:00",
+      "summary": "SpaceXSI（旧SpaceXAI）は、AIコーディングツール「Cursor」を「Grok Build」に改称したと発表した。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
-      "url": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/",
-      "published": "2026-11-30T07:00:00+09:00",
-      "summary": "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。今、エンジニアの役割にどのような変化が生まれているのか。"
+      "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
+      "published": "2026-12-01T08:31:38+09:00",
+      "summary": "Appleは、対話型AIアシスタント「Siri AI」の回答にニュースコンテンツを活用するため、世界各国の報道機関と商業契約を締結したと発表した。AP通信やCNN、BBC、朝鮮日報などが初期の提携先となり、回答には参照元へのリンクが表示される。日本の報道機関は現時点で含まれないが、今後提携を拡大する方針だ。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "点群から設計モデルへ、鉄道設計を支えるAutodeskの「3層技術戦略」",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news003.html",
-      "published": "2026-11-30T07:00:00+09:00",
-      "summary": "米Autodeskは、イタリア・ローマで開催した鉄道業界向けの年次カンファレンス「Autodesk Rail Summit 2026」で、現行製品を連携させた鉄道設計のライブデモや開発中の機能を披露した。「データ基盤」「インテリジェントモデリング」「AI」の3層からなる技術戦略を軸に、点群からの線路形状の抽出や設計変更に追従するモデルの構築、AIによる設計支援などの取り組みを紹介する。"
+      "title": "デジ庁のAI「源内」がまさかの擬人化 「メロい」「漫画出している場合じゃない」など賛否 「ネギま！」作者の政務官が描き下ろし",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003576/",
+      "published": "2026-12-01T08:00:00+09:00",
+      "summary": "デジタル庁は、擬人化された政府職員向けのAI基盤「源内」が政府内の課題を解決する様子を描いた漫画を公式XやInstagramで公開した。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
-      "published": "2026-11-30T06:30:00+09:00",
-      "summary": "眼科領域の医薬品で知られる参天製薬は、マイクロソフトのMicrosoft Copilotを導入して現場主導の活用を進めている。約1年で約4000個のAIエージェントを生み出し、導入後の約1年でプラスのROIを達成。MRの面談練習を担う医師役AIの運用や、1人当たりの業務時間削減を実現した。"
+      "title": "Google、検索履歴のAI学習利用を拒否可能に 履歴保存は維持",
+      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
+      "published": "2026-12-01T07:52:34+09:00",
+      "summary": "Googleは、Google検索やマップ、ショッピングなどの利用履歴について、履歴の保存を維持したまま生成AIモデルのトレーニングへの利用だけを拒否できる新設定を追加すると発表した。今後数カ月かけて世界で段階的に提供する"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
-      "published": "2026-11-29T08:00:00+09:00",
-      "summary": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。"
+      "title": "キオクシア技師長「夢というか野望がある」 AI時代に描く、SSDの勝ち筋",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/01/news019.html",
+      "published": "2026-12-01T07:00:00+09:00",
+      "summary": "キオクシアでSSD開発に携わる技師長が「夢というか野望がある」と語った。SSDが活躍する領域を広げたい同社は、AI時代にどのような勝ち筋を描いているのか。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
-      "published": "2026-11-29T08:00:00+09:00",
-      "summary": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。"
+      "title": "ロッテが挑む「AI駆動型変革」 現場主導の内製開発を共通基盤の改善につなぐ設計論",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/01/2000003567/",
+      "published": "2026-12-01T07:00:00+09:00",
+      "summary": "商品開発の中核を担う研究部門で、本来の業務に割ける時間が約2割にまで落ち込んでいたロッテ。部門をまたぐ調整や書類確認に忙殺される現状を打破するため、同社は6つのAIエージェントによる業務プロセスの再構築に踏み切った。ICT部門ではなく事業部門が主導する、内製開発の裏側に迫る。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "【7523円】家庭用ゲーム機もイケる15.6型フルHDモバイルディスプレー、ブラックフライデーセールで42％オフ！",
-      "url": "https://ascii.jp/elem/000/004/455/4455975/?rss",
-      "published": "2026-11-30T11:45:00+09:00",
-      "summary": "Amazon.co.jpにて、KEEPTIMEの15.6型フルHDモバイルディスプレー「P156A06」が販売中だ。参考価格は1万2950円だが、ブラックフライデーセールにより42％オフの7523円で購入できる（11月29日時点）。"
+      "title": "お掃除はお任せ！水拭き対応「ルンバ」が56％オフという超特価【Amazonブラックフライデーセール】",
+      "url": "https://ascii.jp/elem/000/004/456/4456867/?rss",
+      "published": "2026-12-01T18:45:00+09:00",
+      "summary": "Amazon.co.jpにて、お掃除ロボット「ルンバ Plus 415C」がブラックフライデーセール中。水拭きにも対応した高コスパモデルが、過去価格9万6557円のところ56％オフの4万2800円となっています。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "これはドリア？ ココイチ約900店舗で「焼きカレー」登場！ チーズがとろ～り",
-      "url": "https://ascii.jp/elem/000/004/456/4456060/?rss",
-      "published": "2026-11-30T11:40:00+09:00",
-      "summary": "カレーハウスCoCo壱番屋（ココイチ）は、店舗限定で「えびとあさりのシーフード焼きカレー」「たっぷりチーズのビーフ焼きカレー」を12月1日から販売します。およそ1200店舗のうちの900店舗限定"
+      "title": "ほぼ半額！ 防災の備えに軽量＆高出力のポータブル電源はいかが？【Amazonブラックフライデーセール】",
+      "url": "https://ascii.jp/elem/000/004/456/4456862/?rss",
+      "published": "2026-12-01T18:30:00+09:00",
+      "summary": "Amazon.co.jpにて、Jackeryのポータブル電源がブラックフライデーセール中。約10.6kgという軽さながら1024Whの大容量を備える一品が、参考価格11万9800円のところ45％オフの6万5890円となっています。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "【本日発売】カップヌードル「濃厚ミルクシーフード」が復活！ 実は19年選手",
-      "url": "https://ascii.jp/elem/000/004/456/4456066/?rss",
-      "published": "2026-11-30T11:35:00+09:00",
-      "summary": "日清食品は、カップ麺「カップヌードル 冬の濃厚ミルクシーフードヌードル」を本日11月30日に発売します。内容量は80gで、価格は267円です。冬の定番が帰ってきた！"
+      "title": "コロプラの新作ゲーム『クイズアクションRPG ウィズジェネレーション』が本日サービス開始！",
+      "url": "https://ascii.jp/elem/000/004/456/4456922/?rss",
+      "published": "2026-12-01T18:25:00+09:00",
+      "summary": "コロプラは、iOS／Android向け新作ゲーム『クイズアクションRPG ウィズジェネレーション』を、本日2026年12月1日より正式サービスを開始した。本作は基本プレイ無料、アイテム課金制となる。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "過去1ヵ月で2000点以上売れた超コスパの27型WQHDゲーミングディスプレーがブラックフライデー先行セールで27％オフ",
-      "url": "https://ascii.jp/elem/000/004/455/4455972/?rss",
-      "published": "2026-11-30T11:30:00+09:00",
-      "summary": "Amazon.co.jpにて、KTCの27型WQHDゲーミングディスプレー「H27T22C-3」が販売中だ。参考価格は3万2000円だが、ブラックフライデーセールにより27％オフの2万3382円で購入できる（11月29日時点）。"
+      "title": "iFi audioの新型ポータブルアンプが「なぜ凄いのか」語らせてください",
+      "url": "https://ascii.jp/elem/000/004/456/4456751/?rss",
+      "published": "2026-12-01T18:00:00+09:00",
+      "summary": "「ハイエンドのハイレゾプレーヤー？」欲しいけど高くて手が出ないんですよね。いま気になっているのがUSB DAC。個人的に「現時点で最強じゃね？」と思っているのが、この製品です。2026年のファイナルアンサーにしてもいいです。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "【12月1日発売】ココイチの冬野菜カレーが復活！ かぼちゃもゴロゴロ",
-      "url": "https://ascii.jp/elem/000/004/456/4456056/?rss",
-      "published": "2026-11-30T11:05:00+09:00",
-      "summary": "カレーハウスCoCo壱番屋（ココイチ）は、12月1日から「かぼちゃと冬野菜カレー」「かぼちゃと冬野菜スープカレー」を数量限定で販売します。野菜ゴロゴロでうまそ！"
+      "title": "Beatsのノイキャンヘッドホン「Studio Pro」が5万4800円から2万4800円に！ USB-Cで充電しながらロスレス再生も",
+      "url": "https://ascii.jp/elem/000/004/456/4456198/?rss",
+      "published": "2026-12-01T17:50:00+09:00",
+      "summary": "Beatsのワイヤレスノイズキャンセリングヘッドホン「Beats Studio Pro」がAmazonのブラックフライデーの対象に。参考価格54,800円から55％オフの24,800円で販売中。空間オーディオに対応するほか、対応機器とのUSB-C接続では充電しながらロスレスオーディオを楽しめる。ワイヤレスの手軽さも、有線接続での音質も重視したい人には魅力的な3万円引きだ。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "先進的なデザインと機能が詰め込まれた一味違うスマートウォッチ「HUAWEI WATCH 6」が気になるので、徹底レビュー！",
-      "url": "https://ascii.jp/elem/000/004/451/4451351/?rss",
-      "published": "2026-11-30T11:00:00+09:00",
-      "summary": "今回レビューするファーウェイのスマートウォッチ「HUAWEI WATCH 6」は、同社の先端技術によって生み出された新機能をいち早く導入するフラグシップ製品であり、同時にハイエンドモデルでもあるという位置づけだ。その先進的なデザインと機能を詳しく見ていこう。"
+      "title": "ありがてぇ……切らしてたんだ。キオクシアのmicroSDカードが28%オフで2000円切り【Amazonブラックフライデー】",
+      "url": "https://ascii.jp/elem/000/004/456/4456820/?rss",
+      "published": "2026-12-01T17:45:00+09:00",
+      "summary": "「最近、microSDカードが高くて……」「日系メーカーのmicroSDカードが欲しい」そんな人にお勧めしたい商品が、キオクシアの「microSDカード」だ。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "研究室の技術はどうすれば社会に届くのか？ 沖縄・OISTでの1日",
-      "url": "https://ascii.jp/elem/000/004/456/4456065/?rss",
-      "published": "2026-11-30T10:56:06+09:00",
-      "summary": "那覇から車で1時間、国道58号線から1本入った丘の上に、沖縄科学技術大学院大学（OIST）がある。19件の研究発表と14社のスタートアップのピッチを1日で聞き、社会課題の解決につながる技術がすでに生まれていると感じた。"
+      "title": "「21時にアイス」がセブンに！ ピスタチオチョコや抹茶ケーキなど冬の新作スイーツ続々",
+      "url": "https://ascii.jp/elem/000/004/456/4456752/?rss",
+      "published": "2026-12-01T17:30:00+09:00",
+      "summary": "セブン‐イレブンは、「21時にアイス」とのコラボ商品など冬季限定スイーツを12月1日から順次発売します。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "保守・調達担当向け｜点検ロボ・ドローンの購入と運用代行 費用の比較と選び方【2026年11月版】",
-      "url": "https://ascii.jp/elem/000/004/456/4456071/?rss",
-      "published": "2026-11-30T10:30:00+09:00",
-      "summary": "保守・調達担当向け｜点検ロボ・ドローンの購入と運用代行 費用の比較と選び方【2026年11月版】"
+      "title": "ゲームに応じた解像度とRRの調整を1台でまかなえる！ IODATAの27インチゲーミングモニターが3万円切り【Amazonブラックフライデーセール】",
+      "url": "https://ascii.jp/elem/000/004/456/4456749/?rss",
+      "published": "2026-12-01T17:30:00+09:00",
+      "summary": "Amazon.co.jpにて、IODATAの27インチゲーミングモニター「EX-GDU271ADB」がブラックフライデーセール中。4K／75HzとFHD／300Hzを切り替えられるDFR(Dual Frame Rate)機能に対応し、過去価格3万2980円のところ15％オフの2万7980円となっています。"
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "published": "2026-11-30T06:54:57+09:00",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "published": "2026-12-01T17:30:00+09:00",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "published": "2026-11-30T06:29:31+09:00",
-      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "published": "2026-12-01T17:00:00+09:00",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "published": "2026-11-30T00:36:00+09:00",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "published": "2026-12-01T06:17:40+09:00",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "published": "2026-11-29T05:45:00+09:00",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "published": "2026-12-01T05:09:28+09:00",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "published": "2026-11-29T02:46:47+09:00",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "published": "2026-12-01T02:00:00+09:00",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "published": "2026-11-28T23:00:00+09:00",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "published": "2026-12-01T01:44:41+09:00",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "published": "2026-11-27T05:03:54+09:00",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "published": "2026-12-01T01:15:45+09:00",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "published": "2026-11-27T01:00:00+09:00",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "published": "2026-12-01T00:59:45+09:00",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
     }
   ]
 }

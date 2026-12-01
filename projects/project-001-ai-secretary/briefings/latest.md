@@ -1,6 +1,6 @@
-# 2026-11-30（月）朝の定時報告
+# 2026-12-01（火）朝の定時報告
 
-**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 11:56 JST
+**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 18:59 JST
 
 ---
 
@@ -29,21 +29,21 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 **国内AIニュース**
 
-- [さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定](https://www.itmedia.co.jp/news/article/2611/30/2000003548/) — ITmedia AI+
-- [「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く](https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html) — ITmedia AI+
-- [AI時代の「緊急パッチ」、どう対応？ 企業が事前に決めておくべき3つのこと](https://www.itmedia.co.jp/aiplus/article/2611/30/2000003499/) — ITmedia AI+
-- [プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方](https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/) — ITmedia AI+
-- [点群から設計モデルへ、鉄道設計を支えるAutodeskの「3層技術戦略」](https://monoist.itmedia.co.jp/mn/articles/2611/30/news003.html) — ITmedia AI+
-- [参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み](https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html) — ITmedia AI+
+- [日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減](https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html) — ITmedia AI+
+- [AIも歓迎「星新一賞」終了 最終回の応募、3割増の2725編 創設14年で「役割果たした」](https://www.itmedia.co.jp/aiplus/article/2612/01/2000003593/) — ITmedia AI+
+- [Cursorが「Grok Build」にリニューアル 「イチから書き直した」ことで高速化](https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/) — ITmedia AI+
+- [Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など](https://www.itmedia.co.jp/news/article/2612/01/2000003582/) — ITmedia AI+
+- [デジ庁のAI「源内」がまさかの擬人化 「メロい」「漫画出している場合じゃない」など賛否 「ネギま！」作者の政務官が描き下ろし](https://www.itmedia.co.jp/aiplus/article/2612/01/2000003576/) — ITmedia AI+
+- [Google、検索履歴のAI学習利用を拒否可能に 履歴保存は維持](https://www.itmedia.co.jp/news/article/2612/01/2000003580/) — ITmedia AI+
 
 **海外AIニュース**
 
-- [From smart contact lenses to smart bandages, tech is getting closer to the human body](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/) — TechCrunch AI
-- [Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) — TechCrunch AI
-- [Rocket, an Indian rival to Lovable and Replit, is shutting down](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/) — TechCrunch AI
-- [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) — TechCrunch AI
-- [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) — TechCrunch AI
-- [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/) — TechCrunch AI
+- [India leads Soket’s $27M round after VCs balked at its AI model ambitions](https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/) — TechCrunch AI
+- [AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst](https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/) — TechCrunch AI
+- [OpenAI echoes Anthropic’s call to pace AI, minus the details](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/) — TechCrunch AI
+- [OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/) — TechCrunch AI
+- [New AI-driven chemistry discovery points the way to ‘alien science’](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/) — TechCrunch AI
+- [Google backtracks on controversial AI training policy](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/) — TechCrunch AI
 
 
 ---
@@ -65,7 +65,7 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 良好な天気が予想されます。農作業を進めるのに適した一日です。
 
 🎵 **音楽**
-朝です。Cafeシリーズのコンセプト整理に集中するのに適した時間帯です。
+午後です。新しい音楽トレンドをチェックするのに適した時間帯です。
 
 🤖 **システム**
 GitHub・各システムは正常稼働中です。
