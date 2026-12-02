@@ -1,6 +1,6 @@
 # Social Analytics — Latest Report Index
 
-**Generated:** 2026-12-01 10:10 UTC  
+**Generated:** 2026-12-02 16:50 UTC  
 **Owner:** FieldRiseJapan
 
 ## Report links

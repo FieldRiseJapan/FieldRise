@@ -1,0 +1,204 @@
+{
+  "collected_at": "2026-12-03T01:50:32.029898+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
+      "published": "2026-12-02T17:30:00+09:00",
+      "summary": "Anthropicは、「Claude」と「Claude Code」でMCPサーバの幾つかの新機能が利用できるようになったと発表した。発表されたのは、MCPサーバがスキルも提供できる「Skills over MCP」機能のパブリックβ版と、MCPサーバがより長時間のインタラクティブな作業を処理できる「Tasks」「Elicitation」機能の正式版などだ。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AIエージェントの利用量・コスト、IDまでを一元管理 「Kong Konnect」に6つの新機能",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
+      "published": "2026-12-02T17:00:00+09:00",
+      "summary": "Kongは、API・AI接続管理プラットフォーム「Kong Konnect」のAI管理機能を拡充した。AIエージェントやMCPサーバなどが複雑に連携する環境において、アクセス権限や認証情報、AIの利用コスト、個々の処理の実行状況を一元的に管理できるようにする。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表 「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/",
+      "published": "2026-12-02T16:56:09+09:00",
+      "summary": "NVIDIAは、微細な遺伝情報を捉え「がんの新たな原因を解明する」という医療・生物学分野向けのオープンモデル「CodonFM 5B」など新モデルを続々発表した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AWSからAIネイティブなオフィススイート 「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
+      "published": "2026-12-02T15:21:43+09:00",
+      "summary": "米Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
+      "published": "2026-12-02T14:32:51+09:00",
+      "summary": "Googleは、無料分析ツール「Google Search Console」の機能を拡充し、「AIモード」や「AI Overviews」など生成AI検索機能からのクリック数とクリック率（CTR）を世界で確認できるようにしたと発表した。また、検索の「優先するニュース提供元」とDiscoverの「フォロー」を「Favorites」に統合する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AWSからオープンモデル「Amazon Ergo」登場 ねらうは“中国の牙城”切り崩し？",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003612/",
+      "published": "2026-12-02T14:02:58+09:00",
+      "summary": "米Amazon Web Services（AWS）は、米国ラスベガスで開催中の年次イベント「re:Invent 2026」で、オープンモデル「Amazon Ergo」を発表した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "現場の3Dデータとデジタルツインをつなぎ、フィジカルAI導入へ",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news023.html",
+      "published": "2026-12-02T13:00:00+09:00",
+      "summary": "bestatは、アイ・ディー・クロスリンクと産業現場における3Dデータ活用の推進に向けた協業を開始した。現場の計測からデジタルツイン上での検証、最適化までを一貫して支援し、製造現場におけるフィジカルAIの導入を見据えた取り組みを進める。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "みずほFGが構想する「数千体のAIエージェント」、アクセス権限から利用コストまでをどう管理？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html",
+      "published": "2026-12-02T12:45:00+09:00",
+      "summary": "AIエージェントの市民開発が広がると、業務システムへのアクセス権限や大規模言語モデル（LLM）の利用コストなどをどう管理するかが課題になる。将来的に数千規模のAIエージェントの活用を構想するみずほフィナンシャルグループは、どのような仕組みを整備しているのか。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "ゲーミングPCなど全10商品が特価！ パソコンショップSEVEN、12月3日に最大7万円オフ",
+      "url": "https://ascii.jp/elem/000/004/456/4456495/?rss",
+      "published": "2026-12-03T00:00:00+09:00",
+      "summary": "パソコンショップSEVENは、12月3日0時から23時59分まで全10商品を対象に限定セールを開催。Ryzen 7 9700X・RTX 5080搭載PCは7万円引きの税抜67万9800円。RTX 5070搭載モデルは4万3000円引き、Ryzen 9 9900X搭載モデルは1万8000円引きで販売する。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "ずーっと配合が楽しい！『DQモンスターズ４』古参ファンから見ても傑作と言い切れる“満足感”【PCゲームレビュー】",
+      "url": "https://ascii.jp/elem/000/004/454/4454811/?rss",
+      "published": "2026-12-03T00:00:00+09:00",
+      "summary": "スクウェア・エニックスの『ドラゴンクエストモンスターズ４ 枯れ⽊の国のビアンカ・フローラ』が12月3日に発売する。PC（Steam）版を先行プレイする機会を得たので、レビューをお届けしよう。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "Switch 2版『モンハンワイルズ』はすべてのハンターが体験すべき新たな到達点だ",
+      "url": "https://ascii.jp/elem/000/004/451/4451629/?rss",
+      "published": "2026-12-03T00:00:00+09:00",
+      "summary": "カプコンのNintendo Switch 2 版『モンスターハンターワイルズ』が2026年12月4日に発売する。先行プレイする機会を得たので、PS5版と比べてどう感じられたのかなどの感想をお届けしよう。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "RTX 5070でこの値段？ しかも画面は有機EL。LenovoのAmazon限定「Legion 5」が21万9780円",
+      "url": "https://ascii.jp/elem/000/004/456/4456652/?rss",
+      "published": "2026-12-02T22:30:00+09:00",
+      "summary": "LenovoのゲーミングノートPC「Legion 5（83Q7008GJP）」がAmazonのブラックフライデーセールの対象に。過去価格274,800円から20％オフの219,780円で販売中。Ryzen 7 250とGeForce RTX 5070 Laptop GPUを搭載し、15.3型の有機ELディスプレーは2560×1600ドット、165Hz駆動に対応する。これだけの装備ながら、本体は厚さ"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "コントローラーまで組み替えられるポータブルゲーミングPC！ メモリ64GB・2TB SSD搭載の「AYANEO 3」が20万円切り",
+      "url": "https://ascii.jp/elem/000/004/456/4456602/?rss",
+      "published": "2026-12-02T21:50:00+09:00",
+      "summary": "AYANEOのポータブルゲーミングPC「AYANEO 3 バリューパック」がAmazonのブラックフライデーセールの対象に。参考価格211,909円から8％オフの194,956円で販売中。AMD Ryzen AI 9 HX 370と64GBメモリ、2TB SSDを搭載。コントローラーモジュールを付け替えて、遊ぶゲームや自分の好みに合わせてボタン配置を変更できる。性能だけでなく、操作性にもこだわって"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "発売1週間前「レイトン教授と蒸気の新世界」Switch 2版が14％オフ！ 再起動する英国紳士のナゾ解きアドベンチャー",
+      "url": "https://ascii.jp/elem/000/004/457/4457363/?rss",
+      "published": "2026-12-02T21:00:00+09:00",
+      "summary": "Amazon.co.jpにて、レベルファイブが12月10日に発売する『レイトン教授と蒸気の新世界』が予約受付中です。Nintendo Switch 2版が14％オフでお買い得！"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "ブラウンのプレミアムシェーバーが3万円切り。シリーズ9ならではの深剃りにアルコール洗浄器も",
+      "url": "https://ascii.jp/elem/000/004/456/4456542/?rss",
+      "published": "2026-12-02T20:50:00+09:00",
+      "summary": "ブラウンの電気シェーバー「シリーズ9 SPORT+（9360cc）」がAmazonのブラックフライデーセールの対象に。過去価格64,800円から54％オフの29,800円で販売中。アゴ下まで密着するコンパクトヘッドと特許技術の極薄網刃で、肌にやさしい深剃りを実現する。アルコール洗浄器も付属しており、プレミアムモデルへの買い替えを考えている人にはうれしい35,000円引きだ。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "シリーズ完全網羅の永久保存版『ぎゃる☆がん すいっちこれくしょん』が2027年4月8日にSwitchで発売決定！豪華限定版も登場",
+      "url": "https://ascii.jp/elem/000/004/457/4457407/?rss",
+      "published": "2026-12-02T20:40:00+09:00",
+      "summary": "2026年12月2日、インティ・クリエイツは、Nintendo Switch用パッケージソフト『ぎゃる☆がん すいっちこれくしょん』を2027年4月8日に発売すると発表。価格は通常版が5940円／限定版が1万2980円となる。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "published": "2026-12-03T01:00:00+09:00",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "published": "2026-12-02T23:35:00+09:00",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "published": "2026-12-02T23:00:00+09:00",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "published": "2026-12-02T22:01:50+09:00",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Motional goes driverless in Las Vegas",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "published": "2026-12-02T22:00:00+09:00",
+      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "published": "2026-12-02T22:00:00+09:00",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "published": "2026-12-02T08:45:58+09:00",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "published": "2026-12-02T08:25:16+09:00",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
+    }
+  ]
+}
