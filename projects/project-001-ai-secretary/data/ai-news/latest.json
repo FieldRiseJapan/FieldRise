@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-03T01:50:32.029898+09:00",
+  "collected_at": "2026-12-03T02:51:21.670645+09:00",
   "total_items": 24,
   "errors": [
     {
@@ -139,6 +139,22 @@
     {
       "source": "TechCrunch AI",
       "lang": "en",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "published": "2026-12-03T02:02:00+09:00",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "published": "2026-12-03T01:55:23+09:00",
+      "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
       "title": "Instagram cracks down on undisclosed realistic AI-generated content",
       "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
       "published": "2026-12-03T01:00:00+09:00",
@@ -183,22 +199,6 @@
       "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
       "published": "2026-12-02T22:00:00+09:00",
       "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "published": "2026-12-02T08:45:58+09:00",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "published": "2026-12-02T08:25:16+09:00",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
     }
   ]
 }
