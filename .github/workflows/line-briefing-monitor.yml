@@ -1,6 +1,10 @@
 name: FieldRise AI秘書 - LINE定時報告送信・監視
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/operations/FR-CTO-COO-20261203-001.md'
   schedule:
     # JST 07:00 送信 / 07:05 確認 / 07:10 復旧 / 07:15 最終確認
     - cron: '0 22 * * *'
@@ -32,6 +36,7 @@ jobs:
         env:
           CRON: ${{ github.event.schedule }}
           MANUAL_SEND: ${{ inputs.send_line }}
+          EVENT_NAME: ${{ github.event_name }}
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           today=$(TZ=Asia/Tokyo date +%F)
@@ -46,7 +51,12 @@ jobs:
                 '0 22 * * *') mode=send ;;
                 '10 22 * * *') [[ "$clock" < 0710 ]] || mode=recover ;;
                 '15 22 * * *') [[ "$clock" < 0715 ]] || mode=final ;;
-                '') [[ "$MANUAL_SEND" != true ]] || mode=final ;;
+                '')
+                  if [ "$MANUAL_SEND" = true ] ||
+                    { [ "$EVENT_NAME" = push ] && [ "$today" = 2026-12-03 ]; }; then
+                    mode=final
+                  fi
+                  ;;
               esac
             fi
           fi
