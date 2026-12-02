@@ -72,6 +72,7 @@ jobs:
     timeout-minutes: 6
     permissions:
       contents: write
+      actions: read
     concurrency:
       group: line-briefing-delivery-${{ github.ref }}
       queue: max
@@ -129,6 +130,7 @@ jobs:
           exit 1
 
       - name: 送信済み記録を読み戻して監視レポートを作成
+        id: readback
         if: ${{ !cancelled() && steps.refresh.outcome == 'success' }}
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
@@ -155,3 +157,58 @@ jobs:
           path: monitoring/line_briefing/
           if-no-files-found: error
           retention-days: 14
+
+      - name: 12月4日の定時実行結果を復旧記録に追記
+        if: ${{ !cancelled() && github.event_name == 'schedule' && github.event.schedule == '15 22 * * *' && needs.plan.outputs.date == '2026-12-04' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          PLAN_MODE: ${{ needs.plan.outputs.mode }}
+          MONITOR_OUTCOME: ${{ steps.readback.outcome }}
+        run: |
+          report=docs/operations/FR-CTO-COO-20261203-001.md
+          marker=data/project-001-ai-secretary/last_line_briefing_sent_jst.txt
+          evidence=$(mktemp)
+          {
+            printf '\n### 12月4日の定時実行の観測結果\n\n'
+            printf -- '- 観測時刻（JST）: %s\n' "$(TZ=Asia/Tokyo date -Iseconds)"
+            printf -- '- 最終枠: [Actions実行](%s/%s/actions/runs/%s)。判定モード %s、監視 %s（早期起動時の check は保留）。\n' \
+              "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" "$PLAN_MODE" "$MONITOR_OUTCOME"
+            printf '\n| ワークフロー | 起動時刻 JST | 状態 | 結果 | 実行 |\n|---|---|---|---|---|\n'
+            for workflow in daily-briefing.yml line-briefing-monitor.yml; do
+              if rows=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/workflows/$workflow/runs" \
+                -f branch="$DEFAULT_BRANCH" -f event=schedule \
+                -f created='2026-12-03T15:00:00Z..2026-12-04T14:59:59Z' \
+                --jq '.workflow_runs[] | [.created_at, .status, (.conclusion // "未確定"), .html_url] | @tsv') && [ -n "$rows" ]; then
+                while IFS=$'\t' read -r created status conclusion url; do
+                  printf '| %s | %s | %s | %s | [実行ログ](%s) |\n' \
+                    "$workflow" "$(TZ=Asia/Tokyo date -d "$created" +%H:%M:%S)" "$status" "$conclusion" "$url"
+                done <<< "$rows"
+              else
+                printf '| %s | 未確認 | 実行取得なし | — | — |\n' "$workflow"
+              fi
+            done
+          } > "$evidence"
+          git config user.name "FieldRise-AI-Secretary"
+          git config user.email "ai-secretary@fieldrise.local"
+          for attempt in 1 2 3; do
+            git fetch origin "$DEFAULT_BRANCH"
+            git reset --hard FETCH_HEAD
+            if grep -Fq '### 12月4日の定時実行の観測結果' "$report"; then exit 0; fi
+            cat "$evidence" >> "$report"
+            if [ -f "$marker" ] && grep -Fxq 2026-12-04 "$marker"; then
+              printf '\n本番の送信済み記録は2026-12-04。LINE APIの受理後に記録する実装。受理応答の詳細は上記の送信ログを参照。端末受信は未確認。\n' >> "$report"
+            else
+              printf '\n本番の送信済み記録で2026-12-04を確認できなかった。\n' >> "$report"
+            fi
+            git add "$report"
+            git commit -m "Record December 4 scheduled LINE briefing verification"
+            if git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"; then
+              git fetch origin "$DEFAULT_BRANCH"
+              git show "FETCH_HEAD:$report" > "$evidence"
+              grep -Fq '### 12月4日の定時実行の観測結果' "$evidence"
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then sleep "$attempt"; fi
+          done
+          exit 1
