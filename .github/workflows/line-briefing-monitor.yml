@@ -1,50 +1,156 @@
-name: FieldRise AI秘書 - LINE定時報告監視
+name: FieldRise AI秘書 - LINE定時報告送信・監視
 
 on:
   schedule:
-    # 毎朝 7:05 JST（= 22:05 UTC）に、当日分の送信済み状態を確認する。
+    # JST 07:00 送信 / 07:05 確認 / 07:10 復旧 / 07:15 最終確認
+    - cron: '0 22 * * *'
     - cron: '5 22 * * *'
+    - cron: '10 22 * * *'
+    - cron: '15 22 * * *'
   workflow_dispatch:
+    inputs:
+      send_line:
+        description: '当日分が未送信の場合にLINE送信を実行する'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
-concurrency:
-  group: line-briefing-monitor
-  cancel-in-progress: false
-
 jobs:
-  monitor:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 3
+    outputs:
+      date: ${{ steps.plan.outputs.date }}
+      mode: ${{ steps.plan.outputs.mode }}
+      generate: ${{ steps.plan.outputs.generate }}
     steps:
-      - name: リポジトリを取得
-        uses: actions/checkout@v4
-
-      - name: Pythonをセットアップ
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-
-      - name: 7:05 JSTの未送信状態を確認
-        id: monitor
-        continue-on-error: true
+      - uses: actions/checkout@v4
+      - name: 起動時刻と当日分の報告を確認
+        id: plan
+        env:
+          CRON: ${{ github.event.schedule }}
+          MANUAL_SEND: ${{ inputs.send_line }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          python3 automation/scripts/monitor_line_briefing.py \
-            --output-dir monitoring/line_briefing
+          today=$(TZ=Asia/Tokyo date +%F)
+          clock=$(TZ=Asia/Tokyo date +%H%M)
+          echo "date=$today" >> "$GITHUB_OUTPUT"
+          mode=check
+          if [ "$GITHUB_REF" = "refs/heads/$DEFAULT_BRANCH" ]; then
+            git fetch origin "$DEFAULT_BRANCH"
+            git reset --hard FETCH_HEAD
+            if [[ "$clock" > 0659 ]]; then
+              case "$CRON" in
+                '0 22 * * *') mode=send ;;
+                '10 22 * * *') [[ "$clock" < 0710 ]] || mode=recover ;;
+                '15 22 * * *') [[ "$clock" < 0715 ]] || mode=final ;;
+                '') [[ "$MANUAL_SEND" != true ]] || mode=final ;;
+              esac
+            fi
+          fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+          if [[ "$mode" = recover || "$mode" = final ]] &&
+            [ ! -s "projects/project-001-ai-secretary/briefings/$today.md" ]; then
+            echo 'generate=true' >> "$GITHUB_OUTPUT"
+          fi
+          echo "JST $today $clock: $mode"
+
+  recover-report:
+    needs: plan
+    if: ${{ needs.plan.outputs.generate == 'true' }}
+    permissions:
+      contents: write
+    uses: ./.github/workflows/daily-briefing.yml
+    secrets: inherit
+
+  delivery:
+    needs: [plan, recover-report]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    concurrency:
+      group: line-briefing-delivery-${{ github.ref }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - name: 最新の本番記録を取得
+        id: refresh
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          if [ "$GITHUB_REF" = "refs/heads/$DEFAULT_BRANCH" ]; then
+            git fetch origin "$DEFAULT_BRANCH"
+            git reset --hard FETCH_HEAD
+          fi
+
+      - name: 当日分を送信して受理を記録
+        id: send
+        if: ${{ needs.plan.outputs.mode != 'check' }}
+        continue-on-error: true
+        env:
+          MODE: ${{ needs.plan.outputs.mode }}
+          TARGET_DATE: ${{ needs.plan.outputs.date }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
+        run: |
+          marker=data/project-001-ai-secretary/last_line_briefing_sent_jst.txt
+          test "$(TZ=Asia/Tokyo date +%F)" = "$TARGET_DATE"
+          if [ -f "$marker" ] && grep -Fxq "$TARGET_DATE" "$marker"; then
+            echo "本日分は記録済みです。"
+            exit 0
+          fi
+          attempts=1
+          if [ "$MODE" = recover ]; then attempts=3; fi
+          python3 automation/scripts/send_line_notification.py "$TARGET_DATE" --attempts "$attempts"
+          git config user.name "FieldRise-AI-Secretary"
+          git config user.email "ai-secretary@fieldrise.local"
+          for attempt in 1 2 3; do
+            if git fetch origin "$DEFAULT_BRANCH"; then
+              git reset --hard FETCH_HEAD
+              if [ -f "$marker" ] && grep -Fxq "$TARGET_DATE" "$marker"; then
+                exit 0
+              fi
+              test "$(TZ=Asia/Tokyo date +%F)" = "$TARGET_DATE"
+              mkdir -p "$(dirname "$marker")"
+              printf '%s\n' "$TARGET_DATE" > "$marker"
+              git add "$marker"
+              git commit -m "AI秘書: LINE定時報告送信済み $TARGET_DATE"
+              if git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"; then
+                exit 0
+              fi
+            fi
+            if [ "$attempt" -lt 3 ]; then sleep "$attempt"; fi
+          done
+          exit 1
+
+      - name: 送信済み記録を読み戻して監視レポートを作成
+        if: ${{ !cancelled() && steps.refresh.outcome == 'success' }}
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          MODE: ${{ needs.plan.outputs.mode }}
+          TARGET_DATE: ${{ needs.plan.outputs.date }}
+          SEND_OUTCOME: ${{ steps.send.outcome }}
+        run: |
+          if [ "$GITHUB_REF" = "refs/heads/$DEFAULT_BRANCH" ]; then
+            git fetch origin "$DEFAULT_BRANCH"
+            git reset --hard FETCH_HEAD
+          fi
+          flags=()
+          if [ "$MODE" = final ] && [ "$(TZ=Asia/Tokyo date +%F)" = "$TARGET_DATE" ]; then
+            flags+=(--final)
+          fi
+          python3 automation/scripts/monitor_line_briefing.py "${flags[@]}" \
+            --send-outcome "$SEND_OUTCOME"
 
       - name: 監視レポートを成果物として保存
         if: ${{ always() }}
         uses: actions/upload-artifact@v4
         with:
-          name: line-briefing-monitor-${{ github.run_id }}
+          name: line-briefing-monitor-${{ github.run_id }}-${{ github.run_attempt }}
           path: monitoring/line_briefing/
           if-no-files-found: error
           retention-days: 14
-
-      - name: 未送信をワークフロー失敗として明示
-        if: ${{ steps.monitor.outcome == 'failure' }}
-        run: |
-          echo "7:05 JST監視: 本日のLINE定時報告が送信済みとして確認できません。"
-          echo "成果物のJSON/Markdownレポートを確認してください。"
-          exit 1
