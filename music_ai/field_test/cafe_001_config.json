@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "stream": "FIELD TEST",
+  "status": "blocked_pending_verified_settings",
+  "model": "v6",
+  "instrumental": true,
+  "generations_per_week": 1,
+  "expected_tracks": 2,
+  "settings": {
+    "style": null,
+    "lyrics": null,
+    "negative_style": null,
+    "bpm": null,
+    "duration_seconds": null,
+    "weirdness": null,
+    "style_influence": null,
+    "safe_zone": null,
+    "strong": null
+  },
+  "policy": {
+    "no_extra_purchase": true,
+    "no_max_mode": true,
+    "no_publish": true,
+    "no_retry_generation": true,
+    "idempotency_key_template": "fieldrise-field-test-{iso_week_year}-W{iso_week}-{series}"
+  },
+  "sources": [
+    {
+      "path": "docs/ayaka/handover/2026-08-28_cafe_001_002_reproduction_handover.md",
+      "blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78"
+    },
+    {
+      "path": "music_ai/analysis/cafe/2026-08-28_final_reproduction_system_regression.md",
+      "blob_sha": "daff625d8d37c87fc3f96657397903cfc4b6cc34"
+    },
+    {
+      "path": "music_ai/analysis/cafe/2026-09-06_011_012_001-E01_analysis_report.md",
+      "blob_sha": "abe49f312f5204e4695892fc7a24522abbc3da77"
+    }
+  ],
+  "series": "001",
+  "experiment": "001-E02",
+  "change_variable": "bass harmonic content",
+  "design_notes": [
+    "Preserve 011 bass-only dead-centered first 2 seconds and piano entrance at 2 seconds.",
+    "Proposed additions: sub-bass frequency focus; warm rounded tone; low-pass filtered character."
+  ]
+}
