@@ -1,6 +1,6 @@
-# 2026-12-03（木）朝の定時報告
+# 2026-12-04（金）朝の定時報告
 
-**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 02:51 JST
+**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 19:41 JST
 
 ---
 
@@ -16,14 +16,14 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 | 日付 | 天気 | 最高/最低気温 | 降水量 | 降水確率 | 最大風速 |
 |---|---|---|---|---|---|
-| 2026-12-03（木） | 霧雨（強） | 18.1°C / 12.1°C | 2.5mm | 88% | 9.8km/h |
-| 2026-12-04（金） | 一部曇り | 14.6°C / 8.9°C | 0.0mm | 8% | 7.9km/h |
-| 2026-12-05（土） | 曇り | 16.7°C / 6.3°C | 0.0mm | 4% | 7.0km/h |
-| 2026-12-06（日） | 雷雨 | 21.4°C / 12.6°C | 27.5mm | 86% | 11.6km/h |
-| 2026-12-07（月） | にわか雨（弱） | 21.3°C / 15.0°C | 16.7mm | 89% | 14.3km/h |
+| 2026-12-04（金） | 一部曇り | 14.2°C / 7.6°C | 0.0mm | 12% | 14.4km/h |
+| 2026-12-05（土） | 曇り | 18.1°C / 8.0°C | 0.0mm | 32% | 9.0km/h |
+| 2026-12-06（日） | 雨（強） | 20.9°C / 17.0°C | 64.0mm | 96% | 15.8km/h |
+| 2026-12-07（月） | にわか雨 | 19.9°C / 14.7°C | 44.73mm | 94% | 12.3km/h |
+| 2026-12-08（火） | にわか雨 | 19.1°C / 14.1°C | 17.1mm | 73% | 12.7km/h |
 
 **【農業アラート】**
-- 降水確率70%以上。屋外作業の予定調整をおすすめします。
+- 2026-12-06に大雨予想（64.0mm）。排水対策をご検討ください。
 
 
 ---
@@ -32,21 +32,21 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 **国内AIニュース**
 
-- [MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？](https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html) — ITmedia AI+
-- [AIエージェントの利用量・コスト、IDまでを一元管理 「Kong Konnect」に6つの新機能](https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html) — ITmedia AI+
-- [NVIDIA「がんの新たな原因を解明する」オープンモデルを発表 「Nemotron 4」シリーズや同社初の意思決定モデルなども登場](https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/) — ITmedia AI+
-- [AWSからAIネイティブなオフィススイート 「Quick Docs」「Quick Sheets」「Quick Slides」提供へ](https://www.itmedia.co.jp/news/article/2612/02/2000003640/) — ITmedia AI+
-- [Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に](https://www.itmedia.co.jp/news/article/2612/02/2000003635/) — ITmedia AI+
-- [AWSからオープンモデル「Amazon Ergo」登場 ねらうは“中国の牙城”切り崩し？](https://www.itmedia.co.jp/aiplus/article/2612/02/2000003612/) — ITmedia AI+
+- [「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう](https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/) — ITmedia AI+
+- [横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に](https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html) — ITmedia AI+
+- [2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク](https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html) — ITmedia AI+
+- [AWSとOpenAIが協力してFDEを展開へ](https://www.itmedia.co.jp/news/article/2612/04/2000003712/) — ITmedia AI+
+- [始動した「約3兆円」の新データセンター計画 “政府戦略”に基づき展開、建設地は？](https://www.itmedia.co.jp/business/articles/2612/04/news074.html) — ITmedia AI+
+- [富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」](https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/) — ITmedia AI+
 
 **海外AIニュース**
 
-- [AI software factories still need human help, says Sonar CEO Tariq Shaukat](https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/) — TechCrunch AI
-- [Nvidia CEO Jensen Huang’s hearing in a word: Yikes](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/) — TechCrunch AI
-- [Instagram cracks down on undisclosed realistic AI-generated content](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/) — TechCrunch AI
-- [OpenAI rolls out Dots agent to ChatGPT Plus](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/) — TechCrunch AI
-- [AWS is making Anthropic Claude available on-premises for the first time](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/) — TechCrunch AI
-- [Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture](https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/) — TechCrunch AI
+- [Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/) — TechCrunch AI
+- [Jensen Huang lied to Congress and should be prosecuted, Warren says](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/) — TechCrunch AI
+- [Vibe-coding startups look to advertising for growth, but spam risks loom](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/) — TechCrunch AI
+- [The most important indicator in AI hasn’t turned red yet](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/) — TechCrunch AI
+- [Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/) — TechCrunch AI
+- [‘The board did not ask me to leave,’ Jensen Huang says](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/) — TechCrunch AI
 
 
 ---
@@ -65,10 +65,10 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 ## 4. 本日のワンポイントコメント
 
 🌾 **農業**
-雨の予報です。屋外作業の予定調整をおすすめします。
+良好な天気が予想されます。農作業を進めるのに適した一日です。
 
 🎵 **音楽**
-朝です。Cafeシリーズのコンセプト整理に集中するのに適した時間帯です。
+週末です。Cafeシリーズのアイデアを整理するのに適した一日です。
 
 🤖 **システム**
 GitHub・各システムは正常稼働中です。

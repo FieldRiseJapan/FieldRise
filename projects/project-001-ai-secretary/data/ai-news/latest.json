@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-03T02:51:21.670645+09:00",
+  "collected_at": "2026-12-04T19:41:06.008076+09:00",
   "total_items": 24,
   "errors": [
     {
@@ -11,194 +11,194 @@
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
-      "published": "2026-12-02T17:30:00+09:00",
-      "summary": "Anthropicは、「Claude」と「Claude Code」でMCPサーバの幾つかの新機能が利用できるようになったと発表した。発表されたのは、MCPサーバがスキルも提供できる「Skills over MCP」機能のパブリックβ版と、MCPサーバがより長時間のインタラクティブな作業を処理できる「Tasks」「Elicitation」機能の正式版などだ。"
+      "title": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+      "published": "2026-12-04T16:36:58+09:00",
+      "summary": "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "AIエージェントの利用量・コスト、IDまでを一元管理 「Kong Konnect」に6つの新機能",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
-      "published": "2026-12-02T17:00:00+09:00",
-      "summary": "Kongは、API・AI接続管理プラットフォーム「Kong Konnect」のAI管理機能を拡充した。AIエージェントやMCPサーバなどが複雑に連携する環境において、アクセス権限や認証情報、AIの利用コスト、個々の処理の実行状況を一元的に管理できるようにする。"
+      "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
+      "published": "2026-12-04T16:00:00+09:00",
+      "summary": "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表 「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/",
-      "published": "2026-12-02T16:56:09+09:00",
-      "summary": "NVIDIAは、微細な遺伝情報を捉え「がんの新たな原因を解明する」という医療・生物学分野向けのオープンモデル「CodonFM 5B」など新モデルを続々発表した。"
+      "title": "2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
+      "published": "2026-12-04T15:00:00+09:00",
+      "summary": "米Forresterが2027年のセキュリティとリスクに関する予測を発表した。AIに重要な判断を任せた企業が過失を問われる訴訟で、CEOの退任や取締役会の刷新に発展するおそれがあるという。残る2つの予測では、攻撃者がいなくても起きる大規模な障害に、多くの組織が備えられていないと指摘している。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "AWSからAIネイティブなオフィススイート 「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
-      "published": "2026-12-02T15:21:43+09:00",
-      "summary": "米Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。"
+      "title": "AWSとOpenAIが協力してFDEを展開へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+      "published": "2026-12-04T14:08:28+09:00",
+      "summary": "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
-      "published": "2026-12-02T14:32:51+09:00",
-      "summary": "Googleは、無料分析ツール「Google Search Console」の機能を拡充し、「AIモード」や「AI Overviews」など生成AI検索機能からのクリック数とクリック率（CTR）を世界で確認できるようにしたと発表した。また、検索の「優先するニュース提供元」とDiscoverの「フォロー」を「Favorites」に統合する。"
+      "title": "始動した「約3兆円」の新データセンター計画 “政府戦略”に基づき展開、建設地は？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html",
+      "published": "2026-12-04T13:30:00+09:00",
+      "summary": "データセンター事業者のAirTrunkが、日本国内に約3兆円を投じてデータセンターを新設することが分かった。政府の戦略に基づき、複数エリアに建設する。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "AWSからオープンモデル「Amazon Ergo」登場 ねらうは“中国の牙城”切り崩し？",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003612/",
-      "published": "2026-12-02T14:02:58+09:00",
-      "summary": "米Amazon Web Services（AWS）は、米国ラスベガスで開催中の年次イベント「re:Invent 2026」で、オープンモデル「Amazon Ergo」を発表した。"
+      "title": "富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
+      "published": "2026-12-04T12:49:26+09:00",
+      "summary": "富士通は、自社でフルスクラッチから学習した国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表した。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "現場の3Dデータとデジタルツインをつなぎ、フィジカルAI導入へ",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news023.html",
-      "published": "2026-12-02T13:00:00+09:00",
-      "summary": "bestatは、アイ・ディー・クロスリンクと産業現場における3Dデータ活用の推進に向けた協業を開始した。現場の計測からデジタルツイン上での検証、最適化までを一貫して支援し、製造現場におけるフィジカルAIの導入を見据えた取り組みを進める。"
+      "title": "熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
+      "published": "2026-12-04T11:00:00+09:00",
+      "summary": "アクセラテクノロジは、神奈川機器工業における検図業務専用のAIアプリの導入事例を発表した。過去の承認済み図面や仕様書、熟練者の判断ノウハウを活用し、マルチモーダル生成AIによる図面の照合を通じて、検図業務の効率化と設計品質の向上を目指す。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "みずほFGが構想する「数千体のAIエージェント」、アクセス権限から利用コストまでをどう管理？",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html",
-      "published": "2026-12-02T12:45:00+09:00",
-      "summary": "AIエージェントの市民開発が広がると、業務システムへのアクセス権限や大規模言語モデル（LLM）の利用コストなどをどう管理するかが課題になる。将来的に数千規模のAIエージェントの活用を構想するみずほフィナンシャルグループは、どのような仕組みを整備しているのか。"
+      "title": "OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
+      "published": "2026-12-04T10:47:40+09:00",
+      "summary": "OpenAIは、AIモデルのアライメント評価手法を解説するブログを公開した。既知リスクの定型テスト、学習・運用時の行動監視、AIエージェントによる敵対的監査の3手法を組み合わせているという。高性能化に伴いAIがテストを見抜く割合が高まっており、評価手法の改善に注力する方針だ。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "ゲーミングPCなど全10商品が特価！ パソコンショップSEVEN、12月3日に最大7万円オフ",
-      "url": "https://ascii.jp/elem/000/004/456/4456495/?rss",
-      "published": "2026-12-03T00:00:00+09:00",
-      "summary": "パソコンショップSEVENは、12月3日0時から23時59分まで全10商品を対象に限定セールを開催。Ryzen 7 9700X・RTX 5080搭載PCは7万円引きの税抜67万9800円。RTX 5070搭載モデルは4万3000円引き、Ryzen 9 9900X搭載モデルは1万8000円引きで販売する。"
+      "title": "ペンも付属の大型Androidタブがコスパ良すぎ！ レノボ「Idea Tab Plus」が約4万5000円",
+      "url": "https://ascii.jp/elem/000/004/458/4458180/?rss",
+      "published": "2026-12-04T19:35:00+09:00",
+      "summary": "大画面で動画を楽しんだり、ペンでお絵描きしたり、さまざまな用途で使える“コスパ良すぎ”なAndroidタブレットが、Amazonブラックフライデーで24％の割引中。レノボ製で性能もなかなか！"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "ずーっと配合が楽しい！『DQモンスターズ４』古参ファンから見ても傑作と言い切れる“満足感”【PCゲームレビュー】",
-      "url": "https://ascii.jp/elem/000/004/454/4454811/?rss",
-      "published": "2026-12-03T00:00:00+09:00",
-      "summary": "スクウェア・エニックスの『ドラゴンクエストモンスターズ４ 枯れ⽊の国のビアンカ・フローラ』が12月3日に発売する。PC（Steam）版を先行プレイする機会を得たので、レビューをお届けしよう。"
+      "title": "Switch感覚でスマホゲーを遊びたい！ Android・iOS両対応のGameSir製スマホコントローラーがブラックフライデーセールで15％オフ",
+      "url": "https://ascii.jp/elem/000/004/458/4458124/?rss",
+      "published": "2026-12-04T19:30:00+09:00",
+      "summary": "Amazon.co.jpにて、GameSirのスマホコントローラー「GameSir X5 Lite」が販売中だ。過去価格は5299円だが、ブラックフライデーセールにより15％オフの4499円で購入できる（12月4日時点）。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "Switch 2版『モンハンワイルズ』はすべてのハンターが体験すべき新たな到達点だ",
-      "url": "https://ascii.jp/elem/000/004/451/4451629/?rss",
-      "published": "2026-12-03T00:00:00+09:00",
-      "summary": "カプコンのNintendo Switch 2 版『モンスターハンターワイルズ』が2026年12月4日に発売する。先行プレイする機会を得たので、PS5版と比べてどう感じられたのかなどの感想をお届けしよう。"
+      "title": "SPトップのYOUTUBE枠",
+      "url": "https://ascii.jp/elem/000/004/000/4000004/?rss",
+      "published": "2025-09-26T19:00:00+09:00",
+      "summary": "トップ動画枠"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "RTX 5070でこの値段？ しかも画面は有機EL。LenovoのAmazon限定「Legion 5」が21万9780円",
-      "url": "https://ascii.jp/elem/000/004/456/4456652/?rss",
-      "published": "2026-12-02T22:30:00+09:00",
-      "summary": "LenovoのゲーミングノートPC「Legion 5（83Q7008GJP）」がAmazonのブラックフライデーセールの対象に。過去価格274,800円から20％オフの219,780円で販売中。Ryzen 7 250とGeForce RTX 5070 Laptop GPUを搭載し、15.3型の有機ELディスプレーは2560×1600ドット、165Hz駆動に対応する。これだけの装備ながら、本体は厚さ"
+      "title": "トップPC動画枠",
+      "url": "https://ascii.jp/elem/000/004/000/4000002/?rss",
+      "published": "2025-10-01T19:20:00+09:00",
+      "summary": "トップ動画枠"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "コントローラーまで組み替えられるポータブルゲーミングPC！ メモリ64GB・2TB SSD搭載の「AYANEO 3」が20万円切り",
-      "url": "https://ascii.jp/elem/000/004/456/4456602/?rss",
-      "published": "2026-12-02T21:50:00+09:00",
-      "summary": "AYANEOのポータブルゲーミングPC「AYANEO 3 バリューパック」がAmazonのブラックフライデーセールの対象に。参考価格211,909円から8％オフの194,956円で販売中。AMD Ryzen AI 9 HX 370と64GBメモリ、2TB SSDを搭載。コントローラーモジュールを付け替えて、遊ぶゲームや自分の好みに合わせてボタン配置を変更できる。性能だけでなく、操作性にもこだわって"
+      "title": "Switch 2やPC対応の定番ゲームコントローラー、背面ボタンなど搭載で4000円台！ ブラックフライデーセールで41％オフ",
+      "url": "https://ascii.jp/elem/000/004/458/4458102/?rss",
+      "published": "2026-12-04T19:15:00+09:00",
+      "summary": "Amazon.co.jpにて、Nintendo Switch 2対応コントローラー「BIGBIG WON CHOCO」が販売中だ。過去価格は6999円だが、ブラックフライデーセールにより41％オフの4157円で購入できる（12月4日時点）。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "発売1週間前「レイトン教授と蒸気の新世界」Switch 2版が14％オフ！ 再起動する英国紳士のナゾ解きアドベンチャー",
-      "url": "https://ascii.jp/elem/000/004/457/4457363/?rss",
-      "published": "2026-12-02T21:00:00+09:00",
-      "summary": "Amazon.co.jpにて、レベルファイブが12月10日に発売する『レイトン教授と蒸気の新世界』が予約受付中です。Nintendo Switch 2版が14％オフでお買い得！"
+      "title": "柔らかな肌触りと暖かさが好評！ チャンピオンのボアフリースが5000円台、とりあえずで買える価格【Amazonブラックフライデーセール】",
+      "url": "https://ascii.jp/elem/000/004/458/4458129/?rss",
+      "published": "2026-12-04T19:00:00+09:00",
+      "summary": "Amazon.co.jpでチャンピオンの「アウター ボアフリース ジップフーデッドジャケット」がブラックフライデーセール中。毛足が長くふわふわで暖かい一着が、参考価格9350円のところ41％オフの5552円となっています。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "ブラウンのプレミアムシェーバーが3万円切り。シリーズ9ならではの深剃りにアルコール洗浄器も",
-      "url": "https://ascii.jp/elem/000/004/456/4456542/?rss",
-      "published": "2026-12-02T20:50:00+09:00",
-      "summary": "ブラウンの電気シェーバー「シリーズ9 SPORT+（9360cc）」がAmazonのブラックフライデーセールの対象に。過去価格64,800円から54％オフの29,800円で販売中。アゴ下まで密着するコンパクトヘッドと特許技術の極薄網刃で、肌にやさしい深剃りを実現する。アルコール洗浄器も付属しており、プレミアムモデルへの買い替えを考えている人にはうれしい35,000円引きだ。"
+      "title": "初めてのゲーミングヘッドセットは「Logicool G PRO X」で決まり！ ブラックフライデーセールで1万円切り【過去1ヵ月で1000点以上売れてます】",
+      "url": "https://ascii.jp/elem/000/004/458/4458075/?rss",
+      "published": "2026-12-04T19:00:00+09:00",
+      "summary": "Amazon.co.jpにて、Logicool Gのゲーミングヘッドセット「Logicool G PRO X」が販売中だ。過去価格は1万3753円だが、ブラックフライデーセールにより29％オフの9781円で購入できる（12月4日時点）。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "シリーズ完全網羅の永久保存版『ぎゃる☆がん すいっちこれくしょん』が2027年4月8日にSwitchで発売決定！豪華限定版も登場",
-      "url": "https://ascii.jp/elem/000/004/457/4457407/?rss",
-      "published": "2026-12-02T20:40:00+09:00",
-      "summary": "2026年12月2日、インティ・クリエイツは、Nintendo Switch用パッケージソフト『ぎゃる☆がん すいっちこれくしょん』を2027年4月8日に発売すると発表。価格は通常版が5940円／限定版が1万2980円となる。"
+      "title": "1食あたり約232円！ 松屋「牛めしの具」がブラックフライデーで30％オフ",
+      "url": "https://ascii.jp/elem/000/004/458/4458046/?rss",
+      "published": "2026-12-04T19:00:00+09:00",
+      "summary": "松屋の冷凍牛めしの具20食セットがAmazonブラックフライデーセールで30％オフ。秘伝の特製プレミアムタレを使用し、1食あたり約232円で販売中です。"
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "published": "2026-12-03T02:02:00+09:00",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "published": "2026-12-04T09:35:52+09:00",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "published": "2026-12-03T01:55:23+09:00",
-      "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "published": "2026-12-04T09:14:12+09:00",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "published": "2026-12-03T01:00:00+09:00",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "published": "2026-12-04T07:22:38+09:00",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "published": "2026-12-02T23:35:00+09:00",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots"
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "published": "2026-12-04T04:59:55+09:00",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "published": "2026-12-02T23:00:00+09:00",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time."
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "published": "2026-12-04T04:52:11+09:00",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "published": "2026-12-02T22:01:50+09:00",
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "published": "2026-12-04T02:36:34+09:00",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Motional goes driverless in Las Vegas",
-      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-      "published": "2026-12-02T22:00:00+09:00",
-      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber."
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "published": "2026-12-04T01:40:08+09:00",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nv"
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "published": "2026-12-02T22:00:00+09:00",
-      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research."
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "published": "2026-12-04T01:27:49+09:00",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million."
     }
   ]
 }
