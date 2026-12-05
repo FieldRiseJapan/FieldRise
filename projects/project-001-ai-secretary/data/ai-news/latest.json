@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-04T19:41:06.008076+09:00",
+  "collected_at": "2026-12-05T11:56:13.096335+09:00",
   "total_items": 24,
   "errors": [
     {
@@ -8,6 +8,22 @@
     }
   ],
   "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+      "published": "2026-12-05T08:00:00+09:00",
+      "summary": "ローソンはロボットを使用して調理したラーメンを販売する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+      "published": "2026-12-05T07:00:00+09:00",
+      "summary": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。"
+    },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
@@ -57,84 +73,116 @@
       "summary": "富士通は、自社でフルスクラッチから学習した国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表した。"
     },
     {
-      "source": "ITmedia AI+",
+      "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
-      "published": "2026-12-04T11:00:00+09:00",
-      "summary": "アクセラテクノロジは、神奈川機器工業における検図業務専用のAIアプリの導入事例を発表した。過去の承認済み図面や仕様書、熟練者の判断ノウハウを活用し、マルチモーダル生成AIによる図面の照合を通じて、検図業務の効率化と設計品質の向上を目指す。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "lang": "ja",
-      "title": "OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
-      "published": "2026-12-04T10:47:40+09:00",
-      "summary": "OpenAIは、AIモデルのアライメント評価手法を解説するブログを公開した。既知リスクの定型テスト、学習・運用時の行動監視、AIエージェントによる敵対的監査の3手法を組み合わせているという。高性能化に伴いAIがテストを見抜く割合が高まっており、評価手法の改善に注力する方針だ。"
+      "title": "GPS内蔵なのでこれ買っておけばOK！ 格安スマートウォッチの決定版がブラックフライデーで1万円切り",
+      "url": "https://ascii.jp/elem/000/004/458/4458208/?rss",
+      "published": "2026-12-05T11:00:00+09:00",
+      "summary": "GPSを搭載するなど、格安スマートウォッチ／スマートバンドの中でも決定版的存在のファーウェイ「HUAWEI Band 11 Pro」がAmazonブラックフライデーで1万円切り。これは「買い！」なので紹介します。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "ペンも付属の大型Androidタブがコスパ良すぎ！ レノボ「Idea Tab Plus」が約4万5000円",
-      "url": "https://ascii.jp/elem/000/004/458/4458180/?rss",
-      "published": "2026-12-04T19:35:00+09:00",
-      "summary": "大画面で動画を楽しんだり、ペンでお絵描きしたり、さまざまな用途で使える“コスパ良すぎ”なAndroidタブレットが、Amazonブラックフライデーで24％の割引中。レノボ製で性能もなかなか！"
+      "title": "3000円で3000円分のお食事券！ 大阪王将の福袋、さらにグッズ4点も付いてくる！",
+      "url": "https://ascii.jp/elem/000/004/458/4458131/?rss",
+      "published": "2026-12-05T11:00:00+09:00",
+      "summary": "大阪王将は12月12日から、ぎょざ・ぎょざおとのコラボ福袋を数量限定で販売。店舗版は限定グッズ、通販版は冷凍点心4種入りで、どちらも3000円分のお食事券が付きます。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "Switch感覚でスマホゲーを遊びたい！ Android・iOS両対応のGameSir製スマホコントローラーがブラックフライデーセールで15％オフ",
-      "url": "https://ascii.jp/elem/000/004/458/4458124/?rss",
-      "published": "2026-12-04T19:30:00+09:00",
-      "summary": "Amazon.co.jpにて、GameSirのスマホコントローラー「GameSir X5 Lite」が販売中だ。過去価格は5299円だが、ブラックフライデーセールにより15％オフの4499円で購入できる（12月4日時点）。"
+      "title": "Amazonのプライベートブランドの謎コーラは1本約70円なら買い……なのかな",
+      "url": "https://ascii.jp/elem/000/004/458/4458207/?rss",
+      "published": "2026-12-05T10:30:00+09:00",
+      "summary": "Amazonブラックフライデーで、安くなっているなら、ちょっと謎な飲み物も挑戦したくなる!? というわけで、AmazonのPB「by Amazon」のゼロカロリーコーラを紹介。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "SPトップのYOUTUBE枠",
-      "url": "https://ascii.jp/elem/000/004/000/4000004/?rss",
-      "published": "2025-09-26T19:00:00+09:00",
-      "summary": "トップ動画枠"
+      "title": "【忍者の要素はどこに？】話題のオシャレな調理器「ニンジャクリスピー」がポイント込みで1万7000円台なら買い！",
+      "url": "https://ascii.jp/elem/000/004/458/4458206/?rss",
+      "published": "2026-12-05T10:00:00+09:00",
+      "summary": "SNSでも話題になっている、ちょっとオシャレなノンフライヤー「ニンジャクリスピー」がポイント込みなら大幅割引！ ちょっと変わったスタイルやカラフルな色が選べるのも人気の理由です！"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "トップPC動画枠",
-      "url": "https://ascii.jp/elem/000/004/000/4000002/?rss",
-      "published": "2025-10-01T19:20:00+09:00",
-      "summary": "トップ動画枠"
+      "title": "【今月の自作PCレシピ】約31万円でここまでできる！ 総メモリー80GBのローカルLLM自作レシピ",
+      "url": "https://ascii.jp/elem/000/004/457/4457026/?rss",
+      "published": "2026-12-05T10:00:00+09:00",
+      "summary": "秋葉原の主要パーツショップ店員に聞いたオススメパーツ構成を紹介。コスト重視の激安から、最新ゲームをヌルヌル表示でプレイできるゲーミング構成まで、さまざまなPC構成をお届けしよう。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "Switch 2やPC対応の定番ゲームコントローラー、背面ボタンなど搭載で4000円台！ ブラックフライデーセールで41％オフ",
-      "url": "https://ascii.jp/elem/000/004/458/4458102/?rss",
-      "published": "2026-12-04T19:15:00+09:00",
-      "summary": "Amazon.co.jpにて、Nintendo Switch 2対応コントローラー「BIGBIG WON CHOCO」が販売中だ。過去価格は6999円だが、ブラックフライデーセールにより41％オフの4157円で購入できる（12月4日時点）。"
+      "title": "【1万円以上するけど至福】高級テンキー買わないですか？ 数字をひたすら打つ楽しさ、存分に味わえます",
+      "url": "https://ascii.jp/elem/000/004/458/4458125/?rss",
+      "published": "2026-12-05T09:30:00+09:00",
+      "summary": "最近のキーボードはテンキーレスが中心で困るというお嘆きの方に「外付けテンキー」オススメします！ ちょっと高価だけど、数字を打つたびに至福の時が味わえるテンキー、ブラックフライデーで安くなっているチャンスで買いませんか？"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "柔らかな肌触りと暖かさが好評！ チャンピオンのボアフリースが5000円台、とりあえずで買える価格【Amazonブラックフライデーセール】",
-      "url": "https://ascii.jp/elem/000/004/458/4458129/?rss",
-      "published": "2026-12-04T19:00:00+09:00",
-      "summary": "Amazon.co.jpでチャンピオンの「アウター ボアフリース ジップフーデッドジャケット」がブラックフライデーセール中。毛足が長くふわふわで暖かい一着が、参考価格9350円のところ41％オフの5552円となっています。"
+      "title": "精神障害のある方が通う就労継続支援B型で「1日4時間未満」が66%だが利用期間に応じて通所日数は徐々に増加傾向【令和9年度報酬改定】",
+      "url": "https://ascii.jp/elem/000/004/458/4458227/?rss",
+      "published": "2026-12-05T09:00:00+09:00",
+      "summary": "精神障害のある方が通う就労継続支援B型で「1日4時間未満」が66%だが利用期間に応じて通所日数は徐々に増加傾向【令和9年度報酬改定】"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "初めてのゲーミングヘッドセットは「Logicool G PRO X」で決まり！ ブラックフライデーセールで1万円切り【過去1ヵ月で1000点以上売れてます】",
-      "url": "https://ascii.jp/elem/000/004/458/4458075/?rss",
-      "published": "2026-12-04T19:00:00+09:00",
-      "summary": "Amazon.co.jpにて、Logicool Gのゲーミングヘッドセット「Logicool G PRO X」が販売中だ。過去価格は1万3753円だが、ブラックフライデーセールにより29％オフの9781円で購入できる（12月4日時点）。"
+      "title": "有機EL・WQHD・240Hz・0.03ms！ ゲーミングモニター「LG UltraGear」が4万9800円",
+      "url": "https://ascii.jp/elem/000/004/457/4457870/?rss",
+      "published": "2026-12-05T09:00:00+09:00",
+      "summary": "LGのゲーミングモニター「LG UltraGear OLED 27GX704A-B」がAmazonのブラックフライデーセールの対象に。過去価格59,800円から17％オフの49,800円で販売中。26.5型の光沢有機ELパネルを採用し、WQHDの高精細な映像と240Hzの滑らかな表示を両立する。これだけのスペックを備えながら5万円を切る価格は魅力的だ。"
     },
     {
-      "source": "ASCII.jp AI",
-      "lang": "ja",
-      "title": "1食あたり約232円！ 松屋「牛めしの具」がブラックフライデーで30％オフ",
-      "url": "https://ascii.jp/elem/000/004/458/4458046/?rss",
-      "published": "2026-12-04T19:00:00+09:00",
-      "summary": "松屋の冷凍牛めしの具20食セットがAmazonブラックフライデーセールで30％オフ。秘伝の特製プレミアムタレを使用し、1食あたり約232円で販売中です。"
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "published": "2026-12-05T10:29:08+09:00",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "published": "2026-12-05T09:14:47+09:00",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "published": "2026-12-05T07:07:35+09:00",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "published": "2026-12-05T06:02:42+09:00",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "published": "2026-12-05T03:52:15+09:00",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "published": "2026-12-04T22:00:00+09:00",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
     },
     {
       "source": "TechCrunch AI",
@@ -151,54 +199,6 @@
       "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
       "published": "2026-12-04T09:14:12+09:00",
       "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "published": "2026-12-04T07:22:38+09:00",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "published": "2026-12-04T04:59:55+09:00",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "published": "2026-12-04T04:52:11+09:00",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "published": "2026-12-04T02:36:34+09:00",
-      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "published": "2026-12-04T01:40:08+09:00",
-      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nv"
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "published": "2026-12-04T01:27:49+09:00",
-      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million."
     }
   ]
 }

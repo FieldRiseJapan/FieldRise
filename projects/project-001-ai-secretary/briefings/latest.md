@@ -1,6 +1,6 @@
-# 2026-12-04（金）朝の定時報告
+# 2026-12-05（土）朝の定時報告
 
-**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 19:41 JST
+**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 11:56 JST
 
 ---
 
@@ -16,14 +16,14 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 | 日付 | 天気 | 最高/最低気温 | 降水量 | 降水確率 | 最大風速 |
 |---|---|---|---|---|---|
-| 2026-12-04（金） | 一部曇り | 14.2°C / 7.6°C | 0.0mm | 12% | 14.4km/h |
-| 2026-12-05（土） | 曇り | 18.1°C / 8.0°C | 0.0mm | 32% | 9.0km/h |
-| 2026-12-06（日） | 雨（強） | 20.9°C / 17.0°C | 64.0mm | 96% | 15.8km/h |
-| 2026-12-07（月） | にわか雨 | 19.9°C / 14.7°C | 44.73mm | 94% | 12.3km/h |
-| 2026-12-08（火） | にわか雨 | 19.1°C / 14.1°C | 17.1mm | 73% | 12.7km/h |
+| 2026-12-05（土） | 曇り | 19.8°C / 7.1°C | 0.0mm | 53% | 13.3km/h |
+| 2026-12-06（日） | 雨（強） | 21.7°C / 16.8°C | 71.8mm | 100% | 17.2km/h |
+| 2026-12-07（月） | 雨 | 21.5°C / 15.7°C | 35.0mm | 99% | 15.5km/h |
+| 2026-12-08（火） | 雨（強） | 18.6°C / 13.8°C | 19.83mm | 84% | 12.8km/h |
+| 2026-12-09（水） | 霧雨 | 14.6°C / 11.4°C | 3.0mm | 56% | 18.7km/h |
 
 **【農業アラート】**
-- 2026-12-06に大雨予想（64.0mm）。排水対策をご検討ください。
+- 2026-12-06に大雨予想（71.8mm）。排水対策をご検討ください。
 
 
 ---
@@ -32,21 +32,21 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 **国内AIニュース**
 
+- [ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定](https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/) — ITmedia AI+
+- [ClaudeがApple Watchでの音声対話に対応 全プランで利用可](https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/) — ITmedia AI+
 - [「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう](https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/) — ITmedia AI+
 - [横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に](https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html) — ITmedia AI+
 - [2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク](https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html) — ITmedia AI+
 - [AWSとOpenAIが協力してFDEを展開へ](https://www.itmedia.co.jp/news/article/2612/04/2000003712/) — ITmedia AI+
-- [始動した「約3兆円」の新データセンター計画 “政府戦略”に基づき展開、建設地は？](https://www.itmedia.co.jp/business/articles/2612/04/news074.html) — ITmedia AI+
-- [富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」](https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/) — ITmedia AI+
 
 **海外AIニュース**
 
-- [Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/) — TechCrunch AI
-- [Jensen Huang lied to Congress and should be prosecuted, Warren says](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/) — TechCrunch AI
-- [Vibe-coding startups look to advertising for growth, but spam risks loom](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/) — TechCrunch AI
-- [The most important indicator in AI hasn’t turned red yet](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/) — TechCrunch AI
-- [Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/) — TechCrunch AI
-- [‘The board did not ask me to leave,’ Jensen Huang says](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/) — TechCrunch AI
+- [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/) — TechCrunch AI
+- [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) — TechCrunch AI
+- [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) — TechCrunch AI
+- [OpenAI is restricting its independent evaluators, Apollo Research exec says](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/) — TechCrunch AI
+- [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/) — TechCrunch AI
+- [The biggest obstacle to runaway AI is paying for compute](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/) — TechCrunch AI
 
 
 ---
