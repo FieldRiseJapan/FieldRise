@@ -7,9 +7,9 @@
   "generations_per_week": 1,
   "expected_tracks": 2,
   "settings": {
-    "style": null,
-    "lyrics": null,
-    "negative_style": null,
+    "style": "Instrumental cafe jazz BGM, BPM 80–86, warm acoustic upright bass, extremely soft natural acoustic tone. Start the track immediately at 0:00 with one clearly audible, soft upright bass note. The first sound must be upright bass. From 0:00 to 2.00 seconds, keep the arrangement to upright bass only: no piano, no drums, no melody, no other instruments, and no silence. The bass should remain continuously present through the first 2 seconds with a gentle rounded finger-plucked tone, sub-bass frequency focus, deep low-register focus, warm rounded tone, restrained upper harmonics, reduced bright upper-frequency character, intimate close acoustic sound, centered in the stereo field with a narrow stable mono-like image. At exactly 2.00 seconds, allow sparse soft acoustic piano to enter naturally, followed later by minimal soft brush drums, very few piano notes, long rests between phrases, calm neutral cafe atmosphere, voiceover-friendly, unobtrusive arrangement, gentle constant dynamics, seamless loop feeling.",
+    "lyrics": "",
+    "negative_style": "piano before 2 seconds, drums before 2 seconds, melody before 2 seconds, other instruments before 2 seconds, silence at intro, delayed bass entry, bass absent at 0:00, bass entering after the first sound, wide stereo bass, stereo movement, panning, left-right variation, stereo modulation, excessive upper harmonics, excessive high-frequency harmonics, bright bass tone, thin bass tone, sharp upper-frequency character, metallic string snap, hard bass attack, clicking, clacking, clutch-like sounds, mechanical noise, aggressive plucking, busy piano, dense melody, strong drums, cymbals, dramatic build, sudden fills, EDM, synth, guitar, vocal",
     "bpm": null,
     "duration_seconds": null,
     "weirdness": null,
@@ -36,13 +36,105 @@
     {
       "path": "music_ai/analysis/cafe/2026-09-06_011_012_001-E01_analysis_report.md",
       "blob_sha": "abe49f312f5204e4695892fc7a24522abbc3da77"
+    },
+    {
+      "path": "docs/momoka/instructions/latest_verification_prompt.md",
+      "blob_sha": "2c0a4047dec7ac5e4623a61d7095b1dc4b7342be"
     }
   ],
   "series": "001",
   "experiment": "001-E02",
   "change_variable": "bass harmonic content",
   "design_notes": [
-    "Preserve 011 bass-only dead-centered first 2 seconds and piano entrance at 2 seconds.",
-    "Proposed additions: sub-bass frequency focus; warm rounded tone; low-pass filtered character."
+    "Keep bass alone and centered through 0–2 seconds, with piano entering at 2.00 seconds.",
+    "013 changes only bass tone and harmonic wording per the CTO instruction. Confirm the actual 011 execution settings and prompt before enabling."
+  ],
+  "baseline": {
+    "candidate": "011",
+    "suno_url": "https://suno.com/s/FofW7czygqnbrunV",
+    "comparison_url": "https://suno.com/s/7S7MZn4WFUS1fuZk",
+    "source_blob_sha": "abe49f312f5204e4695892fc7a24522abbc3da77"
+  },
+  "documented_ranges": {
+    "bpm": [
+      80,
+      86
+    ],
+    "duration_seconds_approx": 60,
+    "weirdness": [
+      0,
+      5
+    ],
+    "style_influence": [
+      90,
+      95
+    ],
+    "source_blob_sha": "2c0a4047dec7ac5e4623a61d7095b1dc4b7342be"
+  },
+  "evidence": {
+    "model": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "d438dab7aa2b21845e01721c860611905a3795d7",
+      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+    },
+    "instrumental": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "2c0a4047dec7ac5e4623a61d7095b1dc4b7342be",
+      "basis": "CTO 013 instruction. Markdown bold markers omitted from the Style field."
+    },
+    "generations_per_week": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "d438dab7aa2b21845e01721c860611905a3795d7",
+      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+    },
+    "expected_tracks": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "d438dab7aa2b21845e01721c860611905a3795d7",
+      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+    },
+    "policy": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "d438dab7aa2b21845e01721c860611905a3795d7",
+      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+    },
+    "experiment": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "d438dab7aa2b21845e01721c860611905a3795d7",
+      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+    },
+    "change_variable": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "d438dab7aa2b21845e01721c860611905a3795d7",
+      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+    },
+    "design_notes": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "2c0a4047dec7ac5e4623a61d7095b1dc4b7342be",
+      "basis": "CTO 013 instruction. Markdown bold markers omitted from the Style field."
+    },
+    "style": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "2c0a4047dec7ac5e4623a61d7095b1dc4b7342be",
+      "basis": "CTO 013 instruction. Markdown bold markers omitted from the Style field."
+    },
+    "lyrics": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "2c0a4047dec7ac5e4623a61d7095b1dc4b7342be",
+      "basis": "CTO 013 instruction. Markdown bold markers omitted from the Style field."
+    },
+    "negative_style": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "2c0a4047dec7ac5e4623a61d7095b1dc4b7342be",
+      "basis": "CTO 013 instruction. Markdown bold markers omitted from the Style field."
+    }
+  },
+  "blockers": [
+    "bpm",
+    "duration_seconds",
+    "weirdness",
+    "style_influence",
+    "safe_zone",
+    "strong",
+    "actual_011_execution_manifest"
   ]
 }

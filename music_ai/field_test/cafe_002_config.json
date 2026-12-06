@@ -39,5 +39,59 @@
   "change_variable": "base layer onset",
   "design_notes": [
     "Target gradual low-mid layer density over first 8 seconds; sustained signal onset near 0.20 seconds."
+  ],
+  "evidence": {
+    "model": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "513d161e03032acc5dfce7005b723264cadc73c3",
+      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+    },
+    "instrumental": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "513d161e03032acc5dfce7005b723264cadc73c3",
+      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+    },
+    "generations_per_week": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "513d161e03032acc5dfce7005b723264cadc73c3",
+      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+    },
+    "expected_tracks": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "513d161e03032acc5dfce7005b723264cadc73c3",
+      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+    },
+    "policy": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "513d161e03032acc5dfce7005b723264cadc73c3",
+      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+    },
+    "experiment": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "513d161e03032acc5dfce7005b723264cadc73c3",
+      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+    },
+    "change_variable": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "513d161e03032acc5dfce7005b723264cadc73c3",
+      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+    },
+    "design_notes": {
+      "updated_on": "2026-12-06",
+      "source_blob_sha": "513d161e03032acc5dfce7005b723264cadc73c3",
+      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+    }
+  },
+  "blockers": [
+    "style",
+    "lyrics",
+    "negative_style",
+    "bpm",
+    "duration_seconds",
+    "weirdness",
+    "style_influence",
+    "safe_zone",
+    "strong",
+    "approved_002_execution_manifest"
   ]
 }
