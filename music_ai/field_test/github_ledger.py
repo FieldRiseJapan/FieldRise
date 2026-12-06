@@ -18,6 +18,9 @@ class GitHubLedger:
             raise ValueError("invalid ledger repository")
         if not token or branch in ("", "main", "master") or not re.fullmatch(r"[\w-]+", namespace):
             raise ValueError("dedicated ledger branch and credentials are required")
+        if not mock and (repository != "FieldRiseJapan/FieldRise-Cafe-Field-Test"
+                         or branch != "field-test-ledger" or namespace != "production"):
+            raise ValueError("production requires the single dedicated FIELD TEST repository and branch")
         self.base = f"https://api.github.com/repos/{repository}"
         self.branch = branch
         self.namespace = namespace

@@ -1,21 +1,26 @@
 {
   "schema_version": 1,
   "stream": "FIELD TEST",
-  "status": "blocked_pending_verified_settings",
+  "status": "blocked_pending_cto_approval",
   "model": "v6",
   "instrumental": true,
   "generations_per_week": 1,
   "expected_tracks": 2,
   "settings": {
-    "style": null,
-    "lyrics": null,
-    "negative_style": null,
-    "bpm": null,
-    "duration_seconds": null,
-    "weirdness": null,
-    "style_influence": null,
-    "safe_zone": null,
-    "strong": null
+    "style": "Instrumental intimate cafe jazz BGM, 123–125 BPM grid with a relaxed unaccented feel. Start a soft low-mid acoustic keys bed around 0.20 seconds. Add warm supportive upright bass before 0.5 seconds, under the keys. Introduce a few mellow acoustic piano notes within the first second, above the bed. Build density gradually across the first 8 seconds with overlapping tones and sparse phrases. Keep bass near center and keys moderately spread. Add quiet brushes after the first second at low volume. Preserve mid-low warmth, headroom, stable intimate dynamics and energy into the loop.",
+    "lyrics": "",
+    "negative_style": "vocals, speech, claps, snaps, clicks, vinyl noise, prolonged intro silence, bass-only intro, hard layer jumps, bright aggressive piano, fast piano runs, dominant solo, booming sub-bass, loud percussion, cymbal crashes, heavy compression, hard panning, synth lead, dramatic breakdown",
+    "bpm": [
+      123,
+      125
+    ],
+    "duration_seconds": 60,
+    "weirdness": 8,
+    "style_influence": 90,
+    "safe_zone": false,
+    "strong": false,
+    "variety": 0,
+    "personalize": false
   },
   "policy": {
     "no_extra_purchase": true,
@@ -34,24 +39,29 @@
     {
       "path": "music_ai/analysis/cafe/2026-08-28_final_reproduction_system_regression.md",
       "blob_sha": "daff625d8d37c87fc3f96657397903cfc4b6cc34"
+    },
+    {
+      "path": "music_ai/analysis/cafe/2026-08-15_001-002_canonical_main_reanalysis.md",
+      "blob_sha": "730bedeeb5d541ed0e70acc4a63cb1d8a62abd13"
     }
   ],
   "series": "002",
-  "experiment": "002-E01",
-  "change_variable": "base layer onset",
+  "experiment": "002-V6-B01",
+  "change_variable": "v6 baseline; no single-variable attribution",
   "design_notes": [
-    "Target gradual low-mid layer density over first 8 seconds; sustained signal onset near 0.20 seconds."
+    "New design: primary Main grid candidate 123–125, 60s comparable excerpt, restrained 8% variation and 90% style adherence.",
+    "Variety zero proposed for repeatable baseline. Safe Zone, Strong and Personalize have no independent connector mapping and must be omitted with CTO approval."
   ],
   "evidence": {
     "model": {
-      "updated_on": "2026-12-06",
-      "source_blob_sha": "513d161e03032acc5dfce7005b723264cadc73c3",
-      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "New design: primary Main grid candidate 123–125, 60s comparable excerpt, restrained 8% variation and 90% style adherence.",
+      "updated_on": "2026-12-06"
     },
     "instrumental": {
-      "updated_on": "2026-12-06",
-      "source_blob_sha": "513d161e03032acc5dfce7005b723264cadc73c3",
-      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "New design: primary Main grid candidate 123–125, 60s comparable excerpt, restrained 8% variation and 90% style adherence.",
+      "updated_on": "2026-12-06"
     },
     "generations_per_week": {
       "updated_on": "2026-12-06",
@@ -74,26 +84,77 @@
       "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
     },
     "change_variable": {
-      "updated_on": "2026-12-06",
-      "source_blob_sha": "513d161e03032acc5dfce7005b723264cadc73c3",
-      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "New design: primary Main grid candidate 123–125, 60s comparable excerpt, restrained 8% variation and 90% style adherence.",
+      "updated_on": "2026-12-06"
     },
     "design_notes": {
       "updated_on": "2026-12-06",
       "source_blob_sha": "513d161e03032acc5dfce7005b723264cadc73c3",
       "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+    },
+    "style": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "New design: primary Main grid candidate 123–125, 60s comparable excerpt, restrained 8% variation and 90% style adherence.",
+      "updated_on": "2026-12-06"
+    },
+    "lyrics": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "New design: primary Main grid candidate 123–125, 60s comparable excerpt, restrained 8% variation and 90% style adherence.",
+      "updated_on": "2026-12-06"
+    },
+    "negative_style": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "New design: primary Main grid candidate 123–125, 60s comparable excerpt, restrained 8% variation and 90% style adherence.",
+      "updated_on": "2026-12-06"
+    },
+    "bpm": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "New design: primary Main grid candidate 123–125, 60s comparable excerpt, restrained 8% variation and 90% style adherence.",
+      "updated_on": "2026-12-06"
+    },
+    "duration_seconds": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "New design: primary Main grid candidate 123–125, 60s comparable excerpt, restrained 8% variation and 90% style adherence.",
+      "updated_on": "2026-12-06"
+    },
+    "weirdness": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "New design: primary Main grid candidate 123–125, 60s comparable excerpt, restrained 8% variation and 90% style adherence.",
+      "updated_on": "2026-12-06"
+    },
+    "style_influence": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "New design: primary Main grid candidate 123–125, 60s comparable excerpt, restrained 8% variation and 90% style adherence.",
+      "updated_on": "2026-12-06"
+    },
+    "safe_zone": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "New design: primary Main grid candidate 123–125, 60s comparable excerpt, restrained 8% variation and 90% style adherence.",
+      "updated_on": "2026-12-06"
+    },
+    "strong": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "New design: primary Main grid candidate 123–125, 60s comparable excerpt, restrained 8% variation and 90% style adherence.",
+      "updated_on": "2026-12-06"
+    },
+    "variety": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "New design: primary Main grid candidate 123–125, 60s comparable excerpt, restrained 8% variation and 90% style adherence.",
+      "updated_on": "2026-12-06"
+    },
+    "personalize": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "New design: primary Main grid candidate 123–125, 60s comparable excerpt, restrained 8% variation and 90% style adherence.",
+      "updated_on": "2026-12-06"
     }
   },
   "blockers": [
-    "style",
-    "lyrics",
-    "negative_style",
-    "bpm",
-    "duration_seconds",
-    "weirdness",
-    "style_influence",
-    "safe_zone",
-    "strong",
-    "approved_002_execution_manifest"
-  ]
+    "cto_manifest_approval",
+    "scheduled_adapter_and_private_ledger_verification"
+  ],
+  "tempo": {
+    "editor_bpm": null,
+    "measured_bpm": null
+  }
 }

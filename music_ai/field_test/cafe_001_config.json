@@ -1,21 +1,26 @@
 {
   "schema_version": 1,
   "stream": "FIELD TEST",
-  "status": "blocked_pending_verified_settings",
+  "status": "blocked_pending_cto_approval",
   "model": "v6",
   "instrumental": true,
   "generations_per_week": 1,
   "expected_tracks": 2,
   "settings": {
-    "style": "Instrumental cafe jazz BGM, BPM 80–86, warm acoustic upright bass, extremely soft natural acoustic tone. Start the track immediately at 0:00 with one clearly audible, soft upright bass note. The first sound must be upright bass. From 0:00 to 2.00 seconds, keep the arrangement to upright bass only: no piano, no drums, no melody, no other instruments, and no silence. The bass should remain continuously present through the first 2 seconds with a gentle rounded finger-plucked tone, sub-bass frequency focus, deep low-register focus, warm rounded tone, restrained upper harmonics, reduced bright upper-frequency character, intimate close acoustic sound, centered in the stereo field with a narrow stable mono-like image. At exactly 2.00 seconds, allow sparse soft acoustic piano to enter naturally, followed later by minimal soft brush drums, very few piano notes, long rests between phrases, calm neutral cafe atmosphere, voiceover-friendly, unobtrusive arrangement, gentle constant dynamics, seamless loop feeling.",
+    "style": "Instrumental cafe jazz BGM, 80–86 BPM. Start immediately with a clearly audible soft acoustic upright bass. For 0–2 seconds use upright bass only, continuously present, dead-centered, narrow and stable. Warm rounded finger-plucked tone, deep low-register and sub-bass focus, restrained upper harmonics, intimate close acoustic recording. At 2 seconds introduce sparse soft acoustic piano naturally. Minimal soft brush drums enter later. Very few piano notes, long rests, gentle dynamics, neutral cafe mood, voiceover-friendly, seamless loop feeling.",
     "lyrics": "",
     "negative_style": "piano before 2 seconds, drums before 2 seconds, melody before 2 seconds, other instruments before 2 seconds, silence at intro, delayed bass entry, bass absent at 0:00, bass entering after the first sound, wide stereo bass, stereo movement, panning, left-right variation, stereo modulation, excessive upper harmonics, excessive high-frequency harmonics, bright bass tone, thin bass tone, sharp upper-frequency character, metallic string snap, hard bass attack, clicking, clacking, clutch-like sounds, mechanical noise, aggressive plucking, busy piano, dense melody, strong drums, cymbals, dramatic build, sudden fills, EDM, synth, guitar, vocal",
-    "bpm": null,
-    "duration_seconds": null,
-    "weirdness": null,
-    "style_influence": null,
-    "safe_zone": null,
-    "strong": null
+    "bpm": [
+      80,
+      86
+    ],
+    "duration_seconds": 60,
+    "weirdness": 5,
+    "style_influence": 95,
+    "safe_zone": false,
+    "strong": false,
+    "variety": 0,
+    "personalize": false
   },
   "policy": {
     "no_extra_purchase": true,
@@ -45,11 +50,11 @@
     }
   ],
   "series": "001",
-  "experiment": "001-E02",
-  "change_variable": "bass harmonic content",
+  "experiment": "001-V6-B01",
+  "change_variable": "v6 baseline; no single-variable attribution",
   "design_notes": [
-    "Keep bass alone and centered through 0–2 seconds, with piano entering at 2.00 seconds.",
-    "013 changes only bass tone and harmonic wording per the CTO instruction. Confirm the actual 011 execution settings and prompt before enabling."
+    "CTO instruction 009 design values and shortened prior 001-E02 prompt; v6 is a new baseline.",
+    "Variety zero proposed for repeatable baseline. Safe Zone, Strong and Personalize have no independent connector mapping and must be omitted with CTO approval."
   ],
   "baseline": {
     "candidate": "011",
@@ -75,14 +80,14 @@
   },
   "evidence": {
     "model": {
-      "updated_on": "2026-12-06",
-      "source_blob_sha": "d438dab7aa2b21845e01721c860611905a3795d7",
-      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "CTO instruction 009 design values and shortened prior 001-E02 prompt; v6 is a new baseline.",
+      "updated_on": "2026-12-06"
     },
     "instrumental": {
-      "updated_on": "2026-12-06",
-      "source_blob_sha": "2c0a4047dec7ac5e4623a61d7095b1dc4b7342be",
-      "basis": "CTO 013 instruction. Markdown bold markers omitted from the Style field."
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "CTO instruction 009 design values and shortened prior 001-E02 prompt; v6 is a new baseline.",
+      "updated_on": "2026-12-06"
     },
     "generations_per_week": {
       "updated_on": "2026-12-06",
@@ -105,9 +110,9 @@
       "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
     },
     "change_variable": {
-      "updated_on": "2026-12-06",
-      "source_blob_sha": "d438dab7aa2b21845e01721c860611905a3795d7",
-      "basis": "Existing dedicated branch configuration (planned settings, no proof of past Suno execution)."
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "CTO instruction 009 design values and shortened prior 001-E02 prompt; v6 is a new baseline.",
+      "updated_on": "2026-12-06"
     },
     "design_notes": {
       "updated_on": "2026-12-06",
@@ -115,28 +120,67 @@
       "basis": "CTO 013 instruction. Markdown bold markers omitted from the Style field."
     },
     "style": {
-      "updated_on": "2026-12-06",
-      "source_blob_sha": "2c0a4047dec7ac5e4623a61d7095b1dc4b7342be",
-      "basis": "CTO 013 instruction. Markdown bold markers omitted from the Style field."
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "CTO instruction 009 design values and shortened prior 001-E02 prompt; v6 is a new baseline.",
+      "updated_on": "2026-12-06"
     },
     "lyrics": {
-      "updated_on": "2026-12-06",
-      "source_blob_sha": "2c0a4047dec7ac5e4623a61d7095b1dc4b7342be",
-      "basis": "CTO 013 instruction. Markdown bold markers omitted from the Style field."
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "CTO instruction 009 design values and shortened prior 001-E02 prompt; v6 is a new baseline.",
+      "updated_on": "2026-12-06"
     },
     "negative_style": {
-      "updated_on": "2026-12-06",
-      "source_blob_sha": "2c0a4047dec7ac5e4623a61d7095b1dc4b7342be",
-      "basis": "CTO 013 instruction. Markdown bold markers omitted from the Style field."
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "CTO instruction 009 design values and shortened prior 001-E02 prompt; v6 is a new baseline.",
+      "updated_on": "2026-12-06"
+    },
+    "bpm": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "CTO instruction 009 design values and shortened prior 001-E02 prompt; v6 is a new baseline.",
+      "updated_on": "2026-12-06"
+    },
+    "duration_seconds": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "CTO instruction 009 design values and shortened prior 001-E02 prompt; v6 is a new baseline.",
+      "updated_on": "2026-12-06"
+    },
+    "weirdness": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "CTO instruction 009 design values and shortened prior 001-E02 prompt; v6 is a new baseline.",
+      "updated_on": "2026-12-06"
+    },
+    "style_influence": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "CTO instruction 009 design values and shortened prior 001-E02 prompt; v6 is a new baseline.",
+      "updated_on": "2026-12-06"
+    },
+    "safe_zone": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "CTO instruction 009 design values and shortened prior 001-E02 prompt; v6 is a new baseline.",
+      "updated_on": "2026-12-06"
+    },
+    "strong": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "CTO instruction 009 design values and shortened prior 001-E02 prompt; v6 is a new baseline.",
+      "updated_on": "2026-12-06"
+    },
+    "variety": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "CTO instruction 009 design values and shortened prior 001-E02 prompt; v6 is a new baseline.",
+      "updated_on": "2026-12-06"
+    },
+    "personalize": {
+      "source_blob_sha": "1c98327f31512d686dbde4fffa7e7ea68155be78",
+      "basis": "CTO instruction 009 design values and shortened prior 001-E02 prompt; v6 is a new baseline.",
+      "updated_on": "2026-12-06"
     }
   },
   "blockers": [
-    "bpm",
-    "duration_seconds",
-    "weirdness",
-    "style_influence",
-    "safe_zone",
-    "strong",
-    "actual_011_execution_manifest"
-  ]
+    "cto_manifest_approval",
+    "scheduled_adapter_and_private_ledger_verification"
+  ],
+  "tempo": {
+    "editor_bpm": null,
+    "measured_bpm": null
+  }
 }

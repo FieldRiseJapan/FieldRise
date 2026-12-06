@@ -10,8 +10,6 @@ from runner import JST, run_shared_generation
 def run_series(commit, series, ledger, provider, *, cto_interface_approval=False, president_approval=False,
                local_audio_paths=None, now=None):
     """Provider supplies preflight() and generate(request). Audio inputs must already exist."""
-    from suno_request import build_request
-
     if ledger.mock or cto_interface_approval is not True or president_approval is not True:
         raise ValueError("CTO and president approvals and a private production ledger are required")
     now = now or datetime.now(JST)
@@ -19,20 +17,16 @@ def run_series(commit, series, ledger, provider, *, cto_interface_approval=False
     prepared = {}
 
     def preflight(config, key):
-        if any(config["policy"].get(rule) is not True
-               for rule in ("no_download", "no_stem_extraction")):
-            raise ValueError("download and extraction policy must be enabled")
-        request = build_request(config, series, key, cto_interface_approval=cto_interface_approval)
         usage = provider.preflight()
         remaining = usage["credits_remaining"]
         required = usage["required_credits"]
         if (type(remaining) is not int or type(required) is not int or required <= 0
                 or remaining < required or "v6" not in usage["allowed_models"]):
             raise ValueError("Suno preflight blocked")
-        prepared.update(request=request, config=config, usage=usage)
+        prepared.update(config=config, usage=usage)
 
-    def generate(_config, _key):
-        response = provider.generate(prepared["request"])
+    def generate(request):
+        response = provider.generate(request)
         return {
             "track_ids": [track["id"] for track in response["tracks"]],
             "tracks": [{"id": track["id"], "url": track["url"],
@@ -42,7 +36,9 @@ def run_series(commit, series, ledger, provider, *, cto_interface_approval=False
         }
 
     generation = run_shared_generation(commit, series, ledger, generate, now,
-                                       owner=owner, preflight=preflight)
+                                       owner=owner, preflight=preflight,
+                                       cto_interface_approval=cto_interface_approval,
+                                       president_approval=president_approval)
     if generation["status"] != "completed":
         return generation
     key = generation["key"]
@@ -76,5 +72,8 @@ def run_series(commit, series, ledger, provider, *, cto_interface_approval=False
     report["next_review"] = (
         "Compare existing local audio when available. Preserve the approved settings pending CTO review."
     )
-    ledger.save_research(key, owner, report)
+    try:
+        ledger.save_research(key, owner, report)
+    except Exception:
+        return {**generation, "research_status": "needs_readback", "research": report}
     return {**generation, "research_status": "saved_and_verified", "research": report}

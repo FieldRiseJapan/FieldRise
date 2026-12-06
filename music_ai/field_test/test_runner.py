@@ -5,7 +5,7 @@ The SQLite test is local to one shared host; it does NOT prove cross-host durabi
 """
 import copy
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
 import sys
@@ -17,6 +17,10 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import runner
+from suno_request import build_request
+from github_ledger import GitHubLedger
+from research_pipeline import run_series
+from unittest.mock import Mock
 
 
 FIXED_NOW = datetime(2026, 12, 11, 10, 0, tzinfo=ZoneInfo("Asia/Tokyo"))
@@ -39,21 +43,25 @@ def verified_fixture(series):
         "blockers": [],
         "change_variable": "offline test fixture only",
         "settings": {
-            "style": "Test-only instrumental original jazz",
+            "style": "Test-only instrumental original jazz, 82–84 BPM",
             "lyrics": "",
             "negative_style": "vocals",
-            "bpm": 83,
+            "bpm": [82, 84],
             "duration_seconds": 60,
             "weirdness": 4,
             "style_influence": 92,
             "safe_zone": False,
             "strong": False,
+            "variety": 0,
+            "personalize": False,
         },
         "policy": {
             "no_extra_purchase": True,
             "no_max_mode": True,
             "no_publish": True,
             "no_retry_generation": True,
+            "no_download": True,
+            "no_stem_extraction": True,
         },
         "evidence": {
             key: {
@@ -99,6 +107,98 @@ class ValidationTests(unittest.TestCase):
         runner.validate(verified_fixture("002"), "002")
 
 
+class RequestBoundaryTests(unittest.TestCase):
+    def test_manifest_and_exact_allowlisted_request(self):
+        root = Path(__file__).resolve().parent
+        payloads = []
+        for series in runner.SERIES:
+            config = json.loads((root / f"cafe_{series}_config.json").read_text())
+            # Approval is simulated solely to exercise the validated mapping.
+            config.update(status="ready", blockers=[])
+            key = runner.generation_key(series, FIXED_NOW)
+            payload = build_request(config, series, key, cto_interface_approval=True)
+            self.assertEqual(set(payload), {
+                "model", "instrumental", "max_mode", "lyrics", "style", "negative_style",
+                "duration", "duration_guidance", "duration_strict", "idempotency_key", "controls",
+            })
+            self.assertFalse(payload["max_mode"])
+            self.assertEqual(payload["idempotency_key"], key)
+            payloads.append(payload)
+        self.assertNotEqual(payloads[0]["style"], payloads[1]["style"])
+
+    def test_policy_cannot_be_disabled_at_request_boundary(self):
+        for rule in runner.POLICIES:
+            config = verified_fixture("001")
+            config["policy"][rule] = False
+            with self.subTest(rule=rule), self.assertRaises(ValueError):
+                build_request(config, "001", runner.generation_key("001", FIXED_NOW),
+                              cto_interface_approval=True)
+
+    def test_production_rejects_mockless_unverified_ledger_and_sqlite(self):
+        adapter = Mock()
+        ledger = Mock(mock=False)
+        with self.assertRaisesRegex(ValueError, "private production ledger"):
+            runner.run_shared_generation("a" * 40, "001", ledger, adapter)
+        with self.assertRaisesRegex(ValueError, "offline mocks"):
+            runner.run_generation("a" * 40, "001", "dummy", adapter)
+        adapter.assert_not_called()
+        ledger.claim.assert_not_called()
+
+    def test_jst_over_iso_week_boundary(self):
+        before = datetime(2026, 12, 13, 14, 59, tzinfo=timezone.utc)
+        self.assertEqual(runner.generation_key("001", before), "fieldrise-field-test-2026-W50-001")
+        self.assertEqual(runner.generation_key("001", before + timedelta(minutes=1)),
+                         "fieldrise-field-test-2026-W51-001")
+
+
+class PipelineBoundaryTests(unittest.TestCase):
+    def setUp(self):
+        with patch.object(GitHubLedger, "_request", return_value={"private": True}):
+            self.ledger = GitHubLedger("FieldRiseJapan/FieldRise-Cafe-Field-Test",
+                                      "field-test-ledger", "production", "fixture")
+        self.ledger.claim = Mock(return_value=True)
+        self.ledger.transition = Mock()
+        self.ledger.save_research = Mock()
+        self.provider = Mock()
+        self.provider.preflight.return_value = {
+            "credits_remaining": 10, "required_credits": 10, "allowed_models": ["v6"],
+        }
+        self.provider.generate.return_value = {
+            "tracks": [{"id": "a", "url": "https://example.invalid/a"},
+                       {"id": "b", "url": "https://example.invalid/b"}],
+            "credits_consumed": 10,
+        }
+
+    def invoke(self):
+        with patch.object(runner, "load_config", return_value=(verified_fixture("001"), HASH)):
+            return run_series("a" * 40, "001", self.ledger, self.provider, now=FIXED_NOW,
+                              cto_interface_approval=True, president_approval=True)
+
+    def test_no_generation_with_insufficient_credits_or_ledger_failure(self):
+        self.provider.preflight.return_value["credits_remaining"] = 9
+        with self.assertRaisesRegex(ValueError, "preflight blocked"):
+            self.invoke()
+        self.ledger.claim.assert_not_called()
+        self.provider.preflight.return_value["credits_remaining"] = 10
+        self.ledger.claim.side_effect = TimeoutError()
+        with self.assertRaises(TimeoutError):
+            self.invoke()
+        self.provider.generate.assert_not_called()
+
+    def test_save_failure_preserves_completed_generation_and_blocks_second_run(self):
+        self.ledger.claim.side_effect = [True, False]
+        self.ledger.save_research.side_effect = OSError()
+        result = self.invoke()
+        self.assertEqual(result["research_status"], "needs_readback")
+        self.assertEqual(result["research"]["audio_analysis"]["a"]["status"], "unmeasured")
+        self.assertEqual(self.invoke()["status"], "already_reserved")
+        self.assertEqual([c.args[2] for c in self.ledger.transition.call_args_list],
+                         ["GENERATING", "COMPLETED"])
+        self.provider.generate.assert_called_once()
+        self.provider.download.assert_not_called()
+        self.provider.extract_stems.assert_not_called()
+
+
 class ReservationTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -109,7 +209,7 @@ class ReservationTests(unittest.TestCase):
         fixture = verified_fixture(series)
         with patch.object(runner, "load_config", return_value=(fixture, HASH)):
             return runner.run_generation(
-                "a" * 40, series, self.db, adapter, now=FIXED_NOW
+                "a" * 40, series, self.db, adapter, now=FIXED_NOW, mock=True
             )
 
     @staticmethod
@@ -170,7 +270,7 @@ class ReservationTests(unittest.TestCase):
                 with self.subTest(path=p):
                     with self.assertRaises(ValueError):
                         runner.run_generation(
-                            "a" * 40, "001", p, self.dummy_result, now=FIXED_NOW
+                            "a" * 40, "001", p, self.dummy_result, now=FIXED_NOW, mock=True
                         )
 
 

@@ -14,9 +14,10 @@ from zoneinfo import ZoneInfo
 SERIES = ("001", "002")
 REQUIRED = (
     "style", "lyrics", "negative_style", "bpm", "duration_seconds",
-    "weirdness", "style_influence", "safe_zone", "strong",
+    "weirdness", "style_influence", "safe_zone", "strong", "variety", "personalize",
 )
-POLICIES = ("no_extra_purchase", "no_max_mode", "no_publish", "no_retry_generation")
+POLICIES = ("no_extra_purchase", "no_max_mode", "no_publish", "no_retry_generation",
+            "no_download", "no_stem_extraction")
 JST = ZoneInfo("Asia/Tokyo")
 
 
@@ -40,7 +41,7 @@ def load_config(commit, series):
 def validate(config, series):
     if (
         config["schema_version"] != 1 or config["stream"] != "FIELD TEST"
-        or config["series"] != series or not re.fullmatch(series + r"-E[0-9]{2}", config["experiment"])
+        or config["series"] != series or not re.fullmatch(series + r"-(?:E|V6-B)[0-9]{2}", config["experiment"])
         or config["instrumental"] is not True or config["generations_per_week"] != 1
         or config["expected_tracks"] != 2 or not config["change_variable"]
         or any(config["policy"].get(key) is not True for key in POLICIES)
@@ -53,11 +54,14 @@ def validate(config, series):
     if (
         not all(isinstance(settings[key], str) and settings[key].strip() for key in ("style", "negative_style"))
         or settings["lyrics"] != "" or not isinstance(config["model"], str) or not config["model"].strip()
-        or any(type(settings[key]) not in (int, float) or not 0 < settings[key] < float("inf")
-               for key in ("bpm", "duration_seconds"))
+        or not isinstance(settings["bpm"], list) or len(settings["bpm"]) != 2
+        or any(type(bpm) is not int or not 1 <= bpm <= 400 for bpm in settings["bpm"])
+        or settings["bpm"][0] > settings["bpm"][1]
+        or type(settings["duration_seconds"]) is not int or not 15 <= settings["duration_seconds"] <= 360
+        or type(settings["variety"]) is not int or not 0 <= settings["variety"] <= 4
         or any(type(settings[key]) not in (int, float) or not 0 <= settings[key] <= 100
                for key in ("weirdness", "style_influence"))
-        or any(type(settings[key]) is not bool for key in ("safe_zone", "strong"))
+        or any(settings[key] is not False for key in ("safe_zone", "strong", "personalize"))
     ):
         raise ValueError("invalid generation setting")
     evidence = config["evidence"]
@@ -86,14 +90,21 @@ def check_track_ids(result, expected):
         raise ValueError("adapter did not return the expected track IDs")
 
 
-def run_shared_generation(commit, series, ledger, generate, now=None, *, owner=None, preflight=None):
+def run_shared_generation(commit, series, ledger, generate, now=None, *, owner=None, preflight=None,
+                          cto_interface_approval=False, president_approval=False):
     """Reserve and verify each state before calling an injected generation adapter."""
+    if not ledger.mock:
+        from github_ledger import GitHubLedger
+        if (not isinstance(ledger, GitHubLedger) or ledger.namespace != "production"
+                or cto_interface_approval is not True or president_approval is not True
+                or preflight is None):
+            raise ValueError("approved preflight and dedicated private production ledger required")
     now = now or datetime.now(JST)
     key = generation_key(series, now)
     owner = owner or uuid4().hex
     config, digest = load_config(commit, series)
     metadata = {"commit": commit, "config_sha256": digest, "series": series,
-                "recorded_at": now.isoformat()}
+                "experiment_id": config["experiment"], "recorded_at": now.isoformat()}
     try:
         validate(config, series)
     except ValueError as exc:
@@ -102,6 +113,9 @@ def run_shared_generation(commit, series, ledger, generate, now=None, *, owner=N
         metadata["stop_reason"] = str(exc)
         claimed = ledger.claim(key, owner, metadata, state="BLOCKED")
         return {"key": key, "status": "blocked" if claimed else "already_reserved"}
+    if not ledger.mock:
+        from suno_request import build_request
+        request = build_request(config, series, key, cto_interface_approval=cto_interface_approval)
     if preflight is not None:
         preflight(config, key)
     if not ledger.mock:
@@ -110,7 +124,7 @@ def run_shared_generation(commit, series, ledger, generate, now=None, *, owner=N
         return {"key": key, "status": "already_reserved"}
     ledger.transition(key, owner, "GENERATING")
     try:
-        result = generate(config, key)
+        result = generate(config, key) if ledger.mock else generate(request)
         check_track_ids(result, config["expected_tracks"])
         ledger.transition(key, owner, "COMPLETED", result)
     except Exception as exc:
@@ -123,8 +137,10 @@ def run_shared_generation(commit, series, ledger, generate, now=None, *, owner=N
     return {"key": key, "status": "completed", "result": result}
 
 
-def run_generation(commit, series, ledger_path, generate, now=None):
-    """Call the approved adapter once. Reconcile uncertain outcomes by key, without resubmitting."""
+def run_generation(commit, series, ledger_path, generate, now=None, *, mock=False):
+    """Keep the legacy SQLite route available for offline synthetic regression only."""
+    if mock is not True:
+        raise ValueError("SQLite generation route is restricted to offline mocks")
     config, config_hash = load_config(commit, series)
     validate(config, series)
     key = generation_key(series, now)
