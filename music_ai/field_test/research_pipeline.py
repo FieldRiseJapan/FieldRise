@@ -7,17 +7,21 @@ from compare_audio import ROOT, compare
 from runner import JST, run_shared_generation
 
 
-def run_series(commit, series, ledger, provider, *, cto_interface_approval=False, now=None):
-    """Provider supplies preflight(), generate(request), and local_audio(track_id)."""
+def run_series(commit, series, ledger, provider, *, cto_interface_approval=False, president_approval=False,
+               local_audio_paths=None, now=None):
+    """Provider supplies preflight() and generate(request). Audio inputs must already exist."""
     from suno_request import build_request
 
-    if ledger.mock or cto_interface_approval is not True:
-        raise ValueError("an approved interface and a private production ledger are required")
+    if ledger.mock or cto_interface_approval is not True or president_approval is not True:
+        raise ValueError("CTO and president approvals and a private production ledger are required")
     now = now or datetime.now(JST)
     owner = uuid4().hex
     prepared = {}
 
     def preflight(config, key):
+        if any(config["policy"].get(rule) is not True
+               for rule in ("no_download", "no_stem_extraction")):
+            raise ValueError("download and extraction policy must be enabled")
         request = build_request(config, series, key, cto_interface_approval=cto_interface_approval)
         usage = provider.preflight()
         remaining = usage["credits_remaining"]
@@ -31,7 +35,9 @@ def run_series(commit, series, ledger, provider, *, cto_interface_approval=False
         response = provider.generate(prepared["request"])
         return {
             "track_ids": [track["id"] for track in response["tracks"]],
-            "tracks": [{"id": track["id"], "url": track["url"]} for track in response["tracks"]],
+            "tracks": [{"id": track["id"], "url": track["url"],
+                        "duration_seconds": track.get("duration_seconds"),
+                        "status": track.get("status")} for track in response["tracks"]],
             "credits_consumed": response.get("credits_consumed"),
         }
 
@@ -56,12 +62,19 @@ def run_series(commit, series, ledger, provider, *, cto_interface_approval=False
     except Exception as exc:
         report["errors"].append({"stage": "post_generation_usage", "error": type(exc).__name__})
     for track_id in result["track_ids"]:
-        stage = "candidate_audio_acquisition"
+        path = (local_audio_paths or {}).get(track_id)
+        if path is None or not Path(path).is_file():
+            report["audio_analysis"][track_id] = {
+                "status": "unmeasured", "reason": "preexisting local audio unavailable",
+            }
+            continue
         try:
-            with provider.local_audio(track_id) as local_path:
-                stage = "master_comparison"
-                report["audio_analysis"][track_id] = compare(series, reference, Path(local_path))
+            report["audio_analysis"][track_id] = compare(series, reference, Path(path))
         except Exception as exc:
-            report["errors"].append({"stage": stage, "track_id": track_id, "error": type(exc).__name__})
+            report["errors"].append({"stage": "master_comparison", "track_id": track_id,
+                                     "error": type(exc).__name__})
+    report["next_review"] = (
+        "Compare existing local audio when available. Preserve the approved settings pending CTO review."
+    )
     ledger.save_research(key, owner, report)
     return {**generation, "research_status": "saved_and_verified", "research": report}

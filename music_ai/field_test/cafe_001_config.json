@@ -22,7 +22,9 @@
     "no_max_mode": true,
     "no_publish": true,
     "no_retry_generation": true,
-    "idempotency_key_template": "fieldrise-field-test-{iso_week_year}-W{iso_week}-{series}"
+    "idempotency_key_template": "fieldrise-field-test-{iso_week_year}-W{iso_week}-{series}",
+    "no_download": true,
+    "no_stem_extraction": true
   },
   "sources": [
     {
