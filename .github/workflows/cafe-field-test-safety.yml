@@ -27,3 +27,37 @@ jobs:
           persist-credentials: false
       - name: Run mocked offline tests (no Suno, no credentials)
         run: python3 -m unittest discover -s music_ai/field_test -p 'test_runner.py' -v
+
+  reservation-race:
+    needs: safety-only
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      matrix:
+        worker: [a, b]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compete for the synthetic weekly reservation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 music_ai/field_test/probe_github_ledger.py ${{ matrix.worker }}
+
+  reservation-readback:
+    needs: reservation-race
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify durability and fail-closed behavior from a fresh runner
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 music_ai/field_test/probe_github_ledger.py verify

@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import sqlite3
 import subprocess
+from uuid import uuid4
 from zoneinfo import ZoneInfo
 
 
@@ -67,15 +68,64 @@ def validate(config, series):
             raise ValueError(f"missing provenance: {key}")
 
 
-def run_generation(commit, series, ledger_path, generate, now=None):
-    """Call the approved adapter once. Reconcile uncertain outcomes by key, without resubmitting."""
-    config, config_hash = load_config(commit, series)
-    validate(config, series)
+def generation_key(series, now=None):
+    if series not in SERIES:
+        raise ValueError("unknown series")
     now = now or datetime.now(JST)
     if now.tzinfo is None:
         raise ValueError("timestamp must include a timezone")
     year, week, _ = now.astimezone(JST).isocalendar()
-    key = f"fieldrise-field-test-{year}-W{week:02d}-{series}"
+    return f"fieldrise-field-test-{year}-W{week:02d}-{series}"
+
+
+def check_track_ids(result, expected):
+    ids = result.get("track_ids") if isinstance(result, dict) else None
+    if (not isinstance(ids, list) or len(ids) != expected
+            or any(not isinstance(track, str) or not track for track in ids)
+            or len(set(ids)) != expected):
+        raise ValueError("adapter did not return the expected track IDs")
+
+
+def run_shared_generation(commit, series, ledger, generate, now=None, *, owner=None):
+    """Reserve and verify each state before calling an injected generation adapter."""
+    now = now or datetime.now(JST)
+    key = generation_key(series, now)
+    owner = owner or uuid4().hex
+    config, digest = load_config(commit, series)
+    metadata = {"commit": commit, "config_sha256": digest, "series": series,
+                "recorded_at": now.isoformat()}
+    try:
+        validate(config, series)
+    except ValueError as exc:
+        if not str(exc).startswith("generation blocked:"):
+            raise
+        metadata["stop_reason"] = str(exc)
+        claimed = ledger.claim(key, owner, metadata, state="BLOCKED")
+        return {"key": key, "status": "blocked" if claimed else "already_reserved"}
+    if not ledger.mock:
+        metadata["config"] = config
+    if not ledger.claim(key, owner, metadata):
+        return {"key": key, "status": "already_reserved"}
+    ledger.transition(key, owner, "GENERATING")
+    try:
+        result = generate(config, key)
+        check_track_ids(result, config["expected_tracks"])
+        ledger.transition(key, owner, "COMPLETED", result)
+    except Exception as exc:
+        try:
+            ledger.transition(key, owner, "UNKNOWN", {"error": type(exc).__name__})
+        except Exception:
+            # A surviving GENERATING or COMPLETED record still blocks automatic retry.
+            pass
+        raise RuntimeError(f"{key}: inspect provider and ledger before any further action") from None
+    return {"key": key, "status": "completed", "result": result}
+
+
+def run_generation(commit, series, ledger_path, generate, now=None):
+    """Call the approved adapter once. Reconcile uncertain outcomes by key, without resubmitting."""
+    config, config_hash = load_config(commit, series)
+    validate(config, series)
+    key = generation_key(series, now)
     if str(ledger_path) in ("", ":memory:"):
         raise ValueError("a durable shared ledger is required")
     # All scheduler processes must use the same persistent SQLite file.
@@ -97,11 +147,7 @@ def run_generation(commit, series, ledger_path, generate, now=None):
             return {"key": key, "status": "already_reserved"}
         try:
             result = generate(config, key)
-            if (not isinstance(result, dict) or not isinstance(result.get("track_ids"), list)
-                    or len(result["track_ids"]) != config["expected_tracks"]
-                    or any(not isinstance(track, str) or not track for track in result["track_ids"])
-                    or len(set(result["track_ids"])) != config["expected_tracks"]):
-                raise ValueError("adapter did not return the expected track IDs")
+            check_track_ids(result, config["expected_tracks"])
             with db:
                 db.execute("UPDATE generations SET status='completed', result=? WHERE key=?",
                            (json.dumps(result, ensure_ascii=False, allow_nan=False), key))
