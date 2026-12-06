@@ -32,8 +32,24 @@ def compare(series, reference, candidate):
     for label, path in (("master", reference), ("candidate", candidate)):
         with path.open("rb") as handle:
             digests[label] = hashlib.file_digest(handle, "sha256").hexdigest()
+    rows = {row["label"]: row for row in report["ranking"]}
+    master, new = rows[f"MASTER-{series}"], rows["candidate"]
+    metric, variable = (
+        ("focus_low_mid_ratio", "bass_harmonic_content") if series == "001" else
+        ("signal_start_seconds", "base_layer_onset")
+    )
+    master_value, candidate_value = master[metric], new[metric]
+    delta = None if master_value is None or candidate_value is None else candidate_value - master_value
+    direction = "review" if not delta else ("decrease" if delta > 0 else "increase")
     return {
         "measured": report,
+        "next_experiment_proposal": {
+            "status": "pending_cto_review",
+            "variable": variable,
+            "observed_metric": metric,
+            "candidate_minus_master": delta,
+            "direction": direction,
+        },
         "audio_sha256": digests,
         "unmeasured": {
             "bass_harmonics": "requires isolated Bass or approved analysis protocol",
