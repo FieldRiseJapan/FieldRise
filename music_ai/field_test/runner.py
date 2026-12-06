@@ -86,7 +86,7 @@ def check_track_ids(result, expected):
         raise ValueError("adapter did not return the expected track IDs")
 
 
-def run_shared_generation(commit, series, ledger, generate, now=None, *, owner=None):
+def run_shared_generation(commit, series, ledger, generate, now=None, *, owner=None, preflight=None):
     """Reserve and verify each state before calling an injected generation adapter."""
     now = now or datetime.now(JST)
     key = generation_key(series, now)
@@ -102,6 +102,8 @@ def run_shared_generation(commit, series, ledger, generate, now=None, *, owner=N
         metadata["stop_reason"] = str(exc)
         claimed = ledger.claim(key, owner, metadata, state="BLOCKED")
         return {"key": key, "status": "blocked" if claimed else "already_reserved"}
+    if preflight is not None:
+        preflight(config, key)
     if not ledger.mock:
         metadata["config"] = config
     if not ledger.claim(key, owner, metadata):
