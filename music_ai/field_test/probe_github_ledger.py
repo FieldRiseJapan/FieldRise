@@ -41,10 +41,16 @@ def forbidden(*_args):
 def check():
     parser = argparse.ArgumentParser()
     parser.add_argument("worker", choices=("a", "b", "verify"))
-    worker = parser.parse_args().worker
+    parser.add_argument("--private-rehearsal", action="store_true")
+    options = parser.parse_args()
+    worker = options.worker
     namespace = f"mock-{os.environ['GITHUB_RUN_ID']}-{os.environ['GITHUB_RUN_ATTEMPT']}"
-    args = (os.environ["GITHUB_REPOSITORY"], "ayaka/cafe-field-test-mock-ledger",
-            namespace, os.environ["GH_TOKEN"])
+    if options.private_rehearsal:
+        args = ("FieldRiseJapan/FieldRise-Cafe-Field-Test", "field-test-rehearsal",
+                namespace, os.environ["FIELD_TEST_REHEARSAL_TOKEN"])
+    else:
+        args = (os.environ["GITHUB_REPOSITORY"], "ayaka/cafe-field-test-mock-ledger",
+                namespace, os.environ["GH_TOKEN"])
     ledger = GitHubLedger(*args, mock=True)
     if worker != "verify":
         print(invoke(ledger, "001", worker, generate)["status"])

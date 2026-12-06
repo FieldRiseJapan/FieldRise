@@ -273,6 +273,49 @@ class ReservationTests(unittest.TestCase):
                             "a" * 40, "001", p, self.dummy_result, now=FIXED_NOW, mock=True
                         )
 
+class PrivateCutoverTests(unittest.TestCase):
+    def test_empty_ledger_requires_matching_private_config_and_history(self):
+        from hashlib import sha256
+        from urllib.error import HTTPError
+
+        key = runner.generation_key("001", FIXED_NOW)
+        raw = b'{"approved_fixture":true}'
+        meta = {"series": "001", "commit": "a" * 40, "config_sha256": sha256(raw).hexdigest(),
+                "experiment_id": "001-V6-B01"}
+        receipt = {"key": key, "decision": "clear_to_reserve",
+                   **{k: meta[k] for k in ("commit", "config_sha256", "experiment_id")}}
+        for field in ("suno_history_ref", "automation_history_ref", "github_history_ref",
+                      "trial_history_ref", "cto_approval_ref", "president_approval_ref"):
+            receipt[field] = "synthetic-test-reference"
+        with patch.object(GitHubLedger, "_request", return_value={"private": True}):
+            ledger = GitHubLedger("FieldRiseJapan/FieldRise-Cafe-Field-Test",
+                                  "field-test-ledger", "production", "fixture")
+        missing = HTTPError("https://example.invalid", 404, "missing", {}, None)
+        with patch.object(ledger, "read", side_effect=missing), patch.object(ledger, "_write") as write:
+            with patch.object(ledger, "_read_content", side_effect=missing), self.assertRaises(HTTPError):
+                ledger.claim(key, "worker", meta)
+            with patch.object(ledger, "_read_content", return_value=("sha", b"changed")), self.assertRaises(ValueError):
+                ledger.claim(key, "worker", meta)
+            mismatch = {**receipt, "decision": "already_generated"}
+            with patch.object(ledger, "_read_content", side_effect=[
+                ("sha", raw), ("sha", json.dumps(mismatch).encode()),
+            ]), self.assertRaises(ValueError):
+                ledger.claim(key, "worker", meta)
+            write.assert_not_called()
+            with patch.object(ledger, "_read_content", side_effect=[
+                ("sha", raw), ("sha", json.dumps(receipt).encode()),
+            ]):
+                self.assertTrue(ledger.claim(key, "worker", meta))
+            write.assert_called_once()
+
+    def test_private_rehearsal_refuses_production_branch_and_public_visibility(self):
+        repo = "FieldRiseJapan/FieldRise-Cafe-Field-Test"
+        with self.assertRaises(ValueError):
+            GitHubLedger(repo, "field-test-ledger", "mock-fixture", "fixture", mock=True)
+        with patch.object(GitHubLedger, "_request", return_value={"private": False}):
+            with self.assertRaises(ValueError):
+                GitHubLedger(repo, "field-test-rehearsal", "mock-fixture", "fixture", mock=True)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

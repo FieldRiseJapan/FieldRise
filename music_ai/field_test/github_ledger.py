@@ -1,5 +1,6 @@
 """GitHub-backed FIELD TEST ledger. A missing acknowledgement never grants a claim."""
 import base64
+import hashlib
 import json
 import re
 from urllib.error import HTTPError
@@ -18,6 +19,9 @@ class GitHubLedger:
             raise ValueError("invalid ledger repository")
         if not token or branch in ("", "main", "master") or not re.fullmatch(r"[\w-]+", namespace):
             raise ValueError("dedicated ledger branch and credentials are required")
+        if mock and repository == "FieldRiseJapan/FieldRise-Cafe-Field-Test":
+            if branch != "field-test-rehearsal" or not namespace.startswith("mock-"):
+                raise ValueError("private rehearsals require the isolated rehearsal branch and namespace")
         if not mock and (repository != "FieldRiseJapan/FieldRise-Cafe-Field-Test"
                          or branch != "field-test-ledger" or namespace != "production"):
             raise ValueError("production requires the single dedicated FIELD TEST repository and branch")
@@ -27,7 +31,9 @@ class GitHubLedger:
         self.token = token
         self.mock = mock
         self.opener = build_opener(NoRedirect())
-        if not mock and self._request("GET", self.base).get("private") is not True:
+        if (not mock or repository == "FieldRiseJapan/FieldRise-Cafe-Field-Test") and (
+            self._request("GET", self.base).get("private") is not True
+        ):
             raise ValueError("real research requires a private ledger repository")
 
     def _request(self, method, url, data=None):
@@ -45,11 +51,35 @@ class GitHubLedger:
         folder = "research" if research else "ledger"
         return f"{self.base}/contents/{folder}/{self.namespace}/{quote(key)}.json"
 
-    def read(self, key, *, research=False):
-        url = self._url(key, research=research) + "?" + urlencode({"ref": self.branch})
-        obj = self._request("GET", url)
+    def _read_content(self, url):
+        obj = self._request("GET", url + "?" + urlencode({"ref": self.branch}))
         raw = base64.b64decode("".join(obj["content"].split()), validate=True)
-        return obj["sha"], raw, json.loads(raw)
+        return obj["sha"], raw
+
+    def read(self, key, *, research=False):
+        sha, raw = self._read_content(self._url(key, research=research))
+        return sha, raw, json.loads(raw)
+
+    def verify_cutover(self, key, metadata):
+        """Require private configuration and per-key reconciliation before a new claim."""
+        self._url(key)  # Validate the key before building a private evidence path.
+        series = key.rsplit("-", 1)[-1]
+        if series != metadata["series"]:
+            raise ValueError("series does not match the ledger key")
+        _, raw = self._read_content(f"{self.base}/contents/configs/cafe_{series}_config.json")
+        if hashlib.sha256(raw).hexdigest() != metadata["config_sha256"]:
+            raise ValueError("private configuration does not match the pinned approved configuration")
+        _, raw = self._read_content(f"{self.base}/contents/recovery/{quote(key)}.json")
+        record = json.loads(raw)
+        expected = {
+            "key": key, "decision": "clear_to_reserve", "commit": metadata["commit"],
+            "config_sha256": metadata["config_sha256"], "experiment_id": metadata["experiment_id"],
+        }
+        if (any(record.get(k) != v for k, v in expected.items())
+                or any(not isinstance(record.get(k), str) or not record[k].strip()
+                       for k in ("suno_history_ref", "automation_history_ref", "github_history_ref",
+                                 "trial_history_ref", "cto_approval_ref", "president_approval_ref"))):
+            raise ValueError("missing matching approval or generation history reconciliation")
 
     def _write(self, key, record, sha=None, *, research=False):
         raw = json.dumps(record, sort_keys=True, ensure_ascii=False, allow_nan=False).encode()
@@ -75,6 +105,8 @@ class GitHubLedger:
                 raise
         else:
             return False
+        if not self.mock and state == "RESERVED":
+            self.verify_cutover(key, metadata)
         record = {"key": key, "owner": owner, "state": state, "metadata": metadata}
         try:
             self._write(key, record)

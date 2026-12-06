@@ -26,3 +26,13 @@
 系列別JSONのv6ベースラインは彩花の承認待ち。001は既存011のv5.5実績と区別し、002は0～8秒の密度変化を優先。プロンプトのテンポ帯、Editor BPM、音源の測定BPMを分ける。Safe Zone、Strong、Personalizeは現行連携に独立した項目がないため、省略の承認が必要。Max Modeは明示的に無効。60秒は目標であり、実曲尺を保存して確認する。
 
 本番台帳の予定先は非公開 `FieldRiseJapan/FieldRise-Cafe-Field-Test` の `field-test-ledger` ブランチ、名前空間 `production`。定期実行と承認済み実生成試験は同じ領域を使用する。同一週・系列の予約と `GENERATING` の保存を読み戻せた主体だけが生成する。予約済み、失敗、結果不明の状態は自動削除や再申請をせず、Suno履歴と照合する。研究保存の失敗時は、生成を再開せず研究記録の読み戻しを行う。公開の検証ブランチは合成データのみを使う。
+
+## 非公開台帳の初期化と切り替え
+
+専用リポジトリのPrivate表示とアクセス権を確認し、`field-test-ledger` と `field-test-rehearsal` を分ける。本番ブランチは `configs/`、`ledger/production/`、`research/production/`、`evidence/`、`reports/`、`manifests/`、`recovery/`、`policies/` を使用する。設定は承認済みコミットの系列別JSONを内容を変えずコピーし、取得元コミットとSHA-256を記録する。
+
+週ごとに旧タスク・Suno・GitHub報告・試験履歴を照合する。新規予約を認める場合、`recovery/<週系列キー>.json` に `key`、`decision: clear_to_reserve`、`commit`、`config_sha256`、`experiment_id` と、`suno_history_ref`、`automation_history_ref`、`github_history_ref`、`trial_history_ref`、`cto_approval_ref`、`president_approval_ref` を保存する。照合未完了、履歴あり、承認不足、設定不一致で新規生成を停止する。承認記録の真正性は限定書込み権限と承認者の確認に依存する。
+
+事前検証は `probe_github_ledger.py --private-rehearsal` を使用する。独立した2環境で同じ `GITHUB_RUN_ID`、`GITHUB_RUN_ATTEMPT`、`GITHUB_SHA` を供給し、役割 `a` と `b` を並行で実行した後、第3環境で `verify` を実行する。`FIELD_TEST_REHEARSAL_TOKEN` は秘密変数として供給し、専用リポジトリに限定したContents読み書き権限を確認する。模擬試験は合成データを別ブランチに保存する。
+
+稼働前に既存タスクのプロンプト、スケジュール、最終結果を非公開で保管する。承認付き実生成試験と新定期運用は同じ本番週キーを使う。障害時は生成を停止し、RESERVED／GENERATING／UNKNOWNをSuno履歴と照合して `recovery/` に証跡を追記する。台帳記録を削除・上書きして再実行枠を空ける操作は禁止。復旧中は生成を抑止した設定でのみ旧通知経路へ戻す。
