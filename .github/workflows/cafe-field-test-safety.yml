@@ -1,0 +1,29 @@
+name: Cafe FIELD TEST offline safety
+
+on:
+  push:
+    branches:
+      - ayaka/cafe-field-test-automation-20261204
+    paths:
+      - "music_ai/field_test/**"
+      - ".github/workflows/cafe-field-test-safety.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cafe-field-test-offline-safety-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  safety-only:
+    if: github.ref == 'refs/heads/ayaka/cafe-field-test-automation-20261204'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run mocked offline tests (no Suno, no credentials)
+        run: python3 -m unittest discover -s music_ai/field_test -p 'test_runner.py' -v
