@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-05T11:56:13.096335+09:00",
+  "collected_at": "2026-12-06T11:26:07.463200+09:00",
   "total_items": 24,
   "errors": [
     {
@@ -8,6 +8,14 @@
     }
   ],
   "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "published": "2026-12-06T07:42:25+09:00",
+      "summary": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。"
+    },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
@@ -65,76 +73,92 @@
       "summary": "データセンター事業者のAirTrunkが、日本国内に約3兆円を投じてデータセンターを新設することが分かった。政府の戦略に基づき、複数エリアに建設する。"
     },
     {
-      "source": "ITmedia AI+",
+      "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
-      "published": "2026-12-04T12:49:26+09:00",
-      "summary": "富士通は、自社でフルスクラッチから学習した国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表した。"
+      "title": "自作PCユーザーの必携品！ ネジが外れないときに備えて持っておきたい「ネジザウルス」はコレ",
+      "url": "https://ascii.jp/elem/000/004/458/4458277/?rss",
+      "published": "2026-12-06T11:00:00+09:00",
+      "summary": "自作PCを趣味にしていると、気を付けていてもミスしてしまうことがあります。それがネジ。ミリネジとインチネジの取り違え、ネジが斜めになった状態で締めたり、トルクの掛けすぎ、そして定番のネジ山潰し……ネジが抜けなくなったときに便利なのが「ネジザウルス」です！"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "GPS内蔵なのでこれ買っておけばOK！ 格安スマートウォッチの決定版がブラックフライデーで1万円切り",
-      "url": "https://ascii.jp/elem/000/004/458/4458208/?rss",
-      "published": "2026-12-05T11:00:00+09:00",
-      "summary": "GPSを搭載するなど、格安スマートウォッチ／スマートバンドの中でも決定版的存在のファーウェイ「HUAWEI Band 11 Pro」がAmazonブラックフライデーで1万円切り。これは「買い！」なので紹介します。"
+      "title": "【ブラックフライデー】主食まとめ買い、お米にパスタにそうめんを買っておく",
+      "url": "https://ascii.jp/elem/000/004/458/4458276/?rss",
+      "published": "2026-12-06T10:00:00+09:00",
+      "summary": "あと2日間になったAmazonブラックフライデー。買う物があまり思いつかないなら、主食をまとめ買いはどうでしょう。お米にパスタ、そうめんとあっても困らない3種を紹介。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "3000円で3000円分のお食事券！ 大阪王将の福袋、さらにグッズ4点も付いてくる！",
-      "url": "https://ascii.jp/elem/000/004/458/4458131/?rss",
-      "published": "2026-12-05T11:00:00+09:00",
-      "summary": "大阪王将は12月12日から、ぎょざ・ぎょざおとのコラボ福袋を数量限定で販売。店舗版は限定グッズ、通販版は冷凍点心4種入りで、どちらも3000円分のお食事券が付きます。"
+      "title": "ただでさえ売れているのに、半額以下に！ Amazonの人気スマートスピーカー「Echo Dot Max」",
+      "url": "https://ascii.jp/elem/000/004/458/4458225/?rss",
+      "published": "2026-12-06T10:00:00+09:00",
+      "summary": "Amazonのスマートスピーカー「Echo Dot Max」がブラックフライデーセールの対象に。一部カラーは過去価格21,480円から58％オフの8,980円で販売中。ツイーターとウーファーを搭載し、設置した部屋の音響特性に合わせてサウンドを自動調整する。スマートホームハブも内蔵している。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "Amazonのプライベートブランドの謎コーラは1本約70円なら買い……なのかな",
-      "url": "https://ascii.jp/elem/000/004/458/4458207/?rss",
-      "published": "2026-12-05T10:30:00+09:00",
-      "summary": "Amazonブラックフライデーで、安くなっているなら、ちょっと謎な飲み物も挑戦したくなる!? というわけで、AmazonのPB「by Amazon」のゼロカロリーコーラを紹介。"
+      "title": "【辛さ】【苦さ】【甘さ】【酸っぱさ】ブラックフライデーで味覚へのチャレンジメニューをまとめて購入",
+      "url": "https://ascii.jp/elem/000/004/458/4458275/?rss",
+      "published": "2026-12-06T09:30:00+09:00",
+      "summary": "Amazonブラックフライデーも終盤戦。最後に買うのは保存食はどうでしょう。でも、普通に買ってもつまらない！ 味覚へのチャレンジメニューを紹介します！"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "【忍者の要素はどこに？】話題のオシャレな調理器「ニンジャクリスピー」がポイント込みで1万7000円台なら買い！",
-      "url": "https://ascii.jp/elem/000/004/458/4458206/?rss",
-      "published": "2026-12-05T10:00:00+09:00",
-      "summary": "SNSでも話題になっている、ちょっとオシャレなノンフライヤー「ニンジャクリスピー」がポイント込みなら大幅割引！ ちょっと変わったスタイルやカラフルな色が選べるのも人気の理由です！"
+      "title": "黒ねこポーチがかわいすぎる！ 猫盛りだくさんのベローチェ福袋、もう発売してるよ",
+      "url": "https://ascii.jp/elem/000/004/457/4457678/?rss",
+      "published": "2026-12-06T09:30:00+09:00",
+      "summary": "カフェ・ベローチェは「40周年記念 冬の黒ねこハッピーバッグ2027」（4980円）を12月3日より数量限定で販売しています。黒ねこづくし！"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "【今月の自作PCレシピ】約31万円でここまでできる！ 総メモリー80GBのローカルLLM自作レシピ",
-      "url": "https://ascii.jp/elem/000/004/457/4457026/?rss",
-      "published": "2026-12-05T10:00:00+09:00",
-      "summary": "秋葉原の主要パーツショップ店員に聞いたオススメパーツ構成を紹介。コスト重視の激安から、最新ゲームをヌルヌル表示でプレイできるゲーミング構成まで、さまざまなPC構成をお届けしよう。"
+      "title": "【Event Report】宇宙産業を、地域の「一過性」で終わらせない。",
+      "url": "https://ascii.jp/elem/000/004/458/4458280/?rss",
+      "published": "2026-12-06T08:30:54+09:00",
+      "summary": "【Event Report】宇宙産業を、地域の「一過性」で終わらせない。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "【1万円以上するけど至福】高級テンキー買わないですか？ 数字をひたすら打つ楽しさ、存分に味わえます",
-      "url": "https://ascii.jp/elem/000/004/458/4458125/?rss",
-      "published": "2026-12-05T09:30:00+09:00",
-      "summary": "最近のキーボードはテンキーレスが中心で困るというお嘆きの方に「外付けテンキー」オススメします！ ちょっと高価だけど、数字を打つたびに至福の時が味わえるテンキー、ブラックフライデーで安くなっているチャンスで買いませんか？"
+      "title": "Ryzen 7にRTX 5060 Ti、これで20万円切り！ レノボのゲーミングデスクトップPC「LOQ Tower」",
+      "url": "https://ascii.jp/elem/000/004/458/4458223/?rss",
+      "published": "2026-12-06T08:00:00+09:00",
+      "summary": "レノボのゲーミングデスクトップPC「LOQ Tower（91DF00DMJM）」がAmazonのブラックフライデーセールの対象に。過去価格224,800円から11％オフの199,800円で販売中。AMD Ryzen 7 8745HXとGeForce RTX 5060 Tiを搭載する。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "精神障害のある方が通う就労継続支援B型で「1日4時間未満」が66%だが利用期間に応じて通所日数は徐々に増加傾向【令和9年度報酬改定】",
-      "url": "https://ascii.jp/elem/000/004/458/4458227/?rss",
-      "published": "2026-12-05T09:00:00+09:00",
-      "summary": "精神障害のある方が通う就労継続支援B型で「1日4時間未満」が66%だが利用期間に応じて通所日数は徐々に増加傾向【令和9年度報酬改定】"
+      "title": "原点、そして未来へ「フォートナイト」ワンタイムイベントが最高でした【チャプター7フィナーレ・タイムリミット参加レポ】",
+      "url": "https://ascii.jp/elem/000/004/458/4458278/?rss",
+      "published": "2026-12-06T07:40:00+09:00",
+      "summary": "Epic Gamesが運営するバトルロイヤルゲーム「フォートナイト」にて、2026年12月6日4時（日本時間）にチャプター7を締めくくるワンタイムイベントが開催された。そのレポートをお届けする。"
     },
     {
-      "source": "ASCII.jp AI",
-      "lang": "ja",
-      "title": "有機EL・WQHD・240Hz・0.03ms！ ゲーミングモニター「LG UltraGear」が4万9800円",
-      "url": "https://ascii.jp/elem/000/004/457/4457870/?rss",
-      "published": "2026-12-05T09:00:00+09:00",
-      "summary": "LGのゲーミングモニター「LG UltraGear OLED 27GX704A-B」がAmazonのブラックフライデーセールの対象に。過去価格59,800円から17％オフの49,800円で販売中。26.5型の光沢有機ELパネルを採用し、WQHDの高精細な映像と240Hzの滑らかな表示を両立する。これだけのスペックを備えながら5万円を切る価格は魅力的だ。"
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "published": "2026-12-06T05:22:40+09:00",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "published": "2026-12-06T03:51:03+09:00",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "published": "2026-12-06T01:45:11+09:00",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
     },
     {
       "source": "TechCrunch AI",
@@ -175,30 +199,6 @@
       "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
       "published": "2026-12-05T03:52:15+09:00",
       "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "published": "2026-12-04T22:00:00+09:00",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "published": "2026-12-04T09:35:52+09:00",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "published": "2026-12-04T09:14:12+09:00",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
     }
   ]
 }
