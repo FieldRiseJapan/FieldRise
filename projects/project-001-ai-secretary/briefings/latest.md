@@ -1,6 +1,6 @@
-# 2026-12-06（日）朝の定時報告
+# 2026-12-07（月）朝の定時報告
 
-**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 11:26 JST
+**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 11:39 JST
 
 ---
 
@@ -16,15 +16,14 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 | 日付 | 天気 | 最高/最低気温 | 降水量 | 降水確率 | 最大風速 |
 |---|---|---|---|---|---|
-| 2026-12-06（日） | 雨（強） | 20.4°C / 16.1°C | 70.9mm | 100% | 16.9km/h |
-| 2026-12-07（月） | 雨 | 17.7°C / 15.1°C | 15.3mm | 94% | 10.7km/h |
-| 2026-12-08（火） | 雨（弱） | 20.0°C / 13.6°C | 3.7mm | 78% | 19.1km/h |
-| 2026-12-09（水） | 霧雨 | 15.1°C / 11.1°C | 3.25mm | 45% | 18.6km/h |
-| 2026-12-10（木） | 霧雨（弱） | 15.0°C / 11.1°C | 0.6mm | 72% | 15.0km/h |
+| 2026-12-07（月） | 霧雨（強） | 19.3°C / 16.0°C | 3.0mm | 98% | 11.6km/h |
+| 2026-12-08（火） | 霧雨（強） | 20.8°C / 13.4°C | 4.5mm | 78% | 22.9km/h |
+| 2026-12-09（水） | 霧雨 | 13.5°C / 10.7°C | 1.5mm | 61% | 9.5km/h |
+| 2026-12-10（木） | 雨（弱） | 14.4°C / 10.8°C | 2.13mm | 39% | 16.8km/h |
+| 2026-12-11（金） | 霧雨（弱） | 16.5°C / 10.6°C | 0.3mm | 33% | 14.7km/h |
 
 **【農業アラート】**
 - 降水確率70%以上。屋外作業の予定調整をおすすめします。
-- 2026-12-06に大雨予想（70.9mm）。排水対策をご検討ください。
 
 
 ---
@@ -33,21 +32,21 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 **国内AIニュース**
 
-- [AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し](https://www.itmedia.co.jp/news/article/2612/06/2000003749/) — ITmedia AI+
-- [ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定](https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/) — ITmedia AI+
-- [ClaudeがApple Watchでの音声対話に対応 全プランで利用可](https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/) — ITmedia AI+
-- [「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう](https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/) — ITmedia AI+
-- [横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に](https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html) — ITmedia AI+
-- [2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク](https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html) — ITmedia AI+
+- [歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」](https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/) — ITmedia AI+
+- [“自称ソブリンAI”のあきれた実態 「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも](https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html) — ITmedia AI+
+- [AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？](https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html) — ITmedia AI+
+- [「書ける言語」はもう武器にならない？ 元ニコ動のエンジニアが語るAI時代の生存戦略](https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/) — ITmedia AI+
+- [関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」 “脱JTC”目指すユニークなDX戦略とは？](https://www.itmedia.co.jp/business/articles/2612/07/news012.html) — ITmedia AI+
+- [銀行の厳しい統制下でもAIアプリを4カ月で開発 開発期間50％減、中国銀行の内製開発戦略](https://kn.itmedia.co.jp/kn/article/2612/07/2000003721/) — ITmedia AI+
 
 **海外AIニュース**
 
+- [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/) — TechCrunch AI
+- [SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/) — TechCrunch AI
+- [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/) — TechCrunch AI
+- [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/) — TechCrunch AI
 - [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/) — TechCrunch AI
 - [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/) — TechCrunch AI
-- [Jensen Huang does not recall](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/) — TechCrunch AI
-- [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/) — TechCrunch AI
-- [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/) — TechCrunch AI
-- [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) — TechCrunch AI
 
 
 ---
@@ -69,7 +68,7 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 雨の予報です。屋外作業の予定調整をおすすめします。
 
 🎵 **音楽**
-週末です。Cafeシリーズのアイデアを整理するのに適した一日です。
+朝です。Cafeシリーズのコンセプト整理に集中するのに適した時間帯です。
 
 🤖 **システム**
 GitHub・各システムは正常稼働中です。

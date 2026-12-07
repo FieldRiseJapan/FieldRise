@@ -1,0 +1,204 @@
+{
+  "collected_at": "2026-12-07T11:39:32.338790+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/",
+      "published": "2026-12-07T09:47:19+09:00",
+      "summary": "「生成AIを使って制作したファンアートの投稿はご遠慮ください。クリエイターの方々を傷つけることになります」"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "“自称ソブリンAI”のあきれた実態 「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
+      "published": "2026-12-07T09:45:00+09:00",
+      "summary": "ソブリンAIを選ぶ際、ベンダーがうたうソブリン性をどこまで信頼できるのか。データの保管場所だけではなく、契約やネットワークにも目を向ける必要があるのはなぜか。Omdiaの調査から探る。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
+      "published": "2026-12-07T08:00:00+09:00",
+      "summary": "みんなの銀行と、同行のシステム開発・運営を担うゼロバンク・デザインファクトリーは、AI駆動開発の拡大に伴うLLMの利用コストの増加や、監査への対応といった課題を解決するために、LLMへのアクセスを一元管理する基盤を整備している。どのような仕組みなのか。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「書ける言語」はもう武器にならない？ 元ニコ動のエンジニアが語るAI時代の生存戦略",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/",
+      "published": "2026-12-07T07:00:00+09:00",
+      "summary": "生成AIがコーディングを担うようになり、使える言語やツールだけではエンジニアの強みを語りにくくなった。研究開発から事業づくりまで経験してきた元ニコニコ動画のエンジニアが、AI時代にこそ価値が上がるスキルの正体を語る。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」 “脱JTC”目指すユニークなDX戦略とは？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
+      "published": "2026-12-07T07:00:00+09:00",
+      "summary": "関西電力が“脱JTC”を目指している。AIファーストを掲げ、会議に「AI悪魔」を召喚するなどユニークな取り組みを実行する同社。変革の道筋を、IT戦略室長が語る。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "銀行の厳しい統制下でもAIアプリを4カ月で開発 開発期間50％減、中国銀行の内製開発戦略",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003721/",
+      "published": "2026-12-07T07:00:00+09:00",
+      "summary": "中国銀行が金融機関の厳格な統制を維持しながら、ローコード基盤を用いた内製開発を本格化できた理由とは。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を分析",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
+      "published": "2026-12-07T07:00:00+09:00",
+      "summary": "AWSが「AWS re:Invent」で行った63件の発表を分析したIDCのアナリストは、AIエージェントに欠けているのは能力ではないと指摘する。新しい半導体やAIモデルの発表が並ぶ中で、アナリストが繰り返し注目したものとは何か。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
+      "published": "2026-12-07T05:00:00+09:00",
+      "summary": "AIコーディングエージェントの設定ファイル、作業履歴、プロンプトに残っていた認証情報が、この1カ月で相次いで漏えいした。エージェントに渡した認証情報はどこに保存されるのか、なぜ外部から見つかるのか、そして今できる対策を整理する。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "図書館や授業中にも使いやすいファンレス設計！ マウス、14型モバイルノート発売",
+      "url": "https://ascii.jp/elem/000/004/458/4458392/?rss",
+      "published": "2026-12-07T11:30:00+09:00",
+      "summary": "マウスコンピューターは14型ノート「mouse A4-I5U01SR-C」を12月7日に17万2800円で発売。ファンレス構造と約1.27kgの軽量ボディーを採用し、動画再生約9時間に対応する。Core 5 320、8GBメモリー、256GB SSD、16:10のWUXGA画面を搭載。Wi-Fi 6Eや有線LANも備える。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "YouTube、AIだけで作った楽曲を音楽サブスクの収益分配から除外へ",
+      "url": "https://ascii.jp/elem/000/004/458/4458391/?rss",
+      "published": "2026-12-07T11:15:00+09:00",
+      "summary": "YouTubeは12月4日、完全にAIで生成した楽曲を音楽サブスクリプションの収益分配から除外する変更を順次導入していると発表した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "沖縄のGoodWillが「パソコン工房」に！ 記念セールでBTO PC合計200台限定販売、最大2000円引きクーポンも",
+      "url": "https://ascii.jp/elem/000/004/458/4458353/?rss",
+      "published": "2026-12-07T11:15:00+09:00",
+      "summary": "ユニットコムは沖縄県内のGoodWillを「パソコン工房」に名称統一。12月7日～18日、那覇新都心店・北谷店とWEB通販で記念セールを開催する。WEBではBTOパソコンを合計200台限定で販売し、沖縄県在住者向けに最大2000円引きクーポンも用意。限定BTOの販売は12月31日11時59分まで。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "グーグル、Chromeで一部のHTTPSサイトに警告画面 2027年3月から暗号対策を強化",
+      "url": "https://ascii.jp/elem/000/004/458/4458355/?rss",
+      "published": "2026-12-07T11:00:00+09:00",
+      "summary": "グーグルは12月3日、Chromeで2027年3月15日以降、ECDSA P-256という方式の鍵を使う認証局（CA）の鍵を信頼しなくなる予定だと発表した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "AMD Ryzen 9 9950X3D2搭載モデルも！ FRONTIER、ASRockコラボPCにB850採用の新製品",
+      "url": "https://ascii.jp/elem/000/004/458/4458344/?rss",
+      "published": "2026-12-07T11:00:00+09:00",
+      "summary": "FRONTIERは、ASRock B850 Rock WiFi 7を採用したコラボゲーミングPC全3機種を発売。Ryzen 9 9950X3D2やRadeon AI PRO R9700などをラインアップし、ゲーム・映像編集・AI開発を想定する。Wi-Fi 7と2.5GbE LANを備え、フルタワーケースは白・黒から選択可能。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "AIが暗号技術の弱点を発見 OpenAIとAnthropicが共同声明",
+      "url": "https://ascii.jp/elem/000/004/458/4458352/?rss",
+      "published": "2026-12-07T10:50:00+09:00",
+      "summary": "OpenAIとAnthropicは12月5日、未公開AIモデルのテスト中に、インターネットを守る一部の暗号技術の弱点をそれぞれ独立して発見したと発表した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "家事代行のベアーズ、18万人超の個人情報漏えい 住所や鍵管理情報など",
+      "url": "https://ascii.jp/elem/000/004/458/4458351/?rss",
+      "published": "2026-12-07T10:45:00+09:00",
+      "summary": "abstract"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "ダイソー、顧客情報26万件超漏えい 全店舗で商品の取り寄せ受付を停止",
+      "url": "https://ascii.jp/elem/000/004/458/4458350/?rss",
+      "published": "2026-12-07T10:40:00+09:00",
+      "summary": "大創産業は12月4日、DAISO店舗で商品の取り寄せを受け付ける「店舗別注システム」への不正アクセスにより、顧客情報26万6080件が漏えいしたと発表した。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "published": "2026-12-07T06:42:49+09:00",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "published": "2026-12-07T06:03:40+09:00",
+      "summary": "This was probably inevitable."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "published": "2026-12-07T05:29:22+09:00",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "published": "2026-12-07T01:32:36+09:00",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "published": "2026-12-06T05:22:40+09:00",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "published": "2026-12-06T03:51:03+09:00",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "published": "2026-12-06T01:45:11+09:00",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "published": "2026-12-05T10:29:08+09:00",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+    }
+  ]
+}
