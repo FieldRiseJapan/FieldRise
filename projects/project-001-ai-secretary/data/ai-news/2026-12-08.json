@@ -1,0 +1,204 @@
+{
+  "collected_at": "2026-12-08T16:08:52.191386+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
+      "published": "2026-12-08T12:19:32+09:00",
+      "summary": "Anthropicのダリオ・アモデイCEOは、中国を含む世界規模でのAI開発の一時停止が検証可能な形で実現するなら賛成する考えをXで示した。ただ実現性は極めて低いとし、民主主義国の法規制や対中輸出規制を組み合わせた開発の減速を改めて提案。安全規制への姿勢を巡る批判にも反論し、立法への積極関与を表明した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
+      "published": "2026-12-08T11:47:55+09:00",
+      "summary": "米Anthropicに所属する数学者のレベント・アルポーゲ氏は、同僚とともに同社のAI「Claude」を活用し、数学の未解決問題「ABC予想」を証明したと、自身のXアカウント（@__alpoge__）で投稿した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
+      "published": "2026-12-08T10:42:11+09:00",
+      "summary": "米Salesforceと米OpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "コードの9割以上を「Gemini」で書く――JR九州はAI活用を“一部にとどめない”ために何をした？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news020.html",
+      "published": "2026-12-08T09:45:00+09:00",
+      "summary": "生成AIの活用を全社に広げる中で、従業員の利用状況にばらつきがあるという課題に直面したJR九州。導入した生成AIを一部の従業員だけのものにせず、現場の業務改善につなげるには何が必要なのか。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
+      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
+      "published": "2026-12-08T09:30:40+09:00",
+      "summary": "OpenAI、Microsoft、NVIDIA、Notion Labsの4社は、AIエージェント間の相互運用性を高めるイニシアチブ「Interoperable Context」を立ち上げたと発表した。MCPやAGENTS.mdなどの標準への対応を広げ、複数のAIツール間でナレッジベースやスキル、指示などを共有できる環境を目指す。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003806/",
+      "published": "2026-12-08T09:13:28+09:00",
+      "summary": "OpenAIのサム・アルトマンCEOは自身のXで「dotsを使えば、Plusプランの料金以上に節約できる可能性が高い」と言及した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "MUFGは「全従業員がAIを使いこなす企業」へどう変わる？ 裏側で進むIT基盤刷新",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news030.html",
+      "published": "2026-12-08T09:00:00+09:00",
+      "summary": "AWSは、MUFGが「AIネイティブ企業」への変革に向けて同社との連携を強化したと発表した。Amazon Bedrockを用いたAIエージェントによる業務の90％削減や、世界約2300拠点を横断するクラウド基盤のガバナンス強化などを進める。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「AIの自己監視、制限を一切信じない」 “形式手法”で変更を検証するOSS「OpenShell」の仕組み",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html",
+      "published": "2026-12-08T08:00:00+09:00",
+      "summary": "CNCFは、セキュアなAIエージェント基盤を構築するオープンソースプロジェクト「OpenShell」の詳細を公開した。エージェントを分離されたサンドボックスで実行し、認証情報を隠匿しつつ形式手法で権限変更を検証する仕組みを解説している。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "全部盛りでコスパがいいスマホはこれ！ シャオミ「REDMI Note 15 Pro」がセール中",
+      "url": "https://ascii.jp/elem/000/004/458/4458943/?rss",
+      "published": "2026-12-08T16:00:00+09:00",
+      "summary": "Amazon.co.jpにて、シャオミ（Xiaomi）のスマートフォン「REDMI Note 15 Pro」がセール中です。参考価格5万7980円のところ9％オフの5万2709円となっています。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "【寛永行幸四百年祭】装束も牛車も雅楽もよみがえる！ 400年前の時代絵巻を令和の京都に再現した人々の本気",
+      "url": "https://ascii.jp/elem/000/004/458/4458313/?rss",
+      "published": "2026-12-08T16:00:00+09:00",
+      "summary": "歴史考証と京都の伝統技術、そして全国から集まった人々の熱意によってよみがえった時代絵巻。その見どころを5つ、厳選してお届けする。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "歌詞は人間、作曲はAI。それでもYouTubeでは「すべて生成AI」になるのか",
+      "url": "https://ascii.jp/elem/000/004/458/4458945/?rss",
+      "published": "2026-12-08T15:00:00+09:00",
+      "summary": "YouTubeは、完全にAIで生成された楽曲を音楽サブスクリプションの収益分配の対象から除外する施策を開始した。人間が作詞した楽曲などの扱いが不明瞭ななか、人間の創作行為をどう評価すべきかを考える。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "AIコーディングエージェントを並列で動かしたら、自分の役割がPMになってきた",
+      "url": "https://ascii.jp/elem/000/004/458/4458349/?rss",
+      "published": "2026-12-08T15:00:00+09:00",
+      "summary": "Webアプリケーション開発でAIコーディングエージェントを並列で動かしています。 今では、Claude CodeやCodexのセッションを5〜10個同時に稼働させることが増えてきました。AIへの指示で迷ったときに拠り所にしたのは、「自分がエンジニアとしてPMに何を求めていたか」でした。 この記事では、その考え方と、それを形にした環境を紹介します。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "【明日から】さつまいも詰め放題が1080円！ 2.5トン以上を用意、池袋で7日間",
+      "url": "https://ascii.jp/elem/000/004/458/4458944/?rss",
+      "published": "2026-12-08T14:50:00+09:00",
+      "summary": "千葉県の石田農園は、12月9日～15日に「東武百貨店 池袋本店」（池袋）で開催される「芋・栗・あんこフェス」に出展し、ブランドさつまいも「金蜜芋」の詰め放題を実施します。高糖度の「金蜜芋」が1080円で詰め放題！"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "米国務省に不正アクセス 世界各地の米大使館が使う決済システム停止",
+      "url": "https://ascii.jp/elem/000/004/458/4458947/?rss",
+      "published": "2026-12-08T14:45:00+09:00",
+      "summary": "米国務省の決済ツール「SHIFTS」が不正侵入を受けて停止したと、NBC Newsが現地時間12月7日に報じた。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "3COINSなどの通販サイトで約960万件の個人情報流出 パスワード変更を呼びかけ",
+      "url": "https://ascii.jp/elem/000/004/458/4458948/?rss",
+      "published": "2026-12-08T14:40:00+09:00",
+      "summary": "「3COINS」などの公式通販サイトで個人情報漏えいが発生した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "PASMO、Androidへのカード移行機能を停止 西武の個人情報漏えいを受けて",
+      "url": "https://ascii.jp/elem/000/004/458/4458940/?rss",
+      "published": "2026-12-08T14:05:00+09:00",
+      "summary": "パスモは12月8日、SEIBU PRINCE CLUBの会員情報漏えいにPASMO ID番号が含まれていたことを確認し、PASMOカードからAndroid版モバイルPASMOへ移行する機能を停止したと発表した。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "published": "2026-12-08T08:21:34+09:00",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "published": "2026-12-08T06:23:35+09:00",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "published": "2026-12-08T05:00:00+09:00",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "published": "2026-12-08T00:47:33+09:00",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "published": "2026-12-07T23:09:15+09:00",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "published": "2026-12-07T23:00:00+09:00",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "published": "2026-12-07T22:00:00+09:00",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "published": "2026-12-07T06:42:49+09:00",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
+    }
+  ]
+}
