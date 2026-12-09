@@ -1,6 +1,6 @@
-# 2026-12-08（火）朝の定時報告
+# 2026-12-09（水）朝の定時報告
 
-**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 16:09 JST
+**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 14:54 JST
 
 ---
 
@@ -16,11 +16,11 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 | 日付 | 天気 | 最高/最低気温 | 降水量 | 降水確率 | 最大風速 |
 |---|---|---|---|---|---|
-| 2026-12-08（火） | 霧雨（強） | 21.4°C / 17.3°C | 3.5mm | 88% | 16.2km/h |
-| 2026-12-09（水） | 霧雨（弱） | 17.3°C / 10.0°C | 0.9mm | 77% | 12.4km/h |
-| 2026-12-10（木） | 一部曇り | 14.0°C / 9.1°C | 0.0mm | 37% | 12.1km/h |
-| 2026-12-11（金） | 霧雨（弱） | 16.3°C / 10.3°C | 0.68mm | 36% | 18.9km/h |
-| 2026-12-12（土） | 曇り | 15.2°C / 6.8°C | 0.0mm | 4% | 9.6km/h |
+| 2026-12-09（水） | 霧雨（強） | 17.6°C / 10.1°C | 4.1mm | 100% | 12.1km/h |
+| 2026-12-10（木） | 霧雨（弱） | 12.9°C / 8.8°C | 0.5mm | 53% | 11.2km/h |
+| 2026-12-11（金） | 曇り | 16.0°C / 9.8°C | 0.0mm | 29% | 10.7km/h |
+| 2026-12-12（土） | 曇り | 15.1°C / 7.3°C | 0.0mm | 2% | 10.5km/h |
+| 2026-12-13（日） | 曇り | 15.4°C / 6.6°C | 0.0mm | 40% | 11.8km/h |
 
 **【農業アラート】**
 - 降水確率70%以上。屋外作業の予定調整をおすすめします。
@@ -32,21 +32,21 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 **国内AIニュース**
 
-- [AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成](https://www.itmedia.co.jp/news/article/2612/08/2000003819/) — ITmedia AI+
-- [AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き](https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/) — ITmedia AI+
-- [OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表](https://www.itmedia.co.jp/news/article/2612/08/2000003811/) — ITmedia AI+
-- [コードの9割以上を「Gemini」で書く――JR九州はAI活用を“一部にとどめない”ために何をした？](https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news020.html) — ITmedia AI+
-- [OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように](https://www.itmedia.co.jp/news/article/2612/08/2000003808/) — ITmedia AI+
-- [「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法](https://www.itmedia.co.jp/aiplus/article/2612/08/2000003806/) — ITmedia AI+
+- [すぐに使える「生成AI社内規定」ひな型を無料公開 AIエージェントを管理できるExcel台帳も](https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html) — ITmedia AI+
+- [Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に プロのニーズに対応](https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/) — ITmedia AI+
+- [ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析](https://www.itmedia.co.jp/news/article/2612/09/2000003718/) — ITmedia AI+
+- [企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析](https://www.itmedia.co.jp/news/article/2612/09/2000003820/) — ITmedia AI+
+- [Gemini Notebookに「マンガ作成機能」 絵柄の指定可能、生成後の修正も Nano Banana 3活用](https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/) — ITmedia AI+
+- [“ChatGPT専用メアド”取得可能に 「dots」が送受信を代理 有料ユーザー向け](https://www.itmedia.co.jp/aiplus/article/2612/09/2000003857/) — ITmedia AI+
 
 **海外AIニュース**
 
-- [Instinct and DoorDash team up for agent-led deliveries](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/) — TechCrunch AI
-- [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/) — TechCrunch AI
-- [Suno wants to redefine what counts as AI-generated music with new label](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/) — TechCrunch AI
-- [OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/) — TechCrunch AI
-- [Tesla, SpaceX call off merger over disagreements on valuation](https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/) — TechCrunch AI
-- [Cohere updates its open source transcription model, launches a nano version](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/) — TechCrunch AI
+- [Elon Musk’s Tesla-SpaceX mega-merger was never going to add up](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/) — TechCrunch AI
+- [Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) — TechCrunch AI
+- [Concept raises $18M to teach AI agents how to be good coworkers](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/) — TechCrunch AI
+- [Interesting fact: Nvidia took Enron’s place on the S&P 500](https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/) — TechCrunch AI
+- [Anthropic bans use of Claude to research vulnerabilities in widely used encryption](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) — TechCrunch AI
+- [Quiver debuts a newsreader that uses AI to organize articles by topic](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/) — TechCrunch AI
 
 
 ---

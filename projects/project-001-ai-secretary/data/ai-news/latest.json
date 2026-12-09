@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-08T16:08:52.191386+09:00",
+  "collected_at": "2026-12-09T14:54:21.836306+09:00",
   "total_items": 24,
   "errors": [
     {
@@ -11,194 +11,194 @@
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
-      "published": "2026-12-08T12:19:32+09:00",
-      "summary": "Anthropicのダリオ・アモデイCEOは、中国を含む世界規模でのAI開発の一時停止が検証可能な形で実現するなら賛成する考えをXで示した。ただ実現性は極めて低いとし、民主主義国の法規制や対中輸出規制を組み合わせた開発の減速を改めて提案。安全規制への姿勢を巡る批判にも反論し、立法への積極関与を表明した。"
+      "title": "すぐに使える「生成AI社内規定」ひな型を無料公開 AIエージェントを管理できるExcel台帳も",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html",
+      "published": "2026-12-09T13:00:00+09:00",
+      "summary": "Uravationが、生成AIの社内利用ルールを整備するための資料を無料公開した。規定テンプレートや利用申請書に加えて、AIエージェントの接続状況を管理する台帳などを収録する。その内容とは。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
-      "published": "2026-12-08T11:47:55+09:00",
-      "summary": "米Anthropicに所属する数学者のレベント・アルポーゲ氏は、同僚とともに同社のAI「Claude」を活用し、数学の未解決問題「ABC予想」を証明したと、自身のXアカウント（@__alpoge__）で投稿した。"
+      "title": "Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に プロのニーズに対応",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/",
+      "published": "2026-12-09T12:54:59+09:00",
+      "summary": "一枚の画像を、背景やオブジェクト、テキストのレイヤーに分解してそれぞれを編集したり、背景を透過した画像を作ったり、SVGで出力できるようになり、プロクリエイター向けツールとしての訴求を強めている。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
-      "published": "2026-12-08T10:42:11+09:00",
-      "summary": "米Salesforceと米OpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。"
+      "title": "ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+      "published": "2026-12-09T12:00:00+09:00",
+      "summary": "米ハーバード大学に所属する研究者らが発表した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」は、生成AIの導入がソフトウェア開発の生産性や最終成果物、雇用に与える影響を検証した研究報告だ。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "コードの9割以上を「Gemini」で書く――JR九州はAI活用を“一部にとどめない”ために何をした？",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news020.html",
-      "published": "2026-12-08T09:45:00+09:00",
-      "summary": "生成AIの活用を全社に広げる中で、従業員の利用状況にばらつきがあるという課題に直面したJR九州。導入した生成AIを一部の従業員だけのものにせず、現場の業務改善につなげるには何が必要なのか。"
+      "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
+      "published": "2026-12-09T12:00:00+09:00",
+      "summary": "米カーネギーメロン大学やJetBrains、米カリフォルニア大学アーバイン校に所属する研究者らが発表した論文「The AI Era’s Lines of Code? A Case Study on What an Engineer’s Token Spend Measures」は、AIコーディングエージェントにおけるエンジニアのトークン消費量と、コミット数で測った成果との関係を検証した研究報告だ。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
-      "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
-      "published": "2026-12-08T09:30:40+09:00",
-      "summary": "OpenAI、Microsoft、NVIDIA、Notion Labsの4社は、AIエージェント間の相互運用性を高めるイニシアチブ「Interoperable Context」を立ち上げたと発表した。MCPやAGENTS.mdなどの標準への対応を広げ、複数のAIツール間でナレッジベースやスキル、指示などを共有できる環境を目指す。"
+      "title": "Gemini Notebookに「マンガ作成機能」 絵柄の指定可能、生成後の修正も Nano Banana 3活用",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/",
+      "published": "2026-12-09T11:39:28+09:00",
+      "summary": "米Googleは、AIツール「Gemini Notebook」にマンガを作成する機能を追加したと発表した。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "「dots使えばPlusプランの元取れる」――OpenAIサム・アルトマンCEOが勧める活用法",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003806/",
-      "published": "2026-12-08T09:13:28+09:00",
-      "summary": "OpenAIのサム・アルトマンCEOは自身のXで「dotsを使えば、Plusプランの料金以上に節約できる可能性が高い」と言及した。"
+      "title": "“ChatGPT専用メアド”取得可能に 「dots」が送受信を代理 有料ユーザー向け",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003857/",
+      "published": "2026-12-09T11:29:28+09:00",
+      "summary": "米OpenAIは、ChatGPTで使える常時稼働型エージェント「dots」専用のメールアドレスが取得できるようになったと発表した。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "MUFGは「全従業員がAIを使いこなす企業」へどう変わる？ 裏側で進むIT基盤刷新",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news030.html",
-      "published": "2026-12-08T09:00:00+09:00",
-      "summary": "AWSは、MUFGが「AIネイティブ企業」への変革に向けて同社との連携を強化したと発表した。Amazon Bedrockを用いたAIエージェントによる業務の90％削減や、世界約2300拠点を横断するクラウド基盤のガバナンス強化などを進める。"
+      "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
+      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
+      "published": "2026-12-09T08:45:00+09:00",
+      "summary": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "「AIの自己監視、制限を一切信じない」 “形式手法”で変更を検証するOSS「OpenShell」の仕組み",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html",
-      "published": "2026-12-08T08:00:00+09:00",
-      "summary": "CNCFは、セキュアなAIエージェント基盤を構築するオープンソースプロジェクト「OpenShell」の詳細を公開した。エージェントを分離されたサンドボックスで実行し、認証情報を隠匿しつつ形式手法で権限変更を検証する仕組みを解説している。"
+      "title": "ドライブスルー注文の8割以上を“人の介入なし”で処理――飲食チェーンの「AI活用事例32選」",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news037.html",
+      "published": "2026-12-09T08:15:00+09:00",
+      "summary": "くるみバディは、飲食チェーンのAI活用事例32選を無料公開した。国内外32社の事例を収録した全42ページのPDFファイルと、自社の試行計画を作成できるExcelテンプレートを提供する。その内容を整理する。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "全部盛りでコスパがいいスマホはこれ！ シャオミ「REDMI Note 15 Pro」がセール中",
-      "url": "https://ascii.jp/elem/000/004/458/4458943/?rss",
-      "published": "2026-12-08T16:00:00+09:00",
-      "summary": "Amazon.co.jpにて、シャオミ（Xiaomi）のスマートフォン「REDMI Note 15 Pro」がセール中です。参考価格5万7980円のところ9％オフの5万2709円となっています。"
+      "title": "そりゃだまされるわ… ニセ警察詐欺を疑似体験できる無料ゲームがリアルすぎ",
+      "url": "https://ascii.jp/elem/000/004/459/4459411/?rss",
+      "published": "2026-12-09T14:50:00+09:00",
+      "summary": "警視庁生活安全部は12月8日、ニセ警察詐欺を疑似体験できる無料のブラウザーゲーム「騙される30秒前」をXで紹介した。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "【寛永行幸四百年祭】装束も牛車も雅楽もよみがえる！ 400年前の時代絵巻を令和の京都に再現した人々の本気",
-      "url": "https://ascii.jp/elem/000/004/458/4458313/?rss",
-      "published": "2026-12-08T16:00:00+09:00",
-      "summary": "歴史考証と京都の伝統技術、そして全国から集まった人々の熱意によってよみがえった時代絵巻。その見どころを5つ、厳選してお届けする。"
+      "title": "2027年は残暑厳しく 日本気象協会が予測",
+      "url": "https://ascii.jp/elem/000/004/459/4459404/?rss",
+      "published": "2026-12-09T14:10:00+09:00",
+      "summary": "日本気象協会は12月8日、2027年は全国的に残暑が厳しく、秋の深まりが遅くなるとの予想を公表した。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "歌詞は人間、作曲はAI。それでもYouTubeでは「すべて生成AI」になるのか",
-      "url": "https://ascii.jp/elem/000/004/458/4458945/?rss",
-      "published": "2026-12-08T15:00:00+09:00",
-      "summary": "YouTubeは、完全にAIで生成された楽曲を音楽サブスクリプションの収益分配の対象から除外する施策を開始した。人間が作詞した楽曲などの扱いが不明瞭ななか、人間の創作行為をどう評価すべきかを考える。"
+      "title": "iPhoneでも高性能AIが動く？ AIモデルの容量を約7割削減する新技術",
+      "url": "https://ascii.jp/elem/000/004/459/4459384/?rss",
+      "published": "2026-12-09T14:00:00+09:00",
+      "summary": "AIモデルの容量をおよそ7割削減しても、ほぼ同等の性能を維持できる技術ができたという。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "AIコーディングエージェントを並列で動かしたら、自分の役割がPMになってきた",
-      "url": "https://ascii.jp/elem/000/004/458/4458349/?rss",
-      "published": "2026-12-08T15:00:00+09:00",
-      "summary": "Webアプリケーション開発でAIコーディングエージェントを並列で動かしています。 今では、Claude CodeやCodexのセッションを5〜10個同時に稼働させることが増えてきました。AIへの指示で迷ったときに拠り所にしたのは、「自分がエンジニアとしてPMに何を求めていたか」でした。 この記事では、その考え方と、それを形にした環境を紹介します。"
+      "title": "バックパック＆充電器セットやアウトドア用品も！ 「エレコムの福箱2027」、先着順で1万3800円から",
+      "url": "https://ascii.jp/elem/000/004/459/4459305/?rss",
+      "published": "2026-12-09T14:00:00+09:00",
+      "summary": "「エレコムの福箱2027」は12月9日11時から公式通販限定で先着予約を開始。14LのCORDURAバックパックと充電アイテムのセット2種類、アウトドア用品の福箱1種類を用意する。価格は1万3800円～1万9800円。12月末から順次発送し、予定数量に達し次第終了。内容物や色・型番の指定はできない。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "【明日から】さつまいも詰め放題が1080円！ 2.5トン以上を用意、池袋で7日間",
-      "url": "https://ascii.jp/elem/000/004/458/4458944/?rss",
-      "published": "2026-12-08T14:50:00+09:00",
-      "summary": "千葉県の石田農園は、12月9日～15日に「東武百貨店 池袋本店」（池袋）で開催される「芋・栗・あんこフェス」に出展し、ブランドさつまいも「金蜜芋」の詰め放題を実施します。高糖度の「金蜜芋」が1080円で詰め放題！"
+      "title": "PC2台を1組のキーボード・マウス・画面で操作！ エレコム、VGA対応KVM切替器を4780円で発売へ",
+      "url": "https://ascii.jp/elem/000/004/459/4459304/?rss",
+      "published": "2026-12-09T14:00:00+09:00",
+      "summary": "エレコムはVGA対応KVM切替器「KVM-CV2K20BEB」を12月中旬に4780円で発売。PC2台でキーボード・マウス・モニターを共有し、本体スイッチで切り替えられる。最大1920×1200・60Hz出力とUSB機器の共有に対応。ACアダプターは不要で、Bluetoothマウス・キーボードは非対応。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "米国務省に不正アクセス 世界各地の米大使館が使う決済システム停止",
-      "url": "https://ascii.jp/elem/000/004/458/4458947/?rss",
-      "published": "2026-12-08T14:45:00+09:00",
-      "summary": "米国務省の決済ツール「SHIFTS」が不正侵入を受けて停止したと、NBC Newsが現地時間12月7日に報じた。"
+      "title": "やった！5年ぶりに光のバラ庭園が開幕 新潟市「いくとぴあ食花」で9日間限定のクリスマス特別イベント開催",
+      "url": "https://ascii.jp/elem/000/004/459/4459191/?rss",
+      "published": "2026-12-09T14:00:00+09:00",
+      "summary": "新潟市の複合施設「いくとぴあ食花」で、2026年12月19日から27日まで「クリスマスフィナーレ」を開催します。5年ぶりに光輝くバラのイングリッシュガーデンや屋内の音楽ショーが冬の夜を彩り、温かいドリンク片手に散策を楽しめます。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "3COINSなどの通販サイトで約960万件の個人情報流出 パスワード変更を呼びかけ",
-      "url": "https://ascii.jp/elem/000/004/458/4458948/?rss",
-      "published": "2026-12-08T14:40:00+09:00",
-      "summary": "「3COINS」などの公式通販サイトで個人情報漏えいが発生した。"
+      "title": "RTX 5060搭載で16万円切り、しかも美品！ ドスパラの冬のボーナスキャンペーンで中古PCも値下げ",
+      "url": "https://ascii.jp/elem/000/004/459/4459037/?rss",
+      "published": "2026-12-09T13:50:00+09:00",
+      "summary": "ドスパラでは現在、「冬のボーナスキャンペーン」にあわせて、中古PCやPCパーツ、スマホの値下げ品を販売中。グラフィックスボードを搭載したデスクトップPCやノートPCなども値下げされている。中古商品は状態に応じてランク分けされているので、なるべく予算を抑えたいという人は商品の状態も確認しながら選んでみてほしい。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "PASMO、Androidへのカード移行機能を停止 西武の個人情報漏えいを受けて",
-      "url": "https://ascii.jp/elem/000/004/458/4458940/?rss",
-      "published": "2026-12-08T14:05:00+09:00",
-      "summary": "パスモは12月8日、SEIBU PRINCE CLUBの会員情報漏えいにPASMO ID番号が含まれていたことを確認し、PASMOカードからAndroid版モバイルPASMOへ移行する機能を停止したと発表した。"
+      "title": "グーグル検索、12月のスパムアップデート開始 検索順位に変動の可能性",
+      "url": "https://ascii.jp/elem/000/004/459/4459309/?rss",
+      "published": "2026-12-09T13:45:00+09:00",
+      "summary": "グーグルは12月8日、Google検索の「December 2026 spam update」を開始した。"
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "published": "2026-12-08T08:21:34+09:00",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "published": "2026-12-09T08:54:44+09:00",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "published": "2026-12-08T06:23:35+09:00",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "published": "2026-12-09T08:06:51+09:00",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation "
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "published": "2026-12-08T05:00:00+09:00",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "published": "2026-12-09T05:32:13+09:00",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think th"
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "published": "2026-12-08T00:47:33+09:00",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "published": "2026-12-09T05:08:46+09:00",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "published": "2026-12-07T23:09:15+09:00",
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "published": "2026-12-09T04:45:07+09:00",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "published": "2026-12-07T23:00:00+09:00",
-      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "published": "2026-12-09T03:04:02+09:00",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      "published": "2026-12-07T22:00:00+09:00",
-      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "published": "2026-12-09T03:00:00+09:00",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "published": "2026-12-07T06:42:49+09:00",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "published": "2026-12-09T02:00:38+09:00",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States."
     }
   ]
 }
