@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-09T14:54:21.836306+09:00",
+  "collected_at": "2026-12-10T18:46:16.649202+09:00",
   "total_items": 24,
   "errors": [
     {
@@ -11,194 +11,194 @@
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "すぐに使える「生成AI社内規定」ひな型を無料公開 AIエージェントを管理できるExcel台帳も",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html",
-      "published": "2026-12-09T13:00:00+09:00",
-      "summary": "Uravationが、生成AIの社内利用ルールを整備するための資料を無料公開した。規定テンプレートや利用申請書に加えて、AIエージェントの接続状況を管理する台帳などを収録する。その内容とは。"
+      "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
+      "published": "2026-12-10T18:00:00+09:00",
+      "summary": "Dockerは、AIコーディングエージェントのトラブル連載ブログ第6回を公開した。読み取り専用エージェントが、存在しないCVE番号を含む虚偽のセキュリティ報告を生成し、危険な対処策を推奨した問題を取り上げ、防ぐための6つのベストプラクティスも示している。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に プロのニーズに対応",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/",
-      "published": "2026-12-09T12:54:59+09:00",
-      "summary": "一枚の画像を、背景やオブジェクト、テキストのレイヤーに分解してそれぞれを編集したり、背景を透過した画像を作ったり、SVGで出力できるようになり、プロクリエイター向けツールとしての訴求を強めている。"
+      "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
+      "published": "2026-12-10T17:15:00+09:00",
+      "summary": "経済産業省のAI産業戦略担当者が「フィジカルAIを一丁目一番地として頑張っていく」と語った。産官学を挙げたAI開発は、さながら総力戦の様相を呈している。GENIACやノエトラなど“最強の布陣”の全容は？"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
-      "published": "2026-12-09T12:00:00+09:00",
-      "summary": "米ハーバード大学に所属する研究者らが発表した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」は、生成AIの導入がソフトウェア開発の生産性や最終成果物、雇用に与える影響を検証した研究報告だ。"
+      "title": "Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように 27年1月9日までの試験提供",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/",
+      "published": "2026-12-10T13:33:20+09:00",
+      "summary": "Googleは、「Hermes Agent」や「OpenClaw」など特定のサードパーティAIエージェントで、個人向けの最上位プラン「Google AI Ultra」の利用枠が使えるようになったと発表した。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
-      "published": "2026-12-09T12:00:00+09:00",
-      "summary": "米カーネギーメロン大学やJetBrains、米カリフォルニア大学アーバイン校に所属する研究者らが発表した論文「The AI Era’s Lines of Code? A Case Study on What an Engineer’s Token Spend Measures」は、AIコーディングエージェントにおけるエンジニアのトークン消費量と、コミット数で測った成果との関係を検証した研究報告だ。"
+      "title": "「AIエージェント」を他社はどう生かしている？ 全国62事例の「用途＆サービス名」Excelリスト",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html",
+      "published": "2026-12-10T13:00:00+09:00",
+      "summary": "他社はAIエージェントにどのような業務を任せているのか。利用しているサービスは何か。こうした疑問に応えるために、アイスマイリーが全国の導入・実証事例を整理した資料の無料提供を始めた。その内容とは。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "Gemini Notebookに「マンガ作成機能」 絵柄の指定可能、生成後の修正も Nano Banana 3活用",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/",
-      "published": "2026-12-09T11:39:28+09:00",
-      "summary": "米Googleは、AIツール「Gemini Notebook」にマンガを作成する機能を追加したと発表した。"
+      "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/",
+      "published": "2026-12-10T09:47:46+09:00",
+      "summary": "Google Cloudは、クラウドで動作するマルチエージェントツール「Gemini agent」と、業務特化エージェント「minis」を「Google Workspace」の法人向けプランに順次展開すると発表した。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "“ChatGPT専用メアド”取得可能に 「dots」が送受信を代理 有料ユーザー向け",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003857/",
-      "published": "2026-12-09T11:29:28+09:00",
-      "summary": "米OpenAIは、ChatGPTで使える常時稼働型エージェント「dots」専用のメールアドレスが取得できるようになったと発表した。"
+      "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+      "published": "2026-12-10T09:05:07+09:00",
+      "summary": "Googleは、企業向けAIエージェント「Geminiエージェント」の世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択可能になる。中小企業向けの割引や非Workspace企業向けプランも用意する。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
-      "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
-      "published": "2026-12-09T08:45:00+09:00",
-      "summary": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。"
+      "title": "AIが成功するほど、IT部門の評価が下がる？ IDCが示す新たな評価軸",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news031.html",
+      "published": "2026-12-10T08:00:00+09:00",
+      "summary": "AIの利用が増えるほど、費用は予算を超える。IDCは、2029年までに大企業のIT部門トップの4割が予算順守ではなく「AIの単位経済性」で評価されるようになると予測する。取締役会から成果1件当たりのコストの説明を求められる前に、IT部門が取るべき4つの行動とは。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "ドライブスルー注文の8割以上を“人の介入なし”で処理――飲食チェーンの「AI活用事例32選」",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news037.html",
-      "published": "2026-12-09T08:15:00+09:00",
-      "summary": "くるみバディは、飲食チェーンのAI活用事例32選を無料公開した。国内外32社の事例を収録した全42ページのPDFファイルと、自社の試行計画を作成できるExcelテンプレートを提供する。その内容を整理する。"
+      "title": "AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html",
+      "published": "2026-12-10T08:00:00+09:00",
+      "summary": "Anthropicは、AIエージェントをアクセス制御するOAuthベースのオープン標準「WAG」のサポートを発表した。共有APIキーを不要にし、エージェント単位の追跡や権限管理を可能にする。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "そりゃだまされるわ… ニセ警察詐欺を疑似体験できる無料ゲームがリアルすぎ",
-      "url": "https://ascii.jp/elem/000/004/459/4459411/?rss",
-      "published": "2026-12-09T14:50:00+09:00",
-      "summary": "警視庁生活安全部は12月8日、ニセ警察詐欺を疑似体験できる無料のブラウザーゲーム「騙される30秒前」をXで紹介した。"
+      "title": "男子って、結局“カーボン製”のゲーミングマウスとか好きだよね",
+      "url": "https://ascii.jp/elem/000/004/459/4459339/?rss",
+      "published": "2026-12-10T18:30:00+09:00",
+      "summary": "この記事では、展示するゲーミングガジェットの中から、本物のカーボンファイバーを使った特別なゲーミングマウス「Razer DeathAdder V4 Pro Carbon Fiber Edition」をご紹介します。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "2027年は残暑厳しく 日本気象協会が予測",
-      "url": "https://ascii.jp/elem/000/004/459/4459404/?rss",
-      "published": "2026-12-09T14:10:00+09:00",
-      "summary": "日本気象協会は12月8日、2027年は全国的に残暑が厳しく、秋の深まりが遅くなるとの予想を公表した。"
+      "title": "「溶けないアイス」がセブンに！ 話題のベロベロバー、新作はコーラ＆ソーダ味",
+      "url": "https://ascii.jp/elem/000/004/459/4459200/?rss",
+      "published": "2026-12-10T18:10:00+09:00",
+      "summary": "セブン‐イレブン・ジャパンは「ベロベロバー りんご味」（192円）と、「スペースベロベロバー コーラ＆ソーダ味」（213円）を、全国のセブン‐イレブン店舗にて数量限定で12月15日より順次発売します。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "iPhoneでも高性能AIが動く？ AIモデルの容量を約7割削減する新技術",
-      "url": "https://ascii.jp/elem/000/004/459/4459384/?rss",
-      "published": "2026-12-09T14:00:00+09:00",
-      "summary": "AIモデルの容量をおよそ7割削減しても、ほぼ同等の性能を維持できる技術ができたという。"
+      "title": "Rakuten LinkがiPhoneの通話アプリに設定可能に ただし着信履歴からのかけ直しは従来通り",
+      "url": "https://ascii.jp/elem/000/004/459/4459970/?rss",
+      "published": "2026-12-10T18:00:00+09:00",
+      "summary": "楽天モバイルの「Rakuten Link」がiPhoneのデフォルトの通話アプリに設定可能になった。Webサイトなどからの無料通話が便利になる一方、着信履歴からの折り返し発信には引き続き注意が必要だ。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "バックパック＆充電器セットやアウトドア用品も！ 「エレコムの福箱2027」、先着順で1万3800円から",
-      "url": "https://ascii.jp/elem/000/004/459/4459305/?rss",
-      "published": "2026-12-09T14:00:00+09:00",
-      "summary": "「エレコムの福箱2027」は12月9日11時から公式通販限定で先着予約を開始。14LのCORDURAバックパックと充電アイテムのセット2種類、アウトドア用品の福箱1種類を用意する。価格は1万3800円～1万9800円。12月末から順次発送し、予定数量に達し次第終了。内容物や色・型番の指定はできない。"
+      "title": "D3PのSwitch 2／Switch向けダウンロード版タイトルが最大82％オフ！ニンテンドーストアで「ウィンターセール」を開催中",
+      "url": "https://ascii.jp/elem/000/004/459/4459969/?rss",
+      "published": "2026-12-10T18:00:00+09:00",
+      "summary": "ディースリー・パブリッシャーは、ニンテンドーストアにて同社のダウンロード版タイトルが最大85％で購入できる「ウィンターセール」を開催中だと2026年12月10日に発表。開催期間は、12月30日まで。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "PC2台を1組のキーボード・マウス・画面で操作！ エレコム、VGA対応KVM切替器を4780円で発売へ",
-      "url": "https://ascii.jp/elem/000/004/459/4459304/?rss",
-      "published": "2026-12-09T14:00:00+09:00",
-      "summary": "エレコムはVGA対応KVM切替器「KVM-CV2K20BEB」を12月中旬に4780円で発売。PC2台でキーボード・マウス・モニターを共有し、本体スイッチで切り替えられる。最大1920×1200・60Hz出力とUSB機器の共有に対応。ACアダプターは不要で、Bluetoothマウス・キーボードは非対応。"
+      "title": "じいじ、ばあばにプレゼントしたい。ドコモ「スマートウォッチ03」バツグンの使いやすさ",
+      "url": "https://ascii.jp/elem/000/004/458/4458226/?rss",
+      "published": "2026-12-10T18:00:00+09:00",
+      "summary": "ドコモ契約不要でiPhoneやAndroidでも使える8980円の「スマートウォッチ03」をレビュー。1.93インチ大画面とデカ文字、最大7日間駆動、QRコードを読むだけの簡単設定を実現。離れて暮らす親や祖父母へのプレゼントや、初めての1本に最適な1台です。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "やった！5年ぶりに光のバラ庭園が開幕 新潟市「いくとぴあ食花」で9日間限定のクリスマス特別イベント開催",
-      "url": "https://ascii.jp/elem/000/004/459/4459191/?rss",
-      "published": "2026-12-09T14:00:00+09:00",
-      "summary": "新潟市の複合施設「いくとぴあ食花」で、2026年12月19日から27日まで「クリスマスフィナーレ」を開催します。5年ぶりに光輝くバラのイングリッシュガーデンや屋内の音楽ショーが冬の夜を彩り、温かいドリンク片手に散策を楽しめます。"
+      "title": "使いながら、ユーザーの要望でその場で自分を書き換えるソフトの世界──バッドアイデアがAIによってそうでもなくなる",
+      "url": "https://ascii.jp/elem/000/004/458/4458222/?rss",
+      "published": "2026-12-10T18:00:00+09:00",
+      "summary": "画面の右下に「？」ボタンがひとつあるだけのソフトを作った。押して「あなたはこうなってほしい」と書くと、ソフト自身を書き換える。「ワープロになって」といえばワープロになる。この“進化”エンジンを独立して公開。自作ワープロ「HG3ワード」にも組み込んでみた。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "RTX 5060搭載で16万円切り、しかも美品！ ドスパラの冬のボーナスキャンペーンで中古PCも値下げ",
-      "url": "https://ascii.jp/elem/000/004/459/4459037/?rss",
-      "published": "2026-12-09T13:50:00+09:00",
-      "summary": "ドスパラでは現在、「冬のボーナスキャンペーン」にあわせて、中古PCやPCパーツ、スマホの値下げ品を販売中。グラフィックスボードを搭載したデスクトップPCやノートPCなども値下げされている。中古商品は状態に応じてランク分けされているので、なるべく予算を抑えたいという人は商品の状態も確認しながら選んでみてほしい。"
+      "title": "JR西日本、3Dプリンター製プラットホームの実現に向けた詳細検討に着手",
+      "url": "https://ascii.jp/elem/000/004/459/4459967/?rss",
+      "published": "2026-12-10T17:50:00+09:00",
+      "summary": "西日本旅客鉄道（JR西日本）、JR西日本イノベーションズ、セレンディクスの3社は12月10日、建設用3Dプリンターを活用したプラットホームの実現に向け、詳細検討に着手することを公表した。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "グーグル検索、12月のスパムアップデート開始 検索順位に変動の可能性",
-      "url": "https://ascii.jp/elem/000/004/459/4459309/?rss",
-      "published": "2026-12-09T13:45:00+09:00",
-      "summary": "グーグルは12月8日、Google検索の「December 2026 spam update」を開始した。"
+      "title": "『Icarus Online』クリスマスイベント開催！ハカナス城がクリスマス仕様に変化",
+      "url": "https://ascii.jp/elem/000/004/459/4459972/?rss",
+      "published": "2026-12-10T17:38:21+09:00",
+      "summary": "『Icarus Online』クリスマスイベント開催！ハカナス城がクリスマス仕様に変化"
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-      "published": "2026-12-09T08:54:44+09:00",
-      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "published": "2026-12-10T11:00:00+09:00",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "published": "2026-12-09T08:06:51+09:00",
-      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation "
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "published": "2026-12-10T09:38:14+09:00",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "published": "2026-12-09T05:32:13+09:00",
-      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think th"
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "published": "2026-12-10T07:26:39+09:00",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-      "published": "2026-12-09T05:08:46+09:00",
-      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "published": "2026-12-10T07:19:32+09:00",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "published": "2026-12-09T04:45:07+09:00",
-      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "published": "2026-12-10T06:48:56+09:00",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "published": "2026-12-09T03:04:02+09:00",
-      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "published": "2026-12-10T06:17:22+09:00",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "published": "2026-12-09T03:00:00+09:00",
-      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "published": "2026-12-10T05:53:13+09:00",
+      "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "published": "2026-12-09T02:00:38+09:00",
-      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States."
+      "title": "AI’s Jevons paradox may be losing steam",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "published": "2026-12-10T05:04:30+09:00",
+      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks."
     }
   ]
 }

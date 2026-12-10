@@ -1,6 +1,6 @@
-# 2026-12-09（水）朝の定時報告
+# 2026-12-10（木）朝の定時報告
 
-**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 14:54 JST
+**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 18:46 JST
 
 ---
 
@@ -16,11 +16,11 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 | 日付 | 天気 | 最高/最低気温 | 降水量 | 降水確率 | 最大風速 |
 |---|---|---|---|---|---|
-| 2026-12-09（水） | 霧雨（強） | 17.6°C / 10.1°C | 4.1mm | 100% | 12.1km/h |
-| 2026-12-10（木） | 霧雨（弱） | 12.9°C / 8.8°C | 0.5mm | 53% | 11.2km/h |
-| 2026-12-11（金） | 曇り | 16.0°C / 9.8°C | 0.0mm | 29% | 10.7km/h |
-| 2026-12-12（土） | 曇り | 15.1°C / 7.3°C | 0.0mm | 2% | 10.5km/h |
-| 2026-12-13（日） | 曇り | 15.4°C / 6.6°C | 0.0mm | 40% | 11.8km/h |
+| 2026-12-10（木） | 霧雨（弱） | 12.1°C / 9.6°C | 0.4mm | 71% | 11.6km/h |
+| 2026-12-11（金） | 曇り | 16.1°C / 10.4°C | 0.0mm | 45% | 14.6km/h |
+| 2026-12-12（土） | 曇り | 14.3°C / 7.9°C | 0.0mm | 2% | 10.9km/h |
+| 2026-12-13（日） | 霧雨 | 14.1°C / 8.0°C | 1.4mm | 72% | 12.2km/h |
+| 2026-12-14（月） | 霧雨 | 11.9°C / 10.0°C | 10.8mm | 98% | 13.3km/h |
 
 **【農業アラート】**
 - 降水確率70%以上。屋外作業の予定調整をおすすめします。
@@ -32,21 +32,21 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 **国内AIニュース**
 
-- [すぐに使える「生成AI社内規定」ひな型を無料公開 AIエージェントを管理できるExcel台帳も](https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html) — ITmedia AI+
-- [Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に プロのニーズに対応](https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/) — ITmedia AI+
-- [ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析](https://www.itmedia.co.jp/news/article/2612/09/2000003718/) — ITmedia AI+
-- [企業「もっとAI使え」→2倍使っても成果は1割増にとどまる トークン消費量と生産性の関係、ITエンジニア404人を分析](https://www.itmedia.co.jp/news/article/2612/09/2000003820/) — ITmedia AI+
-- [Gemini Notebookに「マンガ作成機能」 絵柄の指定可能、生成後の修正も Nano Banana 3活用](https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/) — ITmedia AI+
-- [“ChatGPT専用メアド”取得可能に 「dots」が送受信を代理 有料ユーザー向け](https://www.itmedia.co.jp/aiplus/article/2612/09/2000003857/) — ITmedia AI+
+- [【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス](https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html) — ITmedia AI+
+- [経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？](https://www.itmedia.co.jp/business/articles/2612/10/news088.html) — ITmedia AI+
+- [Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように 27年1月9日までの試験提供](https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/) — ITmedia AI+
+- [「AIエージェント」を他社はどう生かしている？ 全国62事例の「用途＆サービス名」Excelリスト](https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html) — ITmedia AI+
+- [マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開](https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/) — ITmedia AI+
+- [Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も](https://www.itmedia.co.jp/news/article/2612/10/2000003888/) — ITmedia AI+
 
 **海外AIニュース**
 
-- [Elon Musk’s Tesla-SpaceX mega-merger was never going to add up](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/) — TechCrunch AI
-- [Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) — TechCrunch AI
-- [Concept raises $18M to teach AI agents how to be good coworkers](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/) — TechCrunch AI
-- [Interesting fact: Nvidia took Enron’s place on the S&P 500](https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/) — TechCrunch AI
-- [Anthropic bans use of Claude to research vulnerabilities in widely used encryption](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) — TechCrunch AI
-- [Quiver debuts a newsreader that uses AI to organize articles by topic](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/) — TechCrunch AI
+- [Nothing plans to be more than a challenger in AI wearables, says Carl Pei](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/) — TechCrunch AI
+- [Nvidia just issued a slew of new warnings about problems with its business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/) — TechCrunch AI
+- [Former product chief at X launches trust infrastructure startup called Foil](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/) — TechCrunch AI
+- [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/) — TechCrunch AI
+- [Nvidia has reduced CEO Jensen Huang’s salary to $1](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/) — TechCrunch AI
+- [World Mechanics launches with $30 million to peer inside the AI that powers robots](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/) — TechCrunch AI
 
 
 ---
