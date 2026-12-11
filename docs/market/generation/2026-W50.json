@@ -1,0 +1,11 @@
+{
+  "key": "fieldrise-market-2026-W50",
+  "status": "reserved",
+  "source": "docs/muse/research/weekly/2026-12-07_tiktok_jazz_weekly.md",
+  "source_date": "2026-12-07",
+  "title": "December Quiet",
+  "model": "v6",
+  "generation_calls_allowed": 1,
+  "credits_before": 2470,
+  "created_for": "MARKET only; FIELD TEST excluded"
+}
