@@ -1,6 +1,6 @@
 {
   "key": "fieldrise-market-2026-W50",
-  "status": "submitted",
+  "status": "playable",
   "source": "docs/muse/research/weekly/2026-12-07_tiktok_jazz_weekly.md",
   "source_date": "2026-12-07",
   "title": "December Quiet",
@@ -13,5 +13,30 @@
     "fa80890d-2774-419d-a4e0-cc55a94a4834",
     "bb179bd4-f4f6-4858-9225-c6a16daf7e7f"
   ],
-  "generation_calls_used": 1
+  "generation_calls_used": 1,
+  "credits_after": 2460,
+  "credits_consumed": 10,
+  "clips": [
+    {
+      "id": "fa80890d-2774-419d-a4e0-cc55a94a4834",
+      "url": "https://suno.com/song/fa80890d-2774-419d-a4e0-cc55a94a4834",
+      "status": "complete",
+      "duration_seconds": 92.4
+    },
+    {
+      "id": "bb179bd4-f4f6-4858-9225-c6a16daf7e7f",
+      "url": "https://suno.com/song/bb179bd4-f4f6-4858-9225-c6a16daf7e7f",
+      "status": "streaming"
+    }
+  ],
+  "style": "Warm intimate instrumental piano jazz, 76 BPM, soft acoustic piano with gentle jazz chord voicings, delicate memorable motif from the opening moment, subtle upright bass support, spacious phrasing, natural warm dynamics, minimal arrangement, peaceful winter morning atmosphere, suitable for reading, journaling, lifestyle videos and spoken voiceovers, smooth transitions, seamless loop feeling, no vocals",
+  "negative_style": "Vocals, singing, speech, loud drums, heavy bass, aggressive piano, fast piano runs, dramatic transitions, claps, clicks, harsh treble, excessive reverb, vinyl noise, distortion, abrupt ending",
+  "controls": {
+    "weirdness": 0.08,
+    "style_influence": 0.9,
+    "variety": 0
+  },
+  "market_rationale": "Muse 2026-12-07 weekly report: UK #4 Noru gentle solo piano 171.5K uses, voiceover friendly; UK #2 Nu-jazz 239.7K; quiet piano for reading/journaling/lifestyle. 76 BPM and 60s were design hypotheses, not measured market values.",
+  "max_mode": false,
+  "auto_distribution": false
 }
