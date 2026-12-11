@@ -1,6 +1,6 @@
-# 2026-12-10（木）朝の定時報告
+# 2026-12-11（金）朝の定時報告
 
-**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 18:46 JST
+**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 19:56 JST
 
 ---
 
@@ -16,11 +16,11 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 | 日付 | 天気 | 最高/最低気温 | 降水量 | 降水確率 | 最大風速 |
 |---|---|---|---|---|---|
-| 2026-12-10（木） | 霧雨（弱） | 12.1°C / 9.6°C | 0.4mm | 71% | 11.6km/h |
-| 2026-12-11（金） | 曇り | 16.1°C / 10.4°C | 0.0mm | 45% | 14.6km/h |
-| 2026-12-12（土） | 曇り | 14.3°C / 7.9°C | 0.0mm | 2% | 10.9km/h |
-| 2026-12-13（日） | 霧雨 | 14.1°C / 8.0°C | 1.4mm | 72% | 12.2km/h |
-| 2026-12-14（月） | 霧雨 | 11.9°C / 10.0°C | 10.8mm | 98% | 13.3km/h |
+| 2026-12-11（金） | 霧雨 | 15.4°C / 9.9°C | 1.8mm | 76% | 12.9km/h |
+| 2026-12-12（土） | 曇り | 14.0°C / 6.8°C | 0.0mm | 0% | 10.1km/h |
+| 2026-12-13（日） | 雨（弱） | 13.0°C / 7.2°C | 2.9mm | 92% | 11.1km/h |
+| 2026-12-14（月） | 雨 | 12.9°C / 9.3°C | 21.65mm | 100% | 15.9km/h |
+| 2026-12-15（火） | 曇り | 10.8°C / 4.8°C | 0.0mm | 16% | 13.2km/h |
 
 **【農業アラート】**
 - 降水確率70%以上。屋外作業の予定調整をおすすめします。
@@ -32,21 +32,21 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 **国内AIニュース**
 
-- [【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス](https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html) — ITmedia AI+
-- [経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？](https://www.itmedia.co.jp/business/articles/2612/10/news088.html) — ITmedia AI+
-- [Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように 27年1月9日までの試験提供](https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/) — ITmedia AI+
-- [「AIエージェント」を他社はどう生かしている？ 全国62事例の「用途＆サービス名」Excelリスト](https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html) — ITmedia AI+
-- [マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開](https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/) — ITmedia AI+
-- [Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も](https://www.itmedia.co.jp/news/article/2612/10/2000003888/) — ITmedia AI+
+- [FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/) — ITmedia AI+
+- [もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？](https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html) — ITmedia AI+
+- [日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/) — ITmedia AI+
+- [TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す](https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html) — ITmedia AI+
+- [Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に](https://www.itmedia.co.jp/news/article/2612/11/2000003953/) — ITmedia AI+
+- [AI活用で浮いた時間、休憩・余暇に回らず 85％が別の仕事に デンマーク2.5万人対象、2025年の調査](https://www.itmedia.co.jp/news/article/2612/11/2000003900/) — ITmedia AI+
 
 **海外AIニュース**
 
-- [Nothing plans to be more than a challenger in AI wearables, says Carl Pei](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/) — TechCrunch AI
-- [Nvidia just issued a slew of new warnings about problems with its business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/) — TechCrunch AI
-- [Former product chief at X launches trust infrastructure startup called Foil](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/) — TechCrunch AI
-- [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/) — TechCrunch AI
-- [Nvidia has reduced CEO Jensen Huang’s salary to $1](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/) — TechCrunch AI
-- [World Mechanics launches with $30 million to peer inside the AI that powers robots](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/) — TechCrunch AI
+- [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/) — TechCrunch AI
+- [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/) — TechCrunch AI
+- [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/) — TechCrunch AI
+- [Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/) — TechCrunch AI
+- [Gemini in Chrome can now automatically apply saved AI skills](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/) — TechCrunch AI
+- [Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/) — TechCrunch AI
 
 
 ---
@@ -68,7 +68,7 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 雨の予報です。屋外作業の予定調整をおすすめします。
 
 🎵 **音楽**
-午後です。新しい音楽トレンドをチェックするのに適した時間帯です。
+週末です。Cafeシリーズのアイデアを整理するのに適した一日です。
 
 🤖 **システム**
 GitHub・各システムは正常稼働中です。
