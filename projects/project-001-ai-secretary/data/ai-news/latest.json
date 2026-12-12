@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-11T19:56:22.826576+09:00",
+  "collected_at": "2026-12-12T20:13:29.810134+09:00",
   "total_items": 24,
   "errors": [
     {
@@ -8,6 +8,14 @@
     }
   ],
   "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "published": "2026-12-12T09:26:31+09:00",
+      "summary": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。"
+    },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
@@ -65,76 +73,108 @@
       "summary": "キヤノンマーケティングジャパンは、「第60回キヤノンフォトコンテスト」の入賞作品について、生成AIを利用したものではないとする声明を出した。"
     },
     {
-      "source": "ITmedia AI+",
+      "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
-      "published": "2026-12-11T11:14:25+09:00",
-      "summary": "Metaは、中小企業向けAI機能「Muse for Small Business」にAdobeなど7社のサービスと連携するコネクタを発表した。Adobeは米国を皮切りに「Adobe for Muse」を提供し、PhotoshopやAcrobatなどをMuseから呼び出せるようにする。同社はClaude向け画像編集やCopilot向け連携も拡充した。"
+      "title": "『ゴジラ』デザインのノートPCが、FMV直販で10%オフになってる！",
+      "url": "https://ascii.jp/elem/000/004/460/4460035/?rss",
+      "published": "2026-12-12T20:00:00+09:00",
+      "summary": "FMVパソコン通販サイト「FMV Store」では、複数のモデルを対象にセールを開催中。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "初期設定は3ステップ、写真の分類はAIにおまかせ。UGREENの家庭向けNASが10％オフ！",
-      "url": "https://ascii.jp/elem/000/004/459/4459741/?rss",
-      "published": "2026-12-11T19:50:00+09:00",
-      "summary": "UGREENの家庭向けNAS「NASync DH2300」がAmazonで割引対象。参考価格36,880円から10％オフの33,190円で販売中。HDD・SSDは別売りだが、月額料金不要の自分専用クラウドを構築でき、スマホの写真や動画の自動バックアップからAIによる写真整理までこなせる。"
+      "title": "“215インチ相当”のスーパー大画面を見せてくれるARグラスに惚れました。",
+      "url": "https://ascii.jp/elem/000/004/459/4459395/?rss",
+      "published": "2026-12-12T19:30:00+09:00",
+      "summary": "この記事では、展示するガジェットの中から、最大215インチ相当の大画面を楽しめるARグラス「Rokid Max 2」をご紹介します。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "Ulanziの左手デバイス、価格を破壊しちゃってる。8in1でこの値段とは……",
-      "url": "https://ascii.jp/elem/000/004/459/4459382/?rss",
-      "published": "2026-12-11T19:30:00+09:00",
-      "summary": "この記事では、展示するガジェットの中から、驚異的な多機能ぶりが魅力の左手デバイス「Ulanzi D200X Creative Deck」をご紹介します。"
+      "title": "「これからもグラビアを長く続けたい」 現役最強のレジェンド・鈴木ふみ奈が4年連続、8冊目の写真集で原点回帰！",
+      "url": "https://ascii.jp/elem/000/004/458/4458889/?rss",
+      "published": "2026-12-12T19:00:00+09:00",
+      "summary": "グラビア史に名を刻む現役最強のレジェンドで、10月末にデビュー17周年を迎えた鈴木ふみ奈（すずき・ふみな）さんが、8th写真集「SWING」の発売記念イベントを11月29日、神保町の書泉グランデで開催した。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "秋葉原UDXがリニューアル！ 丸ごと一本うなぎに990円の海鮮丼、注目の丼5選",
-      "url": "https://ascii.jp/elem/000/004/460/4460374/?rss",
-      "published": "2026-12-11T19:15:00+09:00",
-      "summary": "12月10日に大規模リニューアルした秋葉原UDX。丸ごと一本うなぎに990円の海鮮丼、約30cmの大海老天丼など、現地を取材したグルメ記者が注目の丼5選を紹介します。"
+      "title": "こ、こんなにも“高機能の軽いXRグラス”が5万円で買えるだと？",
+      "url": "https://ascii.jp/elem/000/004/459/4459394/?rss",
+      "published": "2026-12-12T18:30:00+09:00",
+      "summary": "この記事では、展示するガジェットの中から、軽量設計と高画質を両立した「VITURE Pro 2 XRグラス」をご紹介します。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "プラスアルファで着込みたい！タイオンの「800FP インナーダウンベスト」で寒さを乗り切ろう",
-      "url": "https://ascii.jp/elem/000/004/460/4460248/?rss",
-      "published": "2026-12-11T19:00:00+09:00",
-      "summary": "Amazon.co.jpにて、タイオンの「インナーダウンベスト」が販売中。重ね着しやすい薄さながら、800FPの上質なダウンを採用しています。"
+      "title": "「クランキー」がパンに!? 焼き菓子やドーナツも、ファミマにチョコたっぷりのクランキーコラボ4品",
+      "url": "https://ascii.jp/elem/000/004/460/4460322/?rss",
+      "published": "2026-12-12T18:00:00+09:00",
+      "summary": "ファミリーマートが12月15日から、ロッテのクランキーとコラボしたパンや焼き菓子など全4品を発売。チョコデニッシュやクロワッサンドーナツのほか、先行発売の甘じょっぱいポテト菓子も登場します。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "大人っぽい浴衣に可愛いメイド服も！ 矢澤サエが19歳らしい振り幅で魅せる3rd DVDリリース",
-      "url": "https://ascii.jp/elem/000/004/458/4458885/?rss",
-      "published": "2026-12-11T19:00:00+09:00",
-      "summary": "フレッシュ感満点の美少女として人気を集めている矢澤サエ（やざわ・さえ）さんが、3rd DVD「Sweet Story」の発売記念イベントを11月14日、ソフマップAKIBA アミューズメント館で開催した。"
+      "title": "979万円の最安グレードは1台も売れず!? プラス100万円で680馬力になるボルボ「ES90」がエグゼクティブカーの最適解だった",
+      "url": "https://ascii.jp/elem/000/004/458/4458317/?rss",
+      "published": "2026-12-12T18:00:00+09:00",
+      "summary": "SUVでもセダンでもないボルボのフラッグシップEV「ES90」を試乗レビュー。979万円の最安モデルは売れず、680馬力の最上位グレードが人気という納得の理由とは？ ホイールベース3.1mの極上後席やワゴン並みの広大な荷室、航続距離720kmの実力まで徹底解説します。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "「凶乱令嬢ニア・リストン」くじが「コナミ プレミアムくじ ONLINE」に登場！",
-      "url": "https://ascii.jp/elem/000/004/460/4460365/?rss",
-      "published": "2026-12-11T18:38:34+09:00",
-      "summary": "「凶乱令嬢ニア・リストン」くじが「コナミ プレミアムくじ ONLINE」に登場！"
+      "title": "“キーボードメーカー”がアケコンを作ったら、こんなに使いやすくなりました",
+      "url": "https://ascii.jp/elem/000/004/459/4459391/?rss",
+      "published": "2026-12-12T17:30:00+09:00",
+      "summary": "この記事では、展示するゲーミングガジェットの中から、キーボードメーカーならではのこだわりが詰まったレバーレスコントローラー「FUNBOX v2」をご紹介します。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "モバイルゲーム『コナステ メダルコーナー』アプリが大型アップデート！",
-      "url": "https://ascii.jp/elem/000/004/460/4460366/?rss",
-      "published": "2026-12-11T18:36:27+09:00",
-      "summary": "モバイルゲーム『コナステ メダルコーナー』アプリが大型アップデート！"
+      "title": "UNERI代表・河合将樹が「TechGALA」に初開催から3回連続登壇。今回はアフリカのスタートアップエコシステムがテーマ",
+      "url": "https://ascii.jp/elem/000/004/460/4460425/?rss",
+      "published": "2026-12-12T17:00:00+09:00",
+      "summary": "UNERI代表・河合将樹が「TechGALA」に初開催から3回連続登壇。今回はアフリカのスタートアップエコシステムがテーマ"
     },
     {
-      "source": "ASCII.jp AI",
-      "lang": "ja",
-      "title": "【日本初】「絶対に破られない壁」を作る発想こそ日本で個人情報流出が止まらない最大の原因。50件程の登録特許群で「侵入されても盗めない」 ”次世代データ保護トラスト基盤” を全産業へ展開可能な特許を取得",
-      "url": "https://ascii.jp/elem/000/004/460/4460364/?rss",
-      "published": "2026-12-11T18:31:03+09:00",
-      "summary": "【日本初】「絶対に破られない壁」を作る発想こそ日本で個人情報流出が止まらない最大の原因。50件程の登録特許群で「侵入されても盗めない」 ”次世代データ保護トラスト基盤” を全産業へ展開可能な特許を取得"
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "published": "2026-12-12T09:11:21+09:00",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "published": "2026-12-12T05:57:05+09:00",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "published": "2026-12-12T01:10:27+09:00",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "published": "2026-12-12T01:05:06+09:00",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sough"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "published": "2026-12-12T00:59:27+09:00",
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
     },
     {
       "source": "TechCrunch AI",
@@ -150,7 +190,7 @@
       "title": "Nvidia’s stock gives back its Huang bump entirely",
       "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "published": "2026-12-11T09:55:42+09:00",
-      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
     },
     {
       "source": "TechCrunch AI",
@@ -159,46 +199,6 @@
       "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
       "published": "2026-12-11T06:20:03+09:00",
       "summary": "The embattled Nvidia CEO testified in Congress for the third time this month."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "published": "2026-12-11T06:14:59+09:00",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "published": "2026-12-11T03:49:39+09:00",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "published": "2026-12-11T01:39:55+09:00",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "published": "2026-12-11T01:00:00+09:00",
-      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "published": "2026-12-11T00:20:13+09:00",
-      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
     }
   ]
 }

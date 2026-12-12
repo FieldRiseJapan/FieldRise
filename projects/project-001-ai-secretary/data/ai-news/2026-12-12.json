@@ -1,0 +1,204 @@
+{
+  "collected_at": "2026-12-12T20:13:29.810134+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "published": "2026-12-12T09:26:31+09:00",
+      "summary": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+      "published": "2026-12-11T19:05:53+09:00",
+      "summary": "成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "published": "2026-12-11T18:00:00+09:00",
+      "summary": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+      "published": "2026-12-11T16:00:03+09:00",
+      "summary": ""
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
+      "published": "2026-12-11T16:00:00+09:00",
+      "summary": "TOPPANは、システムのライフサイクル全体を支援するAI活用セキュリティ対策ソリューションを提供開始した。開発時の脆弱性診断から運用監視、インシデント対応まで5つのメニューを展開する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+      "published": "2026-12-11T12:32:56+09:00",
+      "summary": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AI活用で浮いた時間、休憩・余暇に回らず 85％が別の仕事に デンマーク2.5万人対象、2025年の調査",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
+      "published": "2026-12-11T12:00:00+09:00",
+      "summary": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI」は、生成AIの普及が労働者の賃金や労働時間、業務内容に与える影響を検証した研究報告だ。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "キヤノンフォトコン入賞作に“AI疑惑”→公式が否定する事態に 「中傷控えて」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949/",
+      "published": "2026-12-11T11:40:18+09:00",
+      "summary": "キヤノンマーケティングジャパンは、「第60回キヤノンフォトコンテスト」の入賞作品について、生成AIを利用したものではないとする声明を出した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "『ゴジラ』デザインのノートPCが、FMV直販で10%オフになってる！",
+      "url": "https://ascii.jp/elem/000/004/460/4460035/?rss",
+      "published": "2026-12-12T20:00:00+09:00",
+      "summary": "FMVパソコン通販サイト「FMV Store」では、複数のモデルを対象にセールを開催中。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "“215インチ相当”のスーパー大画面を見せてくれるARグラスに惚れました。",
+      "url": "https://ascii.jp/elem/000/004/459/4459395/?rss",
+      "published": "2026-12-12T19:30:00+09:00",
+      "summary": "この記事では、展示するガジェットの中から、最大215インチ相当の大画面を楽しめるARグラス「Rokid Max 2」をご紹介します。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "「これからもグラビアを長く続けたい」 現役最強のレジェンド・鈴木ふみ奈が4年連続、8冊目の写真集で原点回帰！",
+      "url": "https://ascii.jp/elem/000/004/458/4458889/?rss",
+      "published": "2026-12-12T19:00:00+09:00",
+      "summary": "グラビア史に名を刻む現役最強のレジェンドで、10月末にデビュー17周年を迎えた鈴木ふみ奈（すずき・ふみな）さんが、8th写真集「SWING」の発売記念イベントを11月29日、神保町の書泉グランデで開催した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "こ、こんなにも“高機能の軽いXRグラス”が5万円で買えるだと？",
+      "url": "https://ascii.jp/elem/000/004/459/4459394/?rss",
+      "published": "2026-12-12T18:30:00+09:00",
+      "summary": "この記事では、展示するガジェットの中から、軽量設計と高画質を両立した「VITURE Pro 2 XRグラス」をご紹介します。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "「クランキー」がパンに!? 焼き菓子やドーナツも、ファミマにチョコたっぷりのクランキーコラボ4品",
+      "url": "https://ascii.jp/elem/000/004/460/4460322/?rss",
+      "published": "2026-12-12T18:00:00+09:00",
+      "summary": "ファミリーマートが12月15日から、ロッテのクランキーとコラボしたパンや焼き菓子など全4品を発売。チョコデニッシュやクロワッサンドーナツのほか、先行発売の甘じょっぱいポテト菓子も登場します。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "979万円の最安グレードは1台も売れず!? プラス100万円で680馬力になるボルボ「ES90」がエグゼクティブカーの最適解だった",
+      "url": "https://ascii.jp/elem/000/004/458/4458317/?rss",
+      "published": "2026-12-12T18:00:00+09:00",
+      "summary": "SUVでもセダンでもないボルボのフラッグシップEV「ES90」を試乗レビュー。979万円の最安モデルは売れず、680馬力の最上位グレードが人気という納得の理由とは？ ホイールベース3.1mの極上後席やワゴン並みの広大な荷室、航続距離720kmの実力まで徹底解説します。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "“キーボードメーカー”がアケコンを作ったら、こんなに使いやすくなりました",
+      "url": "https://ascii.jp/elem/000/004/459/4459391/?rss",
+      "published": "2026-12-12T17:30:00+09:00",
+      "summary": "この記事では、展示するゲーミングガジェットの中から、キーボードメーカーならではのこだわりが詰まったレバーレスコントローラー「FUNBOX v2」をご紹介します。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "UNERI代表・河合将樹が「TechGALA」に初開催から3回連続登壇。今回はアフリカのスタートアップエコシステムがテーマ",
+      "url": "https://ascii.jp/elem/000/004/460/4460425/?rss",
+      "published": "2026-12-12T17:00:00+09:00",
+      "summary": "UNERI代表・河合将樹が「TechGALA」に初開催から3回連続登壇。今回はアフリカのスタートアップエコシステムがテーマ"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "published": "2026-12-12T09:11:21+09:00",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "published": "2026-12-12T05:57:05+09:00",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "published": "2026-12-12T01:10:27+09:00",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "published": "2026-12-12T01:05:06+09:00",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sough"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "published": "2026-12-12T00:59:27+09:00",
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "published": "2026-12-11T16:41:20+09:00",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "published": "2026-12-11T09:55:42+09:00",
+      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "published": "2026-12-11T06:20:03+09:00",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month."
+    }
+  ]
+}
