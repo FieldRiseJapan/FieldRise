@@ -1,6 +1,6 @@
-# 2026-12-13（日）朝の定時報告
+# 2026-12-14（月）朝の定時報告
 
-**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 18:09 JST
+**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 18:33 JST
 
 ---
 
@@ -16,11 +16,11 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 | 日付 | 天気 | 最高/最低気温 | 降水量 | 降水確率 | 最大風速 |
 |---|---|---|---|---|---|
-| 2026-12-13（日） | 雨 | 13.4°C / 6.4°C | 9.0mm | 100% | 9.7km/h |
-| 2026-12-14（月） | 雨 | 14.1°C / 10.2°C | 12.8mm | 100% | 11.6km/h |
-| 2026-12-15（火） | 曇り | 10.8°C / 5.2°C | 0.0mm | 8% | 10.0km/h |
-| 2026-12-16（水） | 曇り | 11.7°C / 4.1°C | 0.0mm | 60% | 15.7km/h |
-| 2026-12-17（木） | にわか雨（弱） | 14.9°C / 7.7°C | 14.4mm | 81% | 17.8km/h |
+| 2026-12-14（月） | 雨 | 14.7°C / 9.1°C | 17.7mm | 100% | 10.7km/h |
+| 2026-12-15（火） | 一部曇り | 10.9°C / 5.9°C | 0.0mm | 53% | 10.5km/h |
+| 2026-12-16（水） | 曇り | 10.3°C / 3.7°C | 0.0mm | 12% | 8.3km/h |
+| 2026-12-17（木） | 雨（弱） | 14.6°C / 8.1°C | 5.83mm | 79% | 27.5km/h |
+| 2026-12-18（金） | 曇り | 12.8°C / 5.4°C | 0.0mm | 10% | 17.4km/h |
 
 **【農業アラート】**
 - 降水確率70%以上。屋外作業の予定調整をおすすめします。
@@ -32,21 +32,21 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 **国内AIニュース**
 
-- [Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開](https://www.itmedia.co.jp/news/article/2612/13/2000003981/) — ITmedia AI+
-- [OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える](https://www.itmedia.co.jp/news/article/2612/12/2000003979/) — ITmedia AI+
-- [FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/) — ITmedia AI+
-- [もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？](https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html) — ITmedia AI+
-- [日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/) — ITmedia AI+
-- [TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す](https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html) — ITmedia AI+
+- [Geminiの「Gem」が廃止へ 知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】](https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html) — ITmedia AI+
+- [アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？](https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html) — ITmedia AI+
+- [AIが性能を確かめながらCADを修正](https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html) — ITmedia AI+
+- [「Instagram」「Muse」などで障害か 不具合の報告相次ぐ](https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/) — ITmedia AI+
+- [PFNに不正アクセス、ソースコードや顧客情報漏えいか 法人向けAIクラウド「PFCP」停止](https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/) — ITmedia AI+
+- [生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析](https://www.itmedia.co.jp/news/article/2612/14/2000003950/) — ITmedia AI+
 
 **海外AIニュース**
 
+- [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/) — TechCrunch AI
+- [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) — TechCrunch AI
+- [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/) — TechCrunch AI
+- [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/) — TechCrunch AI
 - [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/) — TechCrunch AI
 - [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) — TechCrunch AI
-- [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/) — TechCrunch AI
-- [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/) — TechCrunch AI
-- [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/) — TechCrunch AI
-- [SpaceX-inspired heat pump startup raises $320M to cool data centers](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/) — TechCrunch AI
 
 
 ---
@@ -68,7 +68,7 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 雨の予報です。屋外作業の予定調整をおすすめします。
 
 🎵 **音楽**
-週末です。Cafeシリーズのアイデアを整理するのに適した一日です。
+午後です。新しい音楽トレンドをチェックするのに適した時間帯です。
 
 🤖 **システム**
 GitHub・各システムは正常稼働中です。

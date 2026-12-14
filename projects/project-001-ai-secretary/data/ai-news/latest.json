@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-13T18:09:35.491970+09:00",
+  "collected_at": "2026-12-14T18:32:47.818609+09:00",
   "total_items": 24,
   "errors": [
     {
@@ -11,130 +11,162 @@
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
-      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
-      "published": "2026-12-13T07:57:07+09:00",
-      "summary": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。"
+      "title": "Geminiの「Gem」が廃止へ 知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html",
+      "published": "2026-12-14T17:30:00+09:00",
+      "summary": "現業部門の従業員が、AIで自部署の仕組みを作れるようにするには、どうすればよいのか。「Gem」から「スキル」への移行にどう備えるか。こうした疑問に答える資料の無料提供を、AIworkerが始めた。その中身とは。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
-      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
-      "published": "2026-12-12T09:26:31+09:00",
-      "summary": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。"
+      "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+      "published": "2026-12-14T14:20:00+09:00",
+      "summary": "マルチベンダーのAIエージェント活用にはガバナンスが十分に効いていることが大前提だ。権限逸脱や情報漏えい、予算超過などの「新たな経営リスク」を防ぐためにどうすればよいか。アクセンチュアのAI事業責任者である保科学世氏に聞いてみた。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
-      "published": "2026-12-11T19:05:53+09:00",
-      "summary": "成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。"
+      "title": "AIが性能を確かめながらCADを修正",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
+      "published": "2026-12-14T14:00:00+09:00",
+      "summary": "FAIは、構造設計向けAIエージェント「Φ-DesignAgent」について発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する。製法ごとの制約を考慮した編集可能なCADデータに加え、シミュレーション結果と考察をまとめたレポートも出力できる。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
-      "published": "2026-12-11T18:00:00+09:00",
-      "summary": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。"
+      "title": "「Instagram」「Muse」などで障害か 不具合の報告相次ぐ",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/",
+      "published": "2026-12-14T13:56:28+09:00",
+      "summary": "米Metaが提供する「Instagram」やAIサービス「Muse」などで不具合が生じているとの報告が、12月14日午後1時ごろからX上で相次いでいる。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
-      "published": "2026-12-11T16:00:03+09:00",
-      "summary": ""
+      "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか 法人向けAIクラウド「PFCP」停止",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
+      "published": "2026-12-14T13:14:43+09:00",
+      "summary": "開発者向けシステムのアカウントが第三者に不正取得され、情報を窃取されたという。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
-      "published": "2026-12-11T16:00:00+09:00",
-      "summary": "TOPPANは、システムのライフサイクル全体を支援するAI活用セキュリティ対策ソリューションを提供開始した。開発時の脆弱性診断から運用監視、インシデント対応まで5つのメニューを展開する。"
+      "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
+      "published": "2026-12-14T12:00:00+09:00",
+      "summary": "スペインのナバーラ大学などに所属する研究者らが発表した論文「The Wage Effects of Generative AI *」は、生成AIの影響を受けやすい（曝露度が高い）職種で、ChatGPT公開後に賃金や転職行動がどう変化したかを米国のデータで分析した研究報告だ。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
-      "published": "2026-12-11T12:32:56+09:00",
-      "summary": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。"
+      "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+      "published": "2026-12-14T11:31:32+09:00",
+      "summary": "OpenAIは、GitHubの「openai/math」リポジトリを更新し、「拡張リーマン予想」や「abc予想」「シャヌエル予想」などを証明したとする論文原稿12本と、Leanによる形式化資料を追加した。未公開の社内AIモデルが「算術的テンソル幾何」などを用いて生成したもので、同社は完成論文ではなく生の研究データと位置付けている。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "AI活用で浮いた時間、休憩・余暇に回らず 85％が別の仕事に デンマーク2.5万人対象、2025年の調査",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
-      "published": "2026-12-11T12:00:00+09:00",
-      "summary": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI」は、生成AIの普及が労働者の賃金や労働時間、業務内容に与える影響を検証した研究報告だ。"
+      "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/",
+      "published": "2026-12-14T09:21:51+09:00",
+      "summary": "OpenAIのプロダクト責任者、ティボー・ソティオ氏（通称Tibo）は自身のXで、「GPT-6.3 Astra」をlowかmediumで使うよう勧めた。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "もはやヤリスじゃない！ ミッドシップ化した「GR YARIS M concept」が精悍なクーペボディーに大変身",
-      "url": "https://ascii.jp/elem/000/004/460/4460392/?rss",
-      "published": "2026-12-13T18:00:00+09:00",
-      "summary": "スーパー耐久で開発が続くGRヤリスのミッドシップ版「GR YARIS M concept」が、低いクーペボディーに一新されました。2リッターターボに走行中も前後配分を変えられる4WDとHパターンシフトを組み合わせ、リアタイヤで曲がるマシンを目指します。課題は前後の重量バランスです。"
+      "title": "【明日から半額】スシローの大とろ180円～！ あわび110円～、生ズワイ蟹150円～も",
+      "url": "https://ascii.jp/elem/000/004/460/4460755/?rss",
+      "published": "2026-12-14T18:15:00+09:00",
+      "summary": "スシローは12月15日から、特ネタ大とろを通常価格の半額となる180円～で販売。あわびや生本ずわい蟹、天然本鮪の盛り合わせなども登場します。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "ゲーミングPCが最大10万円引き！ アーク「歳末大感謝祭」、RTX 5060 Ti搭載の20万円切り限定モデルも",
-      "url": "https://ascii.jp/elem/000/004/459/4459993/?rss",
-      "published": "2026-12-13T18:00:00+09:00",
-      "summary": "アークでは現在、「アーク歳末大感謝祭 2026」を開催中。年末感謝祭限定のゲーミングPCを販売するほか、通常モデルも最大10万円引きの特別価格で販売している。PCパーツやゲーミングデバイス、周辺機器などもセール対象となっており、「冬のボーナスセール」「クリスマスフェア」「売り尽くしセール」の3弾に分けて展開する。キャンペーンは12月30日(水)まで。"
+      "title": "牛角でジンギスカン食べ放題!? ラム肉をキャベツで巻く新コース、食べ放題専門店で",
+      "url": "https://ascii.jp/elem/000/004/459/4459966/?rss",
+      "published": "2026-12-14T18:10:00+09:00",
+      "summary": "牛角食べ放題専門店は12月16日、大判ラム肉を網焼きで楽しむ「ジンギスカン付き牛角コース」を発売。牛タンや厚切り肉、サイドメニューなど110品以上が食べ放題になります。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "相次ぐ情報漏えい。僕は「PUF技術」でパスワードを守ることにしました",
-      "url": "https://ascii.jp/elem/000/004/458/4458725/?rss",
-      "published": "2026-12-13T18:00:00+09:00",
-      "summary": "「SecuX（セキュ・エックス）」は、FIDO2およびFIDO U2F規格等に準拠したUSB接続型のハードウェアセキュリティキーです。"
+      "title": "ASRock「Phantom Gaming 360 LCD」購入者にARGBファンが抽選で100名に当たる",
+      "url": "https://ascii.jp/elem/000/004/460/4460753/?rss",
+      "published": "2026-12-14T18:00:00+09:00",
+      "summary": "ASRockは、水冷CPUクーラー「Phantom Gaming 360 LCD」の購入者を対象に、ARGBファンが抽選で計100名に当たるキャンペーン第2弾を実施する。国内正規代理店取り扱い品が対象で、購入日は不問。応募にはシリアル番号とレシートまたは領収書が必要で、最終締切は2027年2月28日。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "「e-POWERは高速燃費が悪い」はもう古い！ 日産新型「キックス」4WDで東京〜大分2000kmオーバーをガチ検証した結果",
-      "url": "https://ascii.jp/elem/000/004/458/4458319/?rss",
-      "published": "2026-12-13T18:00:00+09:00",
-      "summary": "「e-POWERは高速燃費が悪い」の定説を検証すべく、第3世代e-POWER搭載の新型「キックス」4WDで東京〜大分往復約2400kmを走行！ 夜間通行止めや峠道、120km/h巡航をこなしつつ22.5km/Lを記録した驚きの実燃費と快適装備をレポートします。"
+      "title": "ついに「ドパ飯」も…！ にんにく焼肉×背脂ごはんで「スマホより焼肉に夢中」!?",
+      "url": "https://ascii.jp/elem/000/004/460/4460740/?rss",
+      "published": "2026-12-14T18:00:00+09:00",
+      "summary": "焼肉ライクは12月14日、ニンニク・辛さ・黒ペッパーの焼肉と背脂入りの「脂飯」を組み合わせた期間限定メニュー「ドパ飯」を全国で発売します。ドパ飯なのに、脱スマホ!?"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "ちょっとキモいのに不思議と癒やされる「ペットロボット」に、俺は夢中だ",
-      "url": "https://ascii.jp/elem/000/004/460/4460282/?rss",
-      "published": "2026-12-13T17:30:00+09:00",
-      "summary": "Ludens AIのペットロボット「INU」をレビュー。言葉は話さず、目の表情やしっぽ、鳴き声で感情を伝え、持ち主の習慣を学んで変化していく。カメラなしでミリ波レーダーが気配を察知し、ネットや月額費用なしで遊べる。予定価格3万9800円、2027年2月ごろ発送予定。"
+      "title": "ファミマのホットスナックからアパレルまで大調査！ 「まっぷる ファミリーマート」12月21日発売",
+      "url": "https://ascii.jp/elem/000/004/460/4460681/?rss",
+      "published": "2026-12-14T18:00:00+09:00",
+      "summary": "ファミリーマートは創立45周年を記念し、旅行ガイドブック「まっぷる」と初コラボした公式ファンブックを12月21日に発売。人気商品やアパレルブランド、旗艦店などを紹介します。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "シャオミのゲーミングモニターって、コスパ最高なんですよ。1万円台後半で240Hz駆動なんですよ",
-      "url": "https://ascii.jp/elem/000/004/459/4459402/?rss",
-      "published": "2026-12-13T17:30:00+09:00",
-      "summary": "この記事では、展示するゲーミングガジェットの中から、驚異的なコストパフォーマンスが魅力の「Xiaomi ゲーミングモニター G25i 2026」をご紹介します。"
+      "title": "RTX 5070搭載で過不足なし！ ASUSのゲーミングノート「TUF Gaming A16」",
+      "url": "https://ascii.jp/elem/000/004/460/4460680/?rss",
+      "published": "2026-12-14T18:00:00+09:00",
+      "summary": "Amazon.co.jpにて、ASUSの「TUF Gaming A16」がタイムセール中。GeForce RTX 5070やRyzen 7 260を搭載したゲーミングノートPCが、参考価格40万9800円のところ7％オフの37万9800円となっています。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "大阪・弁天町のフォカッチャ専門店「今日も今日とてフォカッチャ」で、カフェ謎解き『いつもの猫の、かくれんぼ』を2027年1月8日（金）から開始",
-      "url": "https://ascii.jp/elem/000/004/460/4460453/?rss",
-      "published": "2026-12-13T17:00:00+09:00",
-      "summary": "大阪・弁天町のフォカッチャ専門店「今日も今日とてフォカッチャ」で、カフェ謎解き『いつもの猫の、かくれんぼ』を2027年1月8日（金）から開始"
+      "title": "正式リリースされた『Path of Exile 2』が1位！インディータイトル『PUKEY GODDESS SHOT TRICK』も大注目【Steamランキング】",
+      "url": "https://ascii.jp/elem/000/004/460/4460613/?rss",
+      "published": "2026-12-14T18:00:00+09:00",
+      "summary": "毎週のSteam売り上げランキングを掲載する本コーナー。今回は、12月14日分をお届け！ こちらをチェックして、現在のSteamでの人気ゲームのムーブや、お気に入りのソフトを見つけよう。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "「Android XR」を搭載した、最新のXRグラスが気になる〜！",
-      "url": "https://ascii.jp/elem/000/004/459/4459392/?rss",
-      "published": "2026-12-13T16:30:00+09:00",
-      "summary": "この記事では、展示するガジェットの中から、Android XRを搭載した次世代のXRグラス「XREAL AURA」をご紹介します。"
+      "title": "海外で買った家電、日本でも使いたい！ 昇圧も降圧も1台でこなす便利な変圧器",
+      "url": "https://ascii.jp/elem/000/004/460/4460387/?rss",
+      "published": "2026-12-14T18:00:00+09:00",
+      "summary": "アリエクで買った激安家電が動かない！ 100～240V対応と書いてあったのに……。そこで、200V以上に昇圧できる変圧器を買ってみました。果たして無事、動くのでしょうか？"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "published": "2026-12-14T06:51:05+09:00",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "published": "2026-12-14T04:33:17+09:00",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "published": "2026-12-14T01:00:00+09:00",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "published": "2026-12-14T00:00:00+09:00",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
     },
     {
       "source": "TechCrunch AI",
@@ -167,38 +199,6 @@
       "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
       "published": "2026-12-12T09:11:21+09:00",
       "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "published": "2026-12-12T05:57:05+09:00",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "published": "2026-12-12T01:10:27+09:00",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "published": "2026-12-12T01:05:06+09:00",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sough"
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Jensen Huang had another bad day in Congress",
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "published": "2026-12-12T00:59:27+09:00",
-      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
     }
   ]
 }

@@ -1,0 +1,204 @@
+{
+  "collected_at": "2026-12-14T18:32:47.818609+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Geminiの「Gem」が廃止へ 知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html",
+      "published": "2026-12-14T17:30:00+09:00",
+      "summary": "現業部門の従業員が、AIで自部署の仕組みを作れるようにするには、どうすればよいのか。「Gem」から「スキル」への移行にどう備えるか。こうした疑問に答える資料の無料提供を、AIworkerが始めた。その中身とは。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+      "published": "2026-12-14T14:20:00+09:00",
+      "summary": "マルチベンダーのAIエージェント活用にはガバナンスが十分に効いていることが大前提だ。権限逸脱や情報漏えい、予算超過などの「新たな経営リスク」を防ぐためにどうすればよいか。アクセンチュアのAI事業責任者である保科学世氏に聞いてみた。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AIが性能を確かめながらCADを修正",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
+      "published": "2026-12-14T14:00:00+09:00",
+      "summary": "FAIは、構造設計向けAIエージェント「Φ-DesignAgent」について発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する。製法ごとの制約を考慮した編集可能なCADデータに加え、シミュレーション結果と考察をまとめたレポートも出力できる。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「Instagram」「Muse」などで障害か 不具合の報告相次ぐ",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/",
+      "published": "2026-12-14T13:56:28+09:00",
+      "summary": "米Metaが提供する「Instagram」やAIサービス「Muse」などで不具合が生じているとの報告が、12月14日午後1時ごろからX上で相次いでいる。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか 法人向けAIクラウド「PFCP」停止",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
+      "published": "2026-12-14T13:14:43+09:00",
+      "summary": "開発者向けシステムのアカウントが第三者に不正取得され、情報を窃取されたという。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
+      "published": "2026-12-14T12:00:00+09:00",
+      "summary": "スペインのナバーラ大学などに所属する研究者らが発表した論文「The Wage Effects of Generative AI *」は、生成AIの影響を受けやすい（曝露度が高い）職種で、ChatGPT公開後に賃金や転職行動がどう変化したかを米国のデータで分析した研究報告だ。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+      "published": "2026-12-14T11:31:32+09:00",
+      "summary": "OpenAIは、GitHubの「openai/math」リポジトリを更新し、「拡張リーマン予想」や「abc予想」「シャヌエル予想」などを証明したとする論文原稿12本と、Leanによる形式化資料を追加した。未公開の社内AIモデルが「算術的テンソル幾何」などを用いて生成したもので、同社は完成論文ではなく生の研究データと位置付けている。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/",
+      "published": "2026-12-14T09:21:51+09:00",
+      "summary": "OpenAIのプロダクト責任者、ティボー・ソティオ氏（通称Tibo）は自身のXで、「GPT-6.3 Astra」をlowかmediumで使うよう勧めた。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "【明日から半額】スシローの大とろ180円～！ あわび110円～、生ズワイ蟹150円～も",
+      "url": "https://ascii.jp/elem/000/004/460/4460755/?rss",
+      "published": "2026-12-14T18:15:00+09:00",
+      "summary": "スシローは12月15日から、特ネタ大とろを通常価格の半額となる180円～で販売。あわびや生本ずわい蟹、天然本鮪の盛り合わせなども登場します。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "牛角でジンギスカン食べ放題!? ラム肉をキャベツで巻く新コース、食べ放題専門店で",
+      "url": "https://ascii.jp/elem/000/004/459/4459966/?rss",
+      "published": "2026-12-14T18:10:00+09:00",
+      "summary": "牛角食べ放題専門店は12月16日、大判ラム肉を網焼きで楽しむ「ジンギスカン付き牛角コース」を発売。牛タンや厚切り肉、サイドメニューなど110品以上が食べ放題になります。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "ASRock「Phantom Gaming 360 LCD」購入者にARGBファンが抽選で100名に当たる",
+      "url": "https://ascii.jp/elem/000/004/460/4460753/?rss",
+      "published": "2026-12-14T18:00:00+09:00",
+      "summary": "ASRockは、水冷CPUクーラー「Phantom Gaming 360 LCD」の購入者を対象に、ARGBファンが抽選で計100名に当たるキャンペーン第2弾を実施する。国内正規代理店取り扱い品が対象で、購入日は不問。応募にはシリアル番号とレシートまたは領収書が必要で、最終締切は2027年2月28日。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "ついに「ドパ飯」も…！ にんにく焼肉×背脂ごはんで「スマホより焼肉に夢中」!?",
+      "url": "https://ascii.jp/elem/000/004/460/4460740/?rss",
+      "published": "2026-12-14T18:00:00+09:00",
+      "summary": "焼肉ライクは12月14日、ニンニク・辛さ・黒ペッパーの焼肉と背脂入りの「脂飯」を組み合わせた期間限定メニュー「ドパ飯」を全国で発売します。ドパ飯なのに、脱スマホ!?"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "ファミマのホットスナックからアパレルまで大調査！ 「まっぷる ファミリーマート」12月21日発売",
+      "url": "https://ascii.jp/elem/000/004/460/4460681/?rss",
+      "published": "2026-12-14T18:00:00+09:00",
+      "summary": "ファミリーマートは創立45周年を記念し、旅行ガイドブック「まっぷる」と初コラボした公式ファンブックを12月21日に発売。人気商品やアパレルブランド、旗艦店などを紹介します。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "RTX 5070搭載で過不足なし！ ASUSのゲーミングノート「TUF Gaming A16」",
+      "url": "https://ascii.jp/elem/000/004/460/4460680/?rss",
+      "published": "2026-12-14T18:00:00+09:00",
+      "summary": "Amazon.co.jpにて、ASUSの「TUF Gaming A16」がタイムセール中。GeForce RTX 5070やRyzen 7 260を搭載したゲーミングノートPCが、参考価格40万9800円のところ7％オフの37万9800円となっています。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "正式リリースされた『Path of Exile 2』が1位！インディータイトル『PUKEY GODDESS SHOT TRICK』も大注目【Steamランキング】",
+      "url": "https://ascii.jp/elem/000/004/460/4460613/?rss",
+      "published": "2026-12-14T18:00:00+09:00",
+      "summary": "毎週のSteam売り上げランキングを掲載する本コーナー。今回は、12月14日分をお届け！ こちらをチェックして、現在のSteamでの人気ゲームのムーブや、お気に入りのソフトを見つけよう。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "海外で買った家電、日本でも使いたい！ 昇圧も降圧も1台でこなす便利な変圧器",
+      "url": "https://ascii.jp/elem/000/004/460/4460387/?rss",
+      "published": "2026-12-14T18:00:00+09:00",
+      "summary": "アリエクで買った激安家電が動かない！ 100～240V対応と書いてあったのに……。そこで、200V以上に昇圧できる変圧器を買ってみました。果たして無事、動くのでしょうか？"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "published": "2026-12-14T06:51:05+09:00",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "published": "2026-12-14T04:33:17+09:00",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "published": "2026-12-14T01:00:00+09:00",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "published": "2026-12-14T00:00:00+09:00",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "published": "2026-12-13T05:50:56+09:00",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "published": "2026-12-13T03:00:00+09:00",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "published": "2026-12-13T02:27:55+09:00",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "published": "2026-12-12T09:11:21+09:00",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+    }
+  ]
+}
