@@ -1,0 +1,29 @@
+{
+  "week": "2026-W51",
+  "status": "reserved",
+  "idempotency_key": "fieldrise-market-2026-W51",
+  "trigger": "manual_run_of_scheduled_task",
+  "title": "Winter Morning Lounge",
+  "model": "v6.1",
+  "style": "Instrumental warm acoustic piano lounge jazz, 82 BPM, gentle syncopated original motif from the opening, soft upright bass, restrained brushed drums, elegant spacious phrasing, cozy winter morning cafe atmosphere, voiceover-friendly, smooth natural ending, no vocals",
+  "negative_style": "vocals, speech, claps, clicks, loud drums, aggressive piano, busy solos, harsh treble, distortion",
+  "controls": {
+    "weirdness": 0.08,
+    "style_influence": 0.9,
+    "variety": 0
+  },
+  "duration": 60,
+  "credits_before": 2460,
+  "market_source": "docs/muse/research/weekly/2026-12-14_tiktok_jazz_weekly.md",
+  "market_sha": "60c8dcaac344329c908898eb517fdf8b976e9e99",
+  "research_shas": [
+    "3f41f25be99bbf8050f1871efaf913cc236336bc",
+    "1e4e19eab8afe97675ecc580e87eeaf9c1cf6202",
+    "e6470259f4086b05227c878d6da51fa8d204e59b",
+    "d800a1fb734d2c9594d72db780827a30eb8a555d",
+    "e01e0b7d04b53b2b0215426b7b7a0b44e7d2e806"
+  ],
+  "research_status": "initial research reviewed; no validated experiments reported",
+  "rationale": "Growing lounge jazz and quiet lifestyle BGM demand; original composition, no imitation.",
+  "checked_at": "2026-12-16T09:49:39.904Z"
+}
