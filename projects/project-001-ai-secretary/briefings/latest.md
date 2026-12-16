@@ -1,6 +1,6 @@
-# 2026-12-14（月）朝の定時報告
+# 2026-12-16（水）朝の定時報告
 
-**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 18:33 JST
+**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 18:31 JST
 
 ---
 
@@ -16,14 +16,11 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 | 日付 | 天気 | 最高/最低気温 | 降水量 | 降水確率 | 最大風速 |
 |---|---|---|---|---|---|
-| 2026-12-14（月） | 雨 | 14.7°C / 9.1°C | 17.7mm | 100% | 10.7km/h |
-| 2026-12-15（火） | 一部曇り | 10.9°C / 5.9°C | 0.0mm | 53% | 10.5km/h |
-| 2026-12-16（水） | 曇り | 10.3°C / 3.7°C | 0.0mm | 12% | 8.3km/h |
-| 2026-12-17（木） | 雨（弱） | 14.6°C / 8.1°C | 5.83mm | 79% | 27.5km/h |
-| 2026-12-18（金） | 曇り | 12.8°C / 5.4°C | 0.0mm | 10% | 17.4km/h |
-
-**【農業アラート】**
-- 降水確率70%以上。屋外作業の予定調整をおすすめします。
+| 2026-12-16（水） | 霧雨（弱） | 11.7°C / 4.6°C | 0.9mm | 56% | 11.2km/h |
+| 2026-12-17（木） | 雨 | 14.2°C / 8.7°C | 9.8mm | 100% | 21.3km/h |
+| 2026-12-18（金） | 一部曇り | 12.1°C / 6.3°C | 0.0mm | 0% | 11.0km/h |
+| 2026-12-19（土） | 雨（弱） | 11.1°C / 6.0°C | 1.33mm | 53% | 11.2km/h |
+| 2026-12-20（日） | にわか雨（弱） | 8.3°C / 5.4°C | 32.2mm | 100% | 23.5km/h |
 
 
 ---
@@ -32,21 +29,21 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 **国内AIニュース**
 
-- [Geminiの「Gem」が廃止へ 知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】](https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html) — ITmedia AI+
-- [アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？](https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html) — ITmedia AI+
-- [AIが性能を確かめながらCADを修正](https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html) — ITmedia AI+
-- [「Instagram」「Muse」などで障害か 不具合の報告相次ぐ](https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/) — ITmedia AI+
-- [PFNに不正アクセス、ソースコードや顧客情報漏えいか 法人向けAIクラウド「PFCP」停止](https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/) — ITmedia AI+
-- [生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析](https://www.itmedia.co.jp/news/article/2612/14/2000003950/) — ITmedia AI+
+- [AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大の障壁」](https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html) — ITmedia AI+
+- [ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善](https://www.itmedia.co.jp/news/article/2612/16/2000004074/) — ITmedia AI+
+- [AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？](https://www.itmedia.co.jp/news/article/2612/16/2000003915/) — ITmedia AI+
+- [Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始](https://www.itmedia.co.jp/news/article/2612/16/2000004070/) — ITmedia AI+
+- [The New York Times、GoogleとAIコンテンツ契約 AI製品に記事を提供](https://www.itmedia.co.jp/news/article/2612/16/2000004068/) — ITmedia AI+
+- [Google、判断特化型AI「Gemini Decision 2」発表 料金据え置きで精度向上、処理時間は約4割短縮](https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/) — ITmedia AI+
 
 **海外AIニュース**
 
-- [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/) — TechCrunch AI
-- [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) — TechCrunch AI
-- [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/) — TechCrunch AI
-- [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/) — TechCrunch AI
-- [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/) — TechCrunch AI
-- [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) — TechCrunch AI
+- [Meta brings Muse to India after forcing Instinct off WhatsApp](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/) — TechCrunch AI
+- [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/) — TechCrunch AI
+- [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/) — TechCrunch AI
+- [Nvidia is latest to challenge Jev with its first open weight decision model](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/) — TechCrunch AI
+- [A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/) — TechCrunch AI
+- [Will a cuter robot get physical AI into homes faster?](https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/) — TechCrunch AI
 
 
 ---
@@ -65,7 +62,7 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 ## 4. 本日のワンポイントコメント
 
 🌾 **農業**
-雨の予報です。屋外作業の予定調整をおすすめします。
+良好な天気が予想されます。農作業を進めるのに適した一日です。
 
 🎵 **音楽**
 午後です。新しい音楽トレンドをチェックするのに適した時間帯です。

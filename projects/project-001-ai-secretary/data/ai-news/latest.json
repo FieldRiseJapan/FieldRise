@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-14T18:32:47.818609+09:00",
+  "collected_at": "2026-12-16T18:31:10.429972+09:00",
   "total_items": 24,
   "errors": [
     {
@@ -11,194 +11,194 @@
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "Geminiの「Gem」が廃止へ 知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html",
-      "published": "2026-12-14T17:30:00+09:00",
-      "summary": "現業部門の従業員が、AIで自部署の仕組みを作れるようにするには、どうすればよいのか。「Gem」から「スキル」への移行にどう備えるか。こうした疑問に答える資料の無料提供を、AIworkerが始めた。その中身とは。"
+      "title": "AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大の障壁」",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
+      "published": "2026-12-16T16:00:00+09:00",
+      "summary": "業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることがGartnerの調査で分かった。実効性のあるガバナンスを阻む最大の障壁として、組織の44％が挙げたのは技術以外の要素だった。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
-      "published": "2026-12-14T14:20:00+09:00",
-      "summary": "マルチベンダーのAIエージェント活用にはガバナンスが十分に効いていることが大前提だ。権限逸脱や情報漏えい、予算超過などの「新たな経営リスク」を防ぐためにどうすればよいか。アクセンチュアのAI事業責任者である保科学世氏に聞いてみた。"
+      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+      "published": "2026-12-16T12:29:50+09:00",
+      "summary": "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した。専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ。あわせて回答の「読み上げ」音声の改善も発表し、2027年1月5日に旧音声を終了する。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "AIが性能を確かめながらCADを修正",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
-      "published": "2026-12-14T14:00:00+09:00",
-      "summary": "FAIは、構造設計向けAIエージェント「Φ-DesignAgent」について発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する。製法ごとの制約を考慮した編集可能なCADデータに加え、シミュレーション結果と考察をまとめたレポートも出力できる。"
+      "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+      "published": "2026-12-16T12:00:00+09:00",
+      "summary": "米国ニューヨークを拠点とするAIスタートアップ・The General Intelligence Company of New Yorkに所属する研究者らが発表した論文「Make no mistakes: Autonomous companies in the wild」は、AIエージェントが現実の市場で自律的に会社を立ち上げ運営し、利益を出せるのかを検証した研究報告だ。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "「Instagram」「Muse」などで障害か 不具合の報告相次ぐ",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/",
-      "published": "2026-12-14T13:56:28+09:00",
-      "summary": "米Metaが提供する「Instagram」やAIサービス「Muse」などで不具合が生じているとの報告が、12月14日午後1時ごろからX上で相次いでいる。"
+      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+      "published": "2026-12-16T11:22:44+09:00",
+      "summary": "Googleは、デスクトップ版「Gemini」アプリの複数の新機能を発表した。Mac版ではPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放するほか、米国向けにApple純正アプリ連携を追加。Windows版には「Alt＋G」で呼び出せるミニチャットやウィンドウ共有などを導入する。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか 法人向けAIクラウド「PFCP」停止",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
-      "published": "2026-12-14T13:14:43+09:00",
-      "summary": "開発者向けシステムのアカウントが第三者に不正取得され、情報を窃取されたという。"
+      "title": "The New York Times、GoogleとAIコンテンツ契約 AI製品に記事を提供",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
+      "published": "2026-12-16T10:39:36+09:00",
+      "summary": "The New York Timesは、Googleとの既存の商業提携を拡大し、AIコンテンツ契約を締結したと発表した。ライセンスに基づいて、記事をGoogleのAI製品・サービスに提供する。報道によると、要約・抜粋のリアルタイム表示やテキストのモデル学習を認める複数年契約という。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
-      "published": "2026-12-14T12:00:00+09:00",
-      "summary": "スペインのナバーラ大学などに所属する研究者らが発表した論文「The Wage Effects of Generative AI *」は、生成AIの影響を受けやすい（曝露度が高い）職種で、ChatGPT公開後に賃金や転職行動がどう変化したかを米国のデータで分析した研究報告だ。"
+      "title": "Google、判断特化型AI「Gemini Decision 2」発表 料金据え置きで精度向上、処理時間は約4割短縮",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
+      "published": "2026-12-16T09:53:02+09:00",
+      "summary": "Googleは、判断特化型AIモデル「Gemini Decision 2」を発表した。テキストや画像、動画などに対応し、料金は入力100万トークン当たり0.1ドルに据え置いたまま精度を高め、処理時間も約4割短縮した。Artificial Analysisの指標で首位に並び、Google AI StudioやAPIで提供する。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
-      "published": "2026-12-14T11:31:32+09:00",
-      "summary": "OpenAIは、GitHubの「openai/math」リポジトリを更新し、「拡張リーマン予想」や「abc予想」「シャヌエル予想」などを証明したとする論文原稿12本と、Leanによる形式化資料を追加した。未公開の社内AIモデルが「算術的テンソル幾何」などを用いて生成したもので、同社は完成論文ではなく生の研究データと位置付けている。"
+      "title": "Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
+      "published": "2026-12-16T08:22:48+09:00",
+      "summary": "Googleは、音楽生成AI「Lyria 4」を発表した。最長5分の高音質楽曲を設計図付きで生成でき、鼻歌や歌声の入力に加え、歌詞や楽器など一部だけの修正や日本語を含む歌詞翻訳にも対応する。Google Flow MusicやGemini APIなどで提供し、GeminiアプリやYouTubeにも順次導入する計画だ。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ 第三者機関の性能評価は",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/",
-      "published": "2026-12-14T09:21:51+09:00",
-      "summary": "OpenAIのプロダクト責任者、ティボー・ソティオ氏（通称Tibo）は自身のXで、「GPT-6.3 Astra」をlowかmediumで使うよう勧めた。"
+      "title": "アクセンチュアが指摘する「既存業務のAI化」の限界 業務をどう“作り直す”？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html",
+      "published": "2026-12-16T08:00:00+09:00",
+      "summary": "AIを導入しても、業務の進め方が以前のままでは成果は出ない。アクセンチュアが説く「業務そのものの創り直し」とは何か。AI活用の“先”で企業が向き合う課題に迫る。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "【明日から半額】スシローの大とろ180円～！ あわび110円～、生ズワイ蟹150円～も",
-      "url": "https://ascii.jp/elem/000/004/460/4460755/?rss",
-      "published": "2026-12-14T18:15:00+09:00",
-      "summary": "スシローは12月15日から、特ネタ大とろを通常価格の半額となる180円～で販売。あわびや生本ずわい蟹、天然本鮪の盛り合わせなども登場します。"
+      "title": "ニチブツの『ラジカルラジアル』が「アーケードアーカイブス2」で12月17日に配信！",
+      "url": "https://ascii.jp/elem/000/004/461/4461653/?rss",
+      "published": "2026-12-16T18:00:00+09:00",
+      "summary": "2026年12月16日、ハムスターは、Nintendo Switch 2／PlayStation 5／XBOX Series X|S／PC（Windows ※XBOX Play Anywhere対応）向けに『アーケードアーカイブス2 ラジカルラジアル』を、12月17日に配信すると発表。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "牛角でジンギスカン食べ放題!? ラム肉をキャベツで巻く新コース、食べ放題専門店で",
-      "url": "https://ascii.jp/elem/000/004/459/4459966/?rss",
-      "published": "2026-12-14T18:10:00+09:00",
-      "summary": "牛角食べ放題専門店は12月16日、大判ラム肉を網焼きで楽しむ「ジンギスカン付き牛角コース」を発売。牛タンや厚切り肉、サイドメニューなど110品以上が食べ放題になります。"
+      "title": "OpenAI、Anthropic、MetaがAIの悪用防止で連携。技術の進歩と安全性をどう両立するか",
+      "url": "https://ascii.jp/elem/000/004/461/4461651/?rss",
+      "published": "2026-12-16T18:00:00+09:00",
+      "summary": "OpenAI、Anthropic、Metaが連携し、ロシア軍への欺瞞的な勧誘活動に対処した。企業間の協力や利用者教育の必要性、誤判定による不利益、技術開発の萎縮など、AIの悪用防止を巡る課題を考える。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "ASRock「Phantom Gaming 360 LCD」購入者にARGBファンが抽選で100名に当たる",
-      "url": "https://ascii.jp/elem/000/004/460/4460753/?rss",
-      "published": "2026-12-14T18:00:00+09:00",
-      "summary": "ASRockは、水冷CPUクーラー「Phantom Gaming 360 LCD」の購入者を対象に、ARGBファンが抽選で計100名に当たるキャンペーン第2弾を実施する。国内正規代理店取り扱い品が対象で、購入日は不問。応募にはシリアル番号とレシートまたは領収書が必要で、最終締切は2027年2月28日。"
+      "title": "90％オフで『MELTY BLOOD: TYPE LUMINA』が748円！「逆転裁判」など新作が発表されたシリーズ作もお見逃しなく【Steam今週のセール情報】",
+      "url": "https://ascii.jp/elem/000/004/461/4461570/?rss",
+      "published": "2026-12-16T18:00:00+09:00",
+      "summary": "ここでは、Steamでお買い得に購入できるゲームタイトルから、5本の注目タイトルをピックアップして紹介していく。本記事をチェックして、お気に入りのタイトルを見つけよう！"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "ついに「ドパ飯」も…！ にんにく焼肉×背脂ごはんで「スマホより焼肉に夢中」!?",
-      "url": "https://ascii.jp/elem/000/004/460/4460740/?rss",
-      "published": "2026-12-14T18:00:00+09:00",
-      "summary": "焼肉ライクは12月14日、ニンニク・辛さ・黒ペッパーの焼肉と背脂入りの「脂飯」を組み合わせた期間限定メニュー「ドパ飯」を全国で発売します。ドパ飯なのに、脱スマホ!?"
+      "title": "【半額以下】ローソンのスイーツ詰め合わせが600円！ 首都圏8店舗で期間限定",
+      "url": "https://ascii.jp/elem/000/004/461/4461682/?rss",
+      "published": "2026-12-16T17:55:00+09:00",
+      "summary": "ローソンは、フードロス削減アプリ「Too Good To Go（トゥー・グッド・トゥ・ゴー）」と連携し、スイーツの詰め合わせ「デザートバッグ」を期間限定で販売。価格は600円。首都圏のローソン8店舗限定の取り組みです。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "ファミマのホットスナックからアパレルまで大調査！ 「まっぷる ファミリーマート」12月21日発売",
-      "url": "https://ascii.jp/elem/000/004/460/4460681/?rss",
-      "published": "2026-12-14T18:00:00+09:00",
-      "summary": "ファミリーマートは創立45周年を記念し、旅行ガイドブック「まっぷる」と初コラボした公式ファンブックを12月21日に発売。人気商品やアパレルブランド、旗艦店などを紹介します。"
+      "title": "最大240Hzのゲーミングモニターが半額で1万1880円に！ ドスパラで対象の新品PCと一緒に買うとこの価格",
+      "url": "https://ascii.jp/elem/000/004/461/4461262/?rss",
+      "published": "2026-12-16T17:50:00+09:00",
+      "summary": "ドスパラでは現在、対象の新品パソコンとの同時購入で、指定のゲーミングモニターが半額になるキャンペーンを開催中。対象は最大240Hzのリフレッシュレートに対応するViewSonicの23.8型フルHDモニターで、単品価格23,760円のところ、同時購入なら11,880円になる。ブラックとホワイトの2モデルが用意されており、対象のパソコンと指定のモニターをカートに追加すると、自動で値引きが適用される。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "RTX 5070搭載で過不足なし！ ASUSのゲーミングノート「TUF Gaming A16」",
-      "url": "https://ascii.jp/elem/000/004/460/4460680/?rss",
-      "published": "2026-12-14T18:00:00+09:00",
-      "summary": "Amazon.co.jpにて、ASUSの「TUF Gaming A16」がタイムセール中。GeForce RTX 5070やRyzen 7 260を搭載したゲーミングノートPCが、参考価格40万9800円のところ7％オフの37万9800円となっています。"
+      "title": "なか卯のサーモン丼、今度は「サーモン2倍」の特盛も！ いくら丼も登場",
+      "url": "https://ascii.jp/elem/000/004/461/4461454/?rss",
+      "published": "2026-12-16T17:35:00+09:00",
+      "summary": "なか卯は12月23日11時より、「漬けサーモン丼」、「サーモンいくら丼」を販売します。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "正式リリースされた『Path of Exile 2』が1位！インディータイトル『PUKEY GODDESS SHOT TRICK』も大注目【Steamランキング】",
-      "url": "https://ascii.jp/elem/000/004/460/4460613/?rss",
-      "published": "2026-12-14T18:00:00+09:00",
-      "summary": "毎週のSteam売り上げランキングを掲載する本コーナー。今回は、12月14日分をお届け！ こちらをチェックして、現在のSteamでの人気ゲームのムーブや、お気に入りのソフトを見つけよう。"
+      "title": "500円近いハーゲンダッツ、何がすごい？ 苺ぎっしり＆ハートの抹茶を実食",
+      "url": "https://ascii.jp/elem/000/004/460/4460749/?rss",
+      "published": "2026-12-16T17:30:00+09:00",
+      "summary": "こんにちは。アイスって、冬でもおいしいですよね。筆者は一年中食べています。中でも今回は、ちょっとリッチなこちらの紹介です。 ハーゲンダッツ ジャパンから、ハーゲンダッツ「じゅわっと苺」（497円）を12月8日より期間限定にて全国で発売されました。 また、11月24日よりセブン‐イレブン限定で「「スペシャリテジャポネ 抹茶ショコラタルト～ベリーとともに～」（475円）も発売中です。 見た目にも彩りが"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "海外で買った家電、日本でも使いたい！ 昇圧も降圧も1台でこなす便利な変圧器",
-      "url": "https://ascii.jp/elem/000/004/460/4460387/?rss",
-      "published": "2026-12-14T18:00:00+09:00",
-      "summary": "アリエクで買った激安家電が動かない！ 100～240V対応と書いてあったのに……。そこで、200V以上に昇圧できる変圧器を買ってみました。果たして無事、動くのでしょうか？"
+      "title": "『ウィズジェネレーション』にて「イーライ」ピックアップガチャ＆「第2回 魔塔杯」を開催！",
+      "url": "https://ascii.jp/elem/000/004/461/4461663/?rss",
+      "published": "2026-12-16T17:25:00+09:00",
+      "summary": "コロプラは、iOS／Androidでサービス中の『クイズアクションRPG ウィズジェネレーション』にて、本日2026年12月16日より、「イーライ（CV：一宮 麗さん）」のピックアップガチャ、および「第2回 魔塔杯」を開催したと発表。"
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "published": "2026-12-14T06:51:05+09:00",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "published": "2026-12-16T12:42:00+09:00",
+      "summary": "Muse app will be available only on iOS in India at launch"
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Claude users’ biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "published": "2026-12-14T04:33:17+09:00",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "published": "2026-12-16T08:48:41+09:00",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "published": "2026-12-14T01:00:00+09:00",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "published": "2026-12-16T08:35:00+09:00",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "published": "2026-12-14T00:00:00+09:00",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "published": "2026-12-16T06:34:10+09:00",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "published": "2026-12-13T05:50:56+09:00",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "published": "2026-12-16T05:49:47+09:00",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "published": "2026-12-13T03:00:00+09:00",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A"
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "published": "2026-12-16T05:28:45+09:00",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "published": "2026-12-13T02:27:55+09:00",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November."
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "published": "2026-12-16T04:48:51+09:00",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
     },
     {
       "source": "TechCrunch AI",
       "lang": "en",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "published": "2026-12-12T09:11:21+09:00",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "published": "2026-12-16T00:11:14+09:00",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws."
     }
   ]
 }
