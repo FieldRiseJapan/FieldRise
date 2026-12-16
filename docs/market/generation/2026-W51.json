@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "status": "reserved",
+  "status": "submitted",
   "idempotency_key": "fieldrise-market-2026-W51",
   "trigger": "manual_run_of_scheduled_task",
   "title": "Winter Morning Lounge",
@@ -25,5 +25,10 @@
   ],
   "research_status": "initial research reviewed; no validated experiments reported",
   "rationale": "Growing lounge jazz and quiet lifestyle BGM demand; original composition, no imitation.",
-  "checked_at": "2026-12-16T09:49:39.904Z"
+  "checked_at": "2026-12-16T09:49:39.904Z",
+  "clip_ids": [
+    "9c6ee4d4-c5be-46b6-a5a0-abd969faad05",
+    "45c626ea-469e-4e74-84ac-768a6567e878"
+  ],
+  "duration_strict": false
 }
