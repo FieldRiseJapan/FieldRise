@@ -1,6 +1,6 @@
 {
   "week": "2026-W51",
-  "status": "submitted",
+  "status": "complete",
   "idempotency_key": "fieldrise-market-2026-W51",
   "trigger": "manual_run_of_scheduled_task",
   "title": "Winter Morning Lounge",
@@ -30,5 +30,22 @@
     "9c6ee4d4-c5be-46b6-a5a0-abd969faad05",
     "45c626ea-469e-4e74-84ac-768a6567e878"
   ],
-  "duration_strict": false
+  "duration_strict": false,
+  "clips": [
+    {
+      "id": "9c6ee4d4-c5be-46b6-a5a0-abd969faad05",
+      "url": "https://suno.com/song/9c6ee4d4-c5be-46b6-a5a0-abd969faad05",
+      "duration": 61.12,
+      "status": "complete"
+    },
+    {
+      "id": "45c626ea-469e-4e74-84ac-768a6567e878",
+      "url": "https://suno.com/song/45c626ea-469e-4e74-84ac-768a6567e878",
+      "duration": 60,
+      "status": "complete"
+    }
+  ],
+  "credits_after": 2450,
+  "credits_consumed": 10,
+  "completed_at": "2026-12-16T09:50:02.150Z"
 }
