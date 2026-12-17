@@ -1,6 +1,6 @@
-# 2026-12-16（水）朝の定時報告
+# 2026-12-17（木）朝の定時報告
 
-**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 18:31 JST
+**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 10:49 JST
 
 ---
 
@@ -16,11 +16,14 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 | 日付 | 天気 | 最高/最低気温 | 降水量 | 降水確率 | 最大風速 |
 |---|---|---|---|---|---|
-| 2026-12-16（水） | 霧雨（弱） | 11.7°C / 4.6°C | 0.9mm | 56% | 11.2km/h |
-| 2026-12-17（木） | 雨 | 14.2°C / 8.7°C | 9.8mm | 100% | 21.3km/h |
-| 2026-12-18（金） | 一部曇り | 12.1°C / 6.3°C | 0.0mm | 0% | 11.0km/h |
-| 2026-12-19（土） | 雨（弱） | 11.1°C / 6.0°C | 1.33mm | 53% | 11.2km/h |
-| 2026-12-20（日） | にわか雨（弱） | 8.3°C / 5.4°C | 32.2mm | 100% | 23.5km/h |
+| 2026-12-17（木） | 霧雨 | 14.8°C / 8.3°C | 2.8mm | 100% | 20.3km/h |
+| 2026-12-18（金） | 一部曇り | 12.4°C / 7.3°C | 0.0mm | 2% | 13.3km/h |
+| 2026-12-19（土） | 霧雨（弱） | 10.2°C / 6.2°C | 0.5mm | 63% | 6.6km/h |
+| 2026-12-20（日） | 雨 | 7.2°C / 5.4°C | 24.45mm | 100% | 20.2km/h |
+| 2026-12-21（月） | 霧雨 | 11.0°C / 4.5°C | 0.8mm | 41% | 9.2km/h |
+
+**【農業アラート】**
+- 降水確率70%以上。屋外作業の予定調整をおすすめします。
 
 
 ---
@@ -29,21 +32,21 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 **国内AIニュース**
 
-- [AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大の障壁」](https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html) — ITmedia AI+
-- [ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善](https://www.itmedia.co.jp/news/article/2612/16/2000004074/) — ITmedia AI+
-- [AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？](https://www.itmedia.co.jp/news/article/2612/16/2000003915/) — ITmedia AI+
-- [Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始](https://www.itmedia.co.jp/news/article/2612/16/2000004070/) — ITmedia AI+
-- [The New York Times、GoogleとAIコンテンツ契約 AI製品に記事を提供](https://www.itmedia.co.jp/news/article/2612/16/2000004068/) — ITmedia AI+
-- [Google、判断特化型AI「Gemini Decision 2」発表 料金据え置きで精度向上、処理時間は約4割短縮](https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/) — ITmedia AI+
+- [Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応](https://www.itmedia.co.jp/news/article/2612/17/2000004107/) — ITmedia AI+
+- [Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル](https://www.itmedia.co.jp/news/article/2612/17/2000004104/) — ITmedia AI+
+- [“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか](https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html) — ITmedia AI+
+- [スパコンの物理計算では間に合わない「目先の豪雨」をAIで予測 ウェザーニューズの開発者が語る、精度向上の難しさと工夫](https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/) — ITmedia AI+
+- [大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態](https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html) — ITmedia AI+
+- [なぜ、三井不動産は「半導体開発」施設を開くのか 都内の新プロジェクト、その狙いは？](https://www.itmedia.co.jp/business/articles/2612/17/news044.html) — ITmedia AI+
 
 **海外AIニュース**
 
-- [Meta brings Muse to India after forcing Instinct off WhatsApp](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/) — TechCrunch AI
-- [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/) — TechCrunch AI
-- [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/) — TechCrunch AI
-- [Nvidia is latest to challenge Jev with its first open weight decision model](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/) — TechCrunch AI
-- [A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/) — TechCrunch AI
-- [Will a cuter robot get physical AI into homes faster?](https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/) — TechCrunch AI
+- [Meta’s Muse can now make images and videos, so brace for holiday AI slop](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/) — TechCrunch AI
+- [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/) — TechCrunch AI
+- [Google launches Titanium, its first dedicated frontier cyber model](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/) — TechCrunch AI
+- [State AGs say they don’t need new laws to rein in frontier AI](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/) — TechCrunch AI
+- [The unfolding Jensen Huang scandal: a timeline](https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/) — TechCrunch AI
+- [Muse arrives on Meta AI glasses in the US](https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/) — TechCrunch AI
 
 
 ---
@@ -62,10 +65,10 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 ## 4. 本日のワンポイントコメント
 
 🌾 **農業**
-良好な天気が予想されます。農作業を進めるのに適した一日です。
+雨の予報です。屋外作業の予定調整をおすすめします。
 
 🎵 **音楽**
-午後です。新しい音楽トレンドをチェックするのに適した時間帯です。
+朝です。Cafeシリーズのコンセプト整理に集中するのに適した時間帯です。
 
 🤖 **システム**
 GitHub・各システムは正常稼働中です。
