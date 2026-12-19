@@ -1,6 +1,6 @@
-# 2026-12-19（土）朝の定時報告
+# 2026-12-20（日）朝の定時報告
 
-**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 09:40 JST
+**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 08:55 JST
 
 ---
 
@@ -16,11 +16,14 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 | 日付 | 天気 | 最高/最低気温 | 降水量 | 降水確率 | 最大風速 |
 |---|---|---|---|---|---|
-| 2026-12-19（土） | 曇り | 11.2°C / 7.3°C | 0.0mm | 5% | 6.1km/h |
-| 2026-12-20（日） | 霧雨 | 8.0°C / 5.8°C | 3.9mm | 100% | 11.3km/h |
-| 2026-12-21（月） | 霧雨 | 9.9°C / 5.6°C | 1.1mm | 24% | 13.0km/h |
-| 2026-12-22（火） | 一部曇り | 11.7°C / 2.1°C | 0.0mm | 0% | 12.1km/h |
-| 2026-12-23（水） | 曇り | 12.6°C / 1.8°C | 0.0mm | 11% | 7.3km/h |
+| 2026-12-20（日） | 雨 | 8.0°C / 5.8°C | 18.0mm | 100% | 8.7km/h |
+| 2026-12-21（月） | 一部曇り | 10.1°C / 5.0°C | 0.0mm | 2% | 11.0km/h |
+| 2026-12-22（火） | 快晴 | 11.8°C / 2.5°C | 0.0mm | 2% | 8.7km/h |
+| 2026-12-23（水） | 曇り | 11.2°C / 4.0°C | 0.0mm | 22% | 7.3km/h |
+| 2026-12-24（木） | 曇り | 13.8°C / 3.3°C | 0.0mm | 16% | 12.8km/h |
+
+**【農業アラート】**
+- 降水確率70%以上。屋外作業の予定調整をおすすめします。
 
 
 ---
@@ -29,21 +32,21 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 **国内AIニュース**
 
+- [Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え](https://www.itmedia.co.jp/news/article/2612/20/2000004210/) — ITmedia AI+
+- [Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も](https://www.itmedia.co.jp/news/article/2612/20/2000004209/) — ITmedia AI+
+- [OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用](https://www.itmedia.co.jp/news/article/2612/19/2000004206/) — ITmedia AI+
+- [AI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割](https://www.itmedia.co.jp/news/article/2612/19/2000004164/) — ITmedia AI+
 - [Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供](https://www.itmedia.co.jp/news/article/2612/19/2000004199/) — ITmedia AI+
 - [「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で](https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/) — ITmedia AI+
-- [AIは相場を読み、賭け、稼げるのか？ ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界](https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html) — ITmedia AI+
-- [「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で](https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/) — ITmedia AI+
-- [攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目](https://www.itmedia.co.jp/news/article/2612/18/2000004079/) — ITmedia AI+
-- [Museと“ビデオ通話”できる「ボイスモード」日本で開始 「爽やかな自転車」など21種の声が選べる](https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/) — ITmedia AI+
 
 **海外AIニュース**
 
+- [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/) — TechCrunch AI
+- [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/) — TechCrunch AI
 - [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/) — TechCrunch AI
 - [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/) — TechCrunch AI
 - [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/) — TechCrunch AI
 - [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) — TechCrunch AI
-- [Thinking Machines launches its real-time AI model in limited preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/) — TechCrunch AI
-- [India’s deep tech ambitions collide with its VCs’ risk appetite](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/) — TechCrunch AI
 
 
 ---
@@ -62,7 +65,7 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 ## 4. 本日のワンポイントコメント
 
 🌾 **農業**
-良好な天気が予想されます。農作業を進めるのに適した一日です。
+雨の予報です。屋外作業の予定調整をおすすめします。
 
 🎵 **音楽**
 週末です。Cafeシリーズのアイデアを整理するのに適した一日です。

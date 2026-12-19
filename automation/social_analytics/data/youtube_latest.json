@@ -1,6 +1,6 @@
 {
   "platform": "youtube",
-  "captured_at": "2026-12-19T00:40:23+00:00",
+  "captured_at": "2026-12-19T23:55:13+00:00",
   "source": "YouTube Data API public channel statistics via API key",
   "account": {
     "channel_url": "https://www.youtube.com/channel/UCHmI-5eV-xPLSVtcO8QOd7A",
@@ -14,14 +14,14 @@
     {
       "id": "-iI8Cd_38cI",
       "title": "cafe（A couple gazing into each other's eyes）",
-      "views": 86,
+      "views": 87,
       "age_label": "2026-03-15T00:00:47Z",
       "category": "cafe"
     },
     {
       "id": "kno0Vr_0CgU",
       "title": " Cafe  ",
-      "views": 21,
+      "views": 23,
       "age_label": "2026-03-14T23:46:39Z",
       "category": "cafe"
     },
@@ -70,7 +70,7 @@
     {
       "id": "BALaupsyad4",
       "title": "If wishes come true　#music #lovesong #winterslove #love",
-      "views": 314,
+      "views": 315,
       "age_label": "2025-01-12T16:22:32Z",
       "category": "winter"
     },
@@ -168,7 +168,7 @@
     {
       "id": "BJUp4hV2Ms8",
       "title": "Snow Bunny　#music #snow #bunnygirl",
-      "views": 70,
+      "views": 71,
       "age_label": "2024-09-25T13:53:09Z",
       "category": "winter"
     },

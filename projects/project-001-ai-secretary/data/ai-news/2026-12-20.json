@@ -1,0 +1,204 @@
+{
+  "collected_at": "2026-12-20T08:55:01.670652+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "published": "2026-12-20T08:17:45+09:00",
+      "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "published": "2026-12-20T07:32:15+09:00",
+      "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "published": "2026-12-19T18:13:57+09:00",
+      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+      "published": "2026-12-19T13:00:00+09:00",
+      "summary": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "published": "2026-12-19T07:33:36+09:00",
+      "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
+      "published": "2026-12-18T16:33:20+09:00",
+      "summary": "Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.3 Astra」が選べるようになった。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AIは相場を読み、賭け、稼げるのか？ ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
+      "published": "2026-12-18T12:45:00+09:00",
+      "summary": "Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+      "published": "2026-12-18T12:32:46+09:00",
+      "summary": "国内大手が出資するAI企業Noetraは、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "Apple Intelligence、中国でついに提供開始 Siriはアリババの「Qwen」と連携",
+      "url": "https://ascii.jp/elem/000/004/462/4462554/?rss",
+      "published": "2026-12-20T07:00:00+09:00",
+      "summary": "Appleは中国本土でApple Intelligenceの提供を開始した。Siriや作文ツールでアリババのAI「Qwen」と連携する。同じスマホでも地域によって使えるAIや機能が異なる時代になった。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "Meta「Muse」が日本で音声会話に対応。表情が変化するアバターもかわいい",
+      "url": "https://ascii.jp/elem/000/004/462/4462551/?rss",
+      "published": "2026-12-20T07:00:00+09:00",
+      "summary": "Metaは12月18日、AIエージェント「Muse」のボイスモードを日本で提供開始した。会話に合わせてアバターの表情や身振りが変化する。AIは便利な道具から、愛着を持って話しかける存在へと変わるのか。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "RTX 5090搭載PCが22万3000円引き、パソコンショップSEVENの12月20日セール",
+      "url": "https://ascii.jp/elem/000/004/462/4462355/?rss",
+      "published": "2026-12-20T00:00:00+09:00",
+      "summary": "パソコンショップSEVENは12月20日、ゲーミングPCなど全10商品を送料無料で販売する24時間限定セールを開催。RTX 5090搭載の「ZEFT R63C」は22万3000円引きの192万6800円（税抜）。RTX 5060搭載の「ZEFT R64F」は30万8800円（税抜）となる。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "年末年始は配合三昧。Switch 2の「ダービースタリオン２」が12％オフ",
+      "url": "https://ascii.jp/elem/000/004/461/4461979/?rss",
+      "published": "2026-12-19T21:30:00+09:00",
+      "summary": "Nintendo Switch 2用ソフト「ダービースタリオン２」がAmazonで割引対象。参考価格9,980円から12％オフの8,811円で販売中。今作では配合理論が進化し、アーモンドアイなど実名の繁殖牝馬も登場。破産の心配なく遊べるカジュアルモードもあり、じっくりと馬づくりを楽しめる。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "約899gで気軽に持ち歩ける！ 12.5型「VAIO SX12」が最大3万5000円オフ",
+      "url": "https://ascii.jp/elem/000/004/462/4462353/?rss",
+      "published": "2026-12-19T20:00:00+09:00",
+      "summary": "約899gの軽量ボディに12.5型ディスプレーを搭載したVAIO SX12。堅牢性や長時間駆動にもこだわり、毎日の通勤や出張にも持ち歩きやすいモバイルノートPCです。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "配線まで美しく見せるブラック×ゴールド！ Ryzen 7 9700X＋RTX 5060搭載で性能も抜かりなし",
+      "url": "https://ascii.jp/elem/000/004/461/4461978/?rss",
+      "published": "2026-12-19T20:00:00+09:00",
+      "summary": "STORMの「GKG-PSK97X56」は、ブラック×ゴールドのデザインが特徴のゲーミングPC。大画面液晶付き簡易水冷や背面コネクタマザーボードを採用しています。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "前作を超える「大人の咲ちぃ」に大満足！ 緒方 咲がファンの度肝を抜く3rd写真集を発売",
+      "url": "https://ascii.jp/elem/000/004/462/4462505/?rss",
+      "published": "2026-12-19T19:00:00+09:00",
+      "summary": "2026年はグラビア活動だけでなく、レースアンバサダーユニット「MODS RACING GIRLS」のメンバーとしても活躍した緒方 咲（おがた・さき）さんが、3rd写真集「ぜんぶキミのせいの発売記念イベントを11月14日、秋葉原の書泉ブックタワーで開催した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "【GPS10】一日中、秋葉原でガジェットにひたれる幸せ。アスキー主催イベントは大成功！",
+      "url": "https://ascii.jp/elem/000/004/462/4462550/?rss",
+      "published": "2026-12-19T18:00:00+09:00",
+      "summary": "アスキーが本日、秋葉原で開催した「TOKYO Gaming-PC STREET 10 in LIFORK AKIHABARA II」は、今回も大盛況のうちに終了しました！"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published": "2026-12-20T05:43:28+09:00",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "published": "2026-12-20T05:05:57+09:00",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published": "2026-12-19T08:43:27+09:00",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published": "2026-12-19T07:19:44+09:00",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published": "2026-12-19T05:48:26+09:00",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "published": "2026-12-19T01:00:00+09:00",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "published": "2026-12-18T10:32:25+09:00",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "published": "2026-12-18T10:02:00+09:00",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+    }
+  ]
+}
