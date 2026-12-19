@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-18T09:45:39.832378+09:00",
+  "collected_at": "2026-12-19T09:40:06.445454+09:00",
   "total_items": 24,
   "errors": [
     {
@@ -11,130 +11,178 @@
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
-      "published": "2026-12-18T09:00:00+09:00",
-      "summary": "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。"
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "published": "2026-12-19T07:33:36+09:00",
+      "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "JEITA、2030年デジタル市場12.1兆ドル予測も AI投資は「5年スパンで注視」",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
-      "published": "2026-12-18T08:30:00+09:00",
-      "summary": "JEITAは記者会見を開催し、フィジカルAIや業界横断のデータ連携、AI投資の持続性とルールづくりについて説明した。世界生産見通しを刷新した「デジタル経済調査レポート」も初公表した。"
+      "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
+      "published": "2026-12-18T16:33:20+09:00",
+      "summary": "Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.3 Astra」が選べるようになった。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
-      "published": "2026-12-18T08:00:00+09:00",
-      "summary": "三菱電機は2026年10月にグループのAI活用を支える「AIエージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得した。なぜ三菱電機は、製造業の中でも先行して「ISO/IEC 42001」の認証取得に取り組んだのだろうか。その狙いや取得に際しての工夫について話を聞いた。"
+      "title": "AIは相場を読み、賭け、稼げるのか？ ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
+      "published": "2026-12-18T12:45:00+09:00",
+      "summary": "Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
-      "published": "2026-12-18T08:00:00+09:00",
-      "summary": "AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本語入力を変え、動画編集を肩代わりし、ついにはメガネにまで乗ってきた。そして個人向けのAIエージェントは、利用者の人となりを「夢」の中で分析し始めている。30年来のATOKユーザーでもある筆者が、自ら試した道具を軸に2026年のAIを振り返る。"
+      "title": "「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+      "published": "2026-12-18T12:32:46+09:00",
+      "summary": "国内大手が出資するAI企業Noetraは、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
-      "published": "2026-12-18T07:10:50+09:00",
-      "summary": "Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳も加わったほか、音声入力は60言語、音声モードは50言語に拡大した。"
+      "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
+      "published": "2026-12-18T12:00:00+09:00",
+      "summary": "サイバーセキュリティ企業の英Tracebit が公開した研究は、攻撃を仕掛けてくるAIをビデオゲームで足止めできるかを検証した実験だ。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "日本は「世界のデータセンター置き場」として勝てる？ カギは「半導体と電力」",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
-      "published": "2026-12-18T07:00:00+09:00",
-      "summary": "AIデータセンターの建設地として、日本が有望視されている。半導体チップの確保では有利にみられているが、電力の確保では課題が残る。データセンターを巡る日本の取り組みを追う。"
+      "title": "Museと“ビデオ通話”できる「ボイスモード」日本で開始 「爽やかな自転車」など21種の声が選べる",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/",
+      "published": "2026-12-18T10:45:13+09:00",
+      "summary": "Museアプリの画面右上の電話アイコンをタップすると、Museとリアルタイムで音声対話でき、会話に応じてMuseの“表情”も変化する。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "「AIエージェント」の自律行動、その責任は誰が持つ？ 権限設計と管理のポイント【無料資料】",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
-      "published": "2026-12-17T17:30:00+09:00",
-      "summary": "AIエージェントに社内システムやデータへのアクセスを許可する場合、どこまで権限を渡せばよいのか。想定外の動作が起きた際の責任は誰が負うのか。こうした検討のポイントをまとめた資料を紹介する。"
+      "title": "GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004172/",
+      "published": "2026-12-18T10:36:44+09:00",
+      "summary": "米GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった Anthropicが指摘する“真の元凶”",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
-      "published": "2026-12-17T14:00:00+09:00",
-      "summary": "企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。"
+      "title": "11月の大規模障害、結局何が原因なのか？ 5割のIT責任者が「拙速なパッチ」を選ぶ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html",
+      "published": "2026-12-18T10:35:00+09:00",
+      "summary": "2026年11月に相次いだ大規模IT障害は、何が原因だったのか。米国企業を対象にした調査で48％が選んだのは、新たに発見された欠陥に対する「拙速なパッチ」だった。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "「洗濯するたびに衣類が破れる」ドラム式洗濯機を調べてわかった意外な原因とは？",
-      "url": "https://ascii.jp/elem/000/004/462/4462114/?rss",
-      "published": "2026-12-18T09:30:00+09:00",
-      "summary": "ドラム式洗濯乾燥機を使っているうちに、衣類やタオルが破れるようになった。そんな相談を受け、国民生活センターが洗濯機を調べたところ、日頃の手入れ不足が影響している可能性がわかったという。"
+      "title": "AI時代だからこそ面白い、工業用ミシンの世界！",
+      "url": "https://ascii.jp/elem/000/004/461/4461571/?rss",
+      "published": "2026-12-19T07:00:00+09:00",
+      "summary": "ビーズを縫い付けたり、レーザーで布を切ったり。巨大な工業用ミシンが並ぶ展示会には、知られざる技術があふれていた。AIで何でも作れるようになった今だからこそ、手間のかかるものづくりが面白い。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "セキュアでガバナンスの効いたAX基盤をスモールスタートで構築できる「HULFT Square」",
-      "url": "https://ascii.jp/elem/000/004/460/4460582/?rss",
-      "published": "2026-12-18T09:00:00+09:00",
-      "summary": "社内データをAIエージェントで活用したいと考える企業は多い。しかし、そのためにはAIエージェント不正なデータアクセスや暴走、誤作動などを制御する仕組みが必要だ。さまざまな社内システムのデータを連携できるセゾンテクノロジーの「HULFT Square」に、AIのオーケストレーション機能を統合した「AI-Startパック」なら、セキュアでガバナンスの効いたAX基盤をスモールスタートで構築できる。"
+      "title": "パソコンショップSEVEN、ゲーミングPCなど全10商品が最大9万6000円引き 12月19日限定",
+      "url": "https://ascii.jp/elem/000/004/462/4462354/?rss",
+      "published": "2026-12-19T00:00:00+09:00",
+      "summary": "パソコンショップSEVENは12月19日、全10商品が対象の24時間限定セールを開催。RTX 5080搭載の「ZEFT G62BP」は9万6000円引きの79万9800円（税抜）。RTX 5070 Ti搭載の「ZEFT Z55EKB」やRTX 5060 Ti 16GB搭載の「ZEFT R61IA」も対象となる。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "AIを活用したサイバー攻撃はどのように動作するのか テスト環境で検証",
-      "url": "https://ascii.jp/elem/000/004/460/4460480/?rss",
-      "published": "2026-12-18T09:00:00+09:00",
-      "summary": "AIは攻撃者がツールを構築し、オペレーションを実行する方法を再定義しています。攻撃者が既知のフレームワークを超え、独自のツールをオンデマンドで生成した場合、何が起きるのでしょうか？テスト用のActive Directory（AD）環境において、制御された攻撃的演習を実施しました。"
+      "title": "本体だけ買うより福袋のほうが安い！ ARグラス「XREAL 1S」が入って5万6780円",
+      "url": "https://ascii.jp/elem/000/004/462/4462050/?rss",
+      "published": "2026-12-18T22:30:00+09:00",
+      "summary": "XREALのARグラス「XREAL 1S」の初夢福袋がAmazonで販売中。単品販売価格62,980円に対し、福袋は6,200円安い56,780円。全4種類のセットに本体が必ず入っており、専用端末のBeam Proや周辺機器、オリジナルグッズなども付属する。200セット限定で、何が届くかは開けてからのお楽しみだ。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "残業ゼロを実現した訪問看護ステーションが、kintoneの実績集計を自動化しない理由",
-      "url": "https://ascii.jp/elem/000/004/460/4460360/?rss",
-      "published": "2026-12-18T09:00:00+09:00",
-      "summary": "2026年11月13日、幕張メッセで開催されたサイボウズの年次イベント「Cybozu Days Japan 2026」で、「kintone AWARD 2026」が開かれた。4番手は、さくらを運営する北海道・東北地区代表のAKASI 代表取締役の菅原晃弘さん。"
+      "title": "AIの10年、石山洸氏らが「答え合わせ」 記念番組を公開",
+      "url": "https://ascii.jp/elem/000/004/462/4462511/?rss",
+      "published": "2026-12-18T22:22:58+09:00",
+      "summary": "MITテクノロジーレビュー［日本版］は、創刊10周年を記念したYouTube番組「Breakthrough—or Not」の配信を開始した。第1回のテーマは「人工知能」。石山洸氏と遠藤諭氏をゲストに迎え、チャットGPT登場以前のAIを振り返る前編を公開中だ。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "画像編集機能が大幅にパワーアップした「Nano Banana 3」でクリエイティブの実用性を試してみた",
-      "url": "https://ascii.jp/elem/000/004/460/4460239/?rss",
-      "published": "2026-12-18T09:00:00+09:00",
-      "summary": "本連載は生成AIをこれから活用しようとしている方たちのために、生成AIの基本やコピペしてそのまま使えるプロンプトなどを紹介。兎にも角にも生成AIに触り始めることで、AIに対する理解を深め、AIスキルを身につけて欲しい。第83回は、画像編集が進化した「Nano Banana 3」でポスターから販促で使う素材まで作り込む方法について解説する。"
+      "title": "猫舌にもありがたい保温マグ。40～70℃まで1℃刻みで温度を選べるCIOの「MugWarmer Ⅱ」",
+      "url": "https://ascii.jp/elem/000/004/462/4462084/?rss",
+      "published": "2026-12-18T21:30:00+09:00",
+      "summary": "CIOのカップウォーマー「MugWarmer Ⅱ」がAmazonのタイムセール対象。参考価格7,980円から5％オフの7,580円で販売中。専用マグカップにヒーターを内蔵し、40～70℃の範囲で1℃刻みの温度設定が可能。アプリを使えば好みの温度で最大8時間保温できる。マグカップを使わないときは、台座がQi2ワイヤレス充電器になる。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "渋滞を飛び越える“空飛ぶ救急車”はすでに800機受注！ インドの若き頭脳が今「日本のものづくり」を熱烈に求める納得の理由",
-      "url": "https://ascii.jp/elem/000/004/459/4459580/?rss",
-      "published": "2026-12-18T09:00:00+09:00",
-      "summary": "チェンナイのディープテックを現地取材。サードウェーブも注目する企業価値1.5兆円超の産学連携拠点や、女性エンジニアが躍進する背景を解説。国産RISC-V半導体、3Dプリントロケット、空飛ぶ救急車など注目3社も紹介します。"
+      "title": "JRPGの金字塔『空の軌跡 the 2nd』が25％オフ 続編『the 3rd』のフルリメイク発表でやらない理由は無くなった",
+      "url": "https://ascii.jp/elem/000/004/462/4462430/?rss",
+      "published": "2026-12-18T21:00:00+09:00",
+      "summary": "Amazon.co.jpにて、日本ファルコムのRPG『空の軌跡 the 2nd』がセールを実施中。参考価格8951円のところ25％オフの6718円となっています。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "ソフトバンク、福岡・天神のワンビルに九州拠点 西鉄とAI・IoT活用を検討",
-      "url": "https://ascii.jp/elem/000/004/462/4462107/?rss",
-      "published": "2026-12-18T08:30:00+09:00",
-      "summary": "ソフトバンクは12月14日、福岡・天神のワンビル16階に約700人が在籍する九州の中核拠点を開設。西鉄とAIを使った館内案内表示やロボット活用を検討する。2027年度中には、九州の企業や自治体向けにAX・DXの体験施設を設ける予定だ。"
+      "title": "『FFレゾナンス』などが初セール！「スクエニ HOLIDAY SALE Part 1」が開催中",
+      "url": "https://ascii.jp/elem/000/004/462/4462503/?rss",
+      "published": "2026-12-18T20:30:00+09:00",
+      "summary": "スクウェア・エニックスは、各デジタルストアで「スクエニ HOLIDAY SALE Part 1」を開始したと2026年12月18日に発表。『ファイナルファンタジーレゾナンス』などの話題作がセールに初登場している。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "オーティコン、世界初のデュアルAI補聴器「リビール」を発売",
-      "url": "https://ascii.jp/elem/000/004/462/4462100/?rss",
-      "published": "2026-12-18T08:00:00+09:00",
-      "summary": "オーティコンが世界初のデュアルAI補聴器「リビール」を発表、11月26日より受注を開始した。会話を明瞭にする「スピーチAI」と周囲の音を保つ「コンテキストAI」が常に連携。騒音を一律に抑えるのではなく、状況把握に必要な周囲の音とのバランスを取り、自然な聞こえを目指す。"
+      "title": "20万円切りでこの充実ぶり。RTX 5060搭載でSSDも1TBのレノボのゲーミングノート「LOQ Essential」",
+      "url": "https://ascii.jp/elem/000/004/462/4462113/?rss",
+      "published": "2026-12-18T20:30:00+09:00",
+      "summary": "レノボのゲーミングノートPC「LOQ Essential（15IRX11 83SC0084JP）」がAmazonのタイムセール対象。執筆現在195,680円で販売中。Core i7-13650HX、GeForce RTX 5060 Laptop GPU、メモリ16GB、SSD 1TBを搭載する。15.6型フルHDのIPS液晶は144Hzのリフレッシュレートに対応。20万円を切る価格ながら、GPUだ"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published": "2026-12-19T08:43:27+09:00",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published": "2026-12-19T07:19:44+09:00",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published": "2026-12-19T05:48:26+09:00",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "published": "2026-12-19T01:00:00+09:00",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "published": "2026-12-18T10:32:25+09:00",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "published": "2026-12-18T10:02:00+09:00",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
     },
     {
       "source": "TechCrunch AI",
@@ -142,7 +190,7 @@
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "published": "2026-12-18T07:16:36+09:00",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
     },
     {
       "source": "TechCrunch AI",
@@ -151,54 +199,6 @@
       "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
       "published": "2026-12-18T05:58:38+09:00",
       "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "published": "2026-12-18T05:52:29+09:00",
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "published": "2026-12-18T04:55:41+09:00",
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Small pipes could be a big business—if Autofac can automate it",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "published": "2026-12-18T04:30:32+09:00",
-      "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs d"
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "published": "2026-12-18T03:29:37+09:00",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "published": "2026-12-18T03:09:35+09:00",
-      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "published": "2026-12-18T03:00:31+09:00",
-      "summary": "The same model powering Muse's voice interactions is now available to developers."
     }
   ]
 }

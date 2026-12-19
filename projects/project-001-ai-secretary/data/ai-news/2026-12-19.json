@@ -1,0 +1,204 @@
+{
+  "collected_at": "2026-12-19T09:40:06.445454+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "published": "2026-12-19T07:33:36+09:00",
+      "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
+      "published": "2026-12-18T16:33:20+09:00",
+      "summary": "Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.3 Astra」が選べるようになった。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AIは相場を読み、賭け、稼げるのか？ ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
+      "published": "2026-12-18T12:45:00+09:00",
+      "summary": "Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+      "published": "2026-12-18T12:32:46+09:00",
+      "summary": "国内大手が出資するAI企業Noetraは、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
+      "published": "2026-12-18T12:00:00+09:00",
+      "summary": "サイバーセキュリティ企業の英Tracebit が公開した研究は、攻撃を仕掛けてくるAIをビデオゲームで足止めできるかを検証した実験だ。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Museと“ビデオ通話”できる「ボイスモード」日本で開始 「爽やかな自転車」など21種の声が選べる",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/",
+      "published": "2026-12-18T10:45:13+09:00",
+      "summary": "Museアプリの画面右上の電話アイコンをタップすると、Museとリアルタイムで音声対話でき、会話に応じてMuseの“表情”も変化する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004172/",
+      "published": "2026-12-18T10:36:44+09:00",
+      "summary": "米GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "11月の大規模障害、結局何が原因なのか？ 5割のIT責任者が「拙速なパッチ」を選ぶ",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html",
+      "published": "2026-12-18T10:35:00+09:00",
+      "summary": "2026年11月に相次いだ大規模IT障害は、何が原因だったのか。米国企業を対象にした調査で48％が選んだのは、新たに発見された欠陥に対する「拙速なパッチ」だった。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "AI時代だからこそ面白い、工業用ミシンの世界！",
+      "url": "https://ascii.jp/elem/000/004/461/4461571/?rss",
+      "published": "2026-12-19T07:00:00+09:00",
+      "summary": "ビーズを縫い付けたり、レーザーで布を切ったり。巨大な工業用ミシンが並ぶ展示会には、知られざる技術があふれていた。AIで何でも作れるようになった今だからこそ、手間のかかるものづくりが面白い。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "パソコンショップSEVEN、ゲーミングPCなど全10商品が最大9万6000円引き 12月19日限定",
+      "url": "https://ascii.jp/elem/000/004/462/4462354/?rss",
+      "published": "2026-12-19T00:00:00+09:00",
+      "summary": "パソコンショップSEVENは12月19日、全10商品が対象の24時間限定セールを開催。RTX 5080搭載の「ZEFT G62BP」は9万6000円引きの79万9800円（税抜）。RTX 5070 Ti搭載の「ZEFT Z55EKB」やRTX 5060 Ti 16GB搭載の「ZEFT R61IA」も対象となる。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "本体だけ買うより福袋のほうが安い！ ARグラス「XREAL 1S」が入って5万6780円",
+      "url": "https://ascii.jp/elem/000/004/462/4462050/?rss",
+      "published": "2026-12-18T22:30:00+09:00",
+      "summary": "XREALのARグラス「XREAL 1S」の初夢福袋がAmazonで販売中。単品販売価格62,980円に対し、福袋は6,200円安い56,780円。全4種類のセットに本体が必ず入っており、専用端末のBeam Proや周辺機器、オリジナルグッズなども付属する。200セット限定で、何が届くかは開けてからのお楽しみだ。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "AIの10年、石山洸氏らが「答え合わせ」 記念番組を公開",
+      "url": "https://ascii.jp/elem/000/004/462/4462511/?rss",
+      "published": "2026-12-18T22:22:58+09:00",
+      "summary": "MITテクノロジーレビュー［日本版］は、創刊10周年を記念したYouTube番組「Breakthrough—or Not」の配信を開始した。第1回のテーマは「人工知能」。石山洸氏と遠藤諭氏をゲストに迎え、チャットGPT登場以前のAIを振り返る前編を公開中だ。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "猫舌にもありがたい保温マグ。40～70℃まで1℃刻みで温度を選べるCIOの「MugWarmer Ⅱ」",
+      "url": "https://ascii.jp/elem/000/004/462/4462084/?rss",
+      "published": "2026-12-18T21:30:00+09:00",
+      "summary": "CIOのカップウォーマー「MugWarmer Ⅱ」がAmazonのタイムセール対象。参考価格7,980円から5％オフの7,580円で販売中。専用マグカップにヒーターを内蔵し、40～70℃の範囲で1℃刻みの温度設定が可能。アプリを使えば好みの温度で最大8時間保温できる。マグカップを使わないときは、台座がQi2ワイヤレス充電器になる。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "JRPGの金字塔『空の軌跡 the 2nd』が25％オフ 続編『the 3rd』のフルリメイク発表でやらない理由は無くなった",
+      "url": "https://ascii.jp/elem/000/004/462/4462430/?rss",
+      "published": "2026-12-18T21:00:00+09:00",
+      "summary": "Amazon.co.jpにて、日本ファルコムのRPG『空の軌跡 the 2nd』がセールを実施中。参考価格8951円のところ25％オフの6718円となっています。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "『FFレゾナンス』などが初セール！「スクエニ HOLIDAY SALE Part 1」が開催中",
+      "url": "https://ascii.jp/elem/000/004/462/4462503/?rss",
+      "published": "2026-12-18T20:30:00+09:00",
+      "summary": "スクウェア・エニックスは、各デジタルストアで「スクエニ HOLIDAY SALE Part 1」を開始したと2026年12月18日に発表。『ファイナルファンタジーレゾナンス』などの話題作がセールに初登場している。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "20万円切りでこの充実ぶり。RTX 5060搭載でSSDも1TBのレノボのゲーミングノート「LOQ Essential」",
+      "url": "https://ascii.jp/elem/000/004/462/4462113/?rss",
+      "published": "2026-12-18T20:30:00+09:00",
+      "summary": "レノボのゲーミングノートPC「LOQ Essential（15IRX11 83SC0084JP）」がAmazonのタイムセール対象。執筆現在195,680円で販売中。Core i7-13650HX、GeForce RTX 5060 Laptop GPU、メモリ16GB、SSD 1TBを搭載する。15.6型フルHDのIPS液晶は144Hzのリフレッシュレートに対応。20万円を切る価格ながら、GPUだ"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published": "2026-12-19T08:43:27+09:00",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published": "2026-12-19T07:19:44+09:00",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published": "2026-12-19T05:48:26+09:00",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "published": "2026-12-19T01:00:00+09:00",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "published": "2026-12-18T10:32:25+09:00",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "published": "2026-12-18T10:02:00+09:00",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "published": "2026-12-18T07:16:36+09:00",
+      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "published": "2026-12-18T05:58:38+09:00",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
+    }
+  ]
+}

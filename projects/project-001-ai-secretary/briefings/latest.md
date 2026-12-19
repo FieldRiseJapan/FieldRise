@@ -1,6 +1,6 @@
-# 2026-12-18（金）朝の定時報告
+# 2026-12-19（土）朝の定時報告
 
-**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 09:45 JST
+**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 09:40 JST
 
 ---
 
@@ -16,14 +16,11 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 | 日付 | 天気 | 最高/最低気温 | 降水量 | 降水確率 | 最大風速 |
 |---|---|---|---|---|---|
-| 2026-12-18（金） | 一部曇り | 12.5°C / 7.7°C | 0.0mm | 4% | 13.7km/h |
-| 2026-12-19（土） | 曇り | 10.6°C / 5.6°C | 0.0mm | 43% | 6.8km/h |
-| 2026-12-20（日） | 雨 | 7.2°C / 5.6°C | 38.1mm | 100% | 14.3km/h |
-| 2026-12-21（月） | 霧雨（弱） | 11.2°C / 4.1°C | 0.48mm | 61% | 9.4km/h |
-| 2026-12-22（火） | 曇り | 11.2°C / 1.3°C | 0.0mm | 5% | 13.3km/h |
-
-**【農業アラート】**
-- 2026-12-20に大雨予想（38.1mm）。排水対策をご検討ください。
+| 2026-12-19（土） | 曇り | 11.2°C / 7.3°C | 0.0mm | 5% | 6.1km/h |
+| 2026-12-20（日） | 霧雨 | 8.0°C / 5.8°C | 3.9mm | 100% | 11.3km/h |
+| 2026-12-21（月） | 霧雨 | 9.9°C / 5.6°C | 1.1mm | 24% | 13.0km/h |
+| 2026-12-22（火） | 一部曇り | 11.7°C / 2.1°C | 0.0mm | 0% | 12.1km/h |
+| 2026-12-23（水） | 曇り | 12.6°C / 1.8°C | 0.0mm | 11% | 7.3km/h |
 
 
 ---
@@ -32,21 +29,21 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 **国内AIニュース**
 
-- [Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手](https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html) — ITmedia AI+
-- [JEITA、2030年デジタル市場12.1兆ドル予測も AI投資は「5年スパンで注視」](https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html) — ITmedia AI+
-- [三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか](https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html) — ITmedia AI+
-- [誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る](https://www.itmedia.co.jp/news/article/2612/18/2000004160/) — ITmedia AI+
-- [Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も](https://www.itmedia.co.jp/news/article/2612/18/2000004168/) — ITmedia AI+
-- [日本は「世界のデータセンター置き場」として勝てる？ カギは「半導体と電力」](https://www.itmedia.co.jp/business/articles/2612/18/news020.html) — ITmedia AI+
+- [Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供](https://www.itmedia.co.jp/news/article/2612/19/2000004199/) — ITmedia AI+
+- [「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で](https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/) — ITmedia AI+
+- [AIは相場を読み、賭け、稼げるのか？ ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界](https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html) — ITmedia AI+
+- [「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で](https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/) — ITmedia AI+
+- [攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目](https://www.itmedia.co.jp/news/article/2612/18/2000004079/) — ITmedia AI+
+- [Museと“ビデオ通話”できる「ボイスモード」日本で開始 「爽やかな自転車」など21種の声が選べる](https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/) — ITmedia AI+
 
 **海外AIニュース**
 
-- [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/) — TechCrunch AI
-- [Mercor acknowledges customers paused projects after security incident](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/) — TechCrunch AI
-- [Lutnick stands by embattled Nvidia CEO Jensen Huang](https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/) — TechCrunch AI
-- [Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China](https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/) — TechCrunch AI
-- [Small pipes could be a big business—if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/) — TechCrunch AI
-- [Mistral takes aim at China’s open AI dominance with two new models](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/) — TechCrunch AI
+- [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/) — TechCrunch AI
+- [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/) — TechCrunch AI
+- [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/) — TechCrunch AI
+- [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) — TechCrunch AI
+- [Thinking Machines launches its real-time AI model in limited preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/) — TechCrunch AI
+- [India’s deep tech ambitions collide with its VCs’ risk appetite](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/) — TechCrunch AI
 
 
 ---
