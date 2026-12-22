@@ -1,0 +1,204 @@
+{
+  "collected_at": "2026-12-22T11:43:54.420957+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
+      "published": "2026-12-22T11:14:07+09:00",
+      "summary": "Amazonは、Spear Street TechnologyのAIアシスタント「Instinct」と提携したと発表した。米国ユーザー向けに、iMessageやRCSでの買い物の相談に対し「Alexa for Shopping」を通じて商品を提案する。決済はAmazonのアプリやWebで行う。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "最近、流行りのMetaのAIエージェント「Muse」って何？",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004243/",
+      "published": "2026-12-22T10:38:41+09:00",
+      "summary": "最近、SNSを中心に話題になっているMetaのAIエージェント「Muse」。指示するだけで情報収集やメール送信、外部サービスの操作まで実行できるといいます。機能や仕組みを見ながら、企業での活用方法を考えてみます。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+      "published": "2026-12-22T10:31:26+09:00",
+      "summary": "Metaは、家族や同僚のAIエージェント「Muse」と自分のMuseを接続し、日程調整や共同作業を代行させる新機能「Muse Network」を発表した。日本を含む全提供地域で利用でき、Facebookの友達やInstagramの相互フォロー相手と接続できる。相手ごとに共有ルールも細かく設定可能だ。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titanium」超えうたう",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/",
+      "published": "2026-12-22T09:30:17+09:00",
+      "summary": "OpenAIがセキュリティ特化モデル「GPT-6.2 Cyber」を発表。攻撃コードの作成能力を測る評価で「Gemini Titanium」「Claude Mythos 5.2」を上回るスコアを、より少ない出力トークンで達成したとうたう。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Googleの「Antigravity」にスマホ版登場 クラウドでエージェント実行、ローカルマシンの遠隔操作も",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/",
+      "published": "2026-12-22T09:05:35+09:00",
+      "summary": "Googleが、AIエージェントツール「Google Antigravity」のAndroid／iOS向けアプリを公開。クラウド環境でエージェントにタスクを任せる機能と、ローカルマシンをスマートフォンから遠隔操作する機能を利用できる。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動 第1弾は「GPT-Ada」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
+      "published": "2026-12-22T08:50:14+09:00",
+      "summary": "OpenAIは、一般公開前の最先端AIモデルを企業や研究機関に先行提供し共同開発する新プログラム「OpenAI Voyager」を発表した。第1弾として、同社内で既に活用している新モデル「GPT-Ada」を提供し、GitHub Copilotでも一部法人向けに非公開プレビューを開始。AMDやShopify、マツダなどの活用事例も紹介した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "OpenAI、新AIモデル「GPT-Ada」発表 半導体設計から宇宙物理学、3Dゲーム開発まで",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
+      "published": "2026-12-22T08:48:55+09:00",
+      "summary": "OpenAIは、「OpenAI Voyager」第1弾の新AIモデル「GPT-Ada」を発表した。半導体設計やソフト開発、ロボット制御、3Dゲーム制作、物理学研究などで高い性能を示し、複数分野で「GPT-6.3 Astra」を上回る。現時点では一般公開せず、審査を通過した企業や研究機関に限定提供する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AI文字起こし「Notta」2日ぶり復旧 攻撃検知で一時停止 顧客データへの影響は「調査中」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004268/",
+      "published": "2026-12-22T08:47:14+09:00",
+      "summary": "「外部からの攻撃を検知した」として20日から停止していたAI文字起こしサービス「Notta」が、22日午前5時24分に復旧し、通常通り利用できるようになった"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "【本日発売】具材どっかん！ 丸源ラーメンの「特製肉そば」、味玉もチャーシューも",
+      "url": "https://ascii.jp/elem/000/004/463/4463030/?rss",
+      "published": "2026-12-22T11:15:00+09:00",
+      "summary": "丸源ラーメンは12月22日から「特製肉そば」（1089円）を発売します。名物「肉そば」が具だくさんの特別仕様に！"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "焼肉食べ放題770円値下げ！ 安楽亭がまた値下げ、本日から新メニューも",
+      "url": "https://ascii.jp/elem/000/004/462/4462868/?rss",
+      "published": "2026-12-22T11:05:00+09:00",
+      "summary": "焼肉チェーン「安楽亭」は12月22日より、食べ放題メニューをリニューアルします。デラックスコースは770円値下げ。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "HPEの2027年度方針は「Agentic Enterprise」― 人とAIの協働を支える“自律型IT基盤”へ",
+      "url": "https://ascii.jp/elem/000/004/462/4462626/?rss",
+      "published": "2026-12-22T11:00:00+09:00",
+      "summary": "日本ヒューレット・パッカード（HPE）は、2027会計年度（2026年11月～2027年10月期）の事業方針説明会を開催。今期新たに掲げた事業方針は「Empowering transformation towards Agentic Enterprise」だ。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "趣味データの置き場問題、みんなはどうしてる？ 筆者は読み出し最大2000MB/秒の「サンディスク エクストリーム ポータブルSSD」で解決",
+      "url": "https://ascii.jp/elem/000/004/462/4462349/?rss",
+      "published": "2026-12-22T11:00:00+09:00",
+      "summary": "サンディスクから、読み出し最大2000MB/秒、重さ46.9gの外付けSSD「サンディスク エクストリーム ポータブルSSD」が登場した。イベント撮影からゲームまで、趣味の大容量データを扱う1日に本製品を連れ出し、使い勝手をチェックした。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "最大3回の渡航金支援で欧州進出へ オーストリアのスタートアップ支援プログラム「GO AUSTRIA」",
+      "url": "https://ascii.jp/elem/000/004/462/4462315/?rss",
+      "published": "2026-12-22T11:00:00+09:00",
+      "summary": "オーストリアのスタートアップ支援組織「GLOBAL INCUBATOR NETWORK AUSTRIA（GIN Austria）のブースでは、海外スタートアップの進出支援プログラム「GO AUSTRIA」を紹介していた。同プログラムの日本アンバサダーを務めるMarcel RASINGER氏に、最大3回の渡航支援の仕組みと日本企業の活用事例を聞いた。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "【本日から】あわび176円、本ずわいがに319円！ はま寿司の年末年始フェア",
+      "url": "https://ascii.jp/elem/000/004/462/4462864/?rss",
+      "published": "2026-12-22T10:05:00+09:00",
+      "summary": "はま寿司は本日12月22日から「年末年始豪華旨ねた祭り」を開催。アワビや生本ズワイガニ、神戸牛の握りのほか、カニの茶碗蒸しや苺のレアチーズケーキなども登場します。年末らしい！"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "WAKU、オイシックスのCVC「Future Food Fund」と新潟日報社から出資を受け、米どころ新潟での事業展開を加速",
+      "url": "https://ascii.jp/elem/000/004/463/4463004/?rss",
+      "published": "2026-12-22T10:00:00+09:00",
+      "summary": "WAKU、オイシックスのCVC「Future Food Fund」と新潟日報社から出資を受け、米どころ新潟での事業展開を加速"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "ママ・主婦向けインフルエンサーPR「ママポスト」を提供開始、Instagram 5メディア合計150万フォロワーで一括配信",
+      "url": "https://ascii.jp/elem/000/004/463/4463003/?rss",
+      "published": "2026-12-22T10:00:00+09:00",
+      "summary": "ママ・主婦向けインフルエンサーPR「ママポスト」を提供開始、Instagram 5メディア合計150万フォロワーで一括配信"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "published": "2026-12-22T06:55:48+09:00",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "published": "2026-12-22T06:35:40+09:00",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "published": "2026-12-22T05:14:47+09:00",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "published": "2026-12-22T04:30:00+09:00",
+      "summary": "Pricing will remain the same for both models."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "published": "2026-12-22T03:13:37+09:00",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "published": "2026-12-22T03:05:35+09:00",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "published": "2026-12-22T02:42:29+09:00",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "published": "2026-12-22T02:00:00+09:00",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+    }
+  ]
+}
