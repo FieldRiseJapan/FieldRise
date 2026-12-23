@@ -1,0 +1,204 @@
+{
+  "collected_at": "2026-12-23T10:28:05.023430+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+      "published": "2026-12-23T09:00:00+09:00",
+      "summary": "人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた。成果に払うのか、使った分だけ払うのか。ベンダーの価格モデル転換と、値上げや従量課金に向き合うユーザーの視点から、2027年に向けたIT調達のヒントを探る。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏 みずほは数千のAIエージェント管理へ",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
+      "published": "2026-12-23T09:00:00+09:00",
+      "summary": "Databricksのイベントに楽天、みずほのキーパーソンが登壇。AI向けデータ基盤構築の全貌を語った。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+      "published": "2026-12-23T08:39:45+09:00",
+      "summary": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "大和総研、課長も課員もAIの「Quality-AI課」創設 品質管理部門でAIをどう生かす？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
+      "published": "2026-12-23T08:00:00+09:00",
+      "summary": "システム開発の進捗評価を、課長も課員もAIエージェントの「課」が担う――。大和総研が品質管理部門に新設した組織は、開発部門への初回報告を9営業日早めた。AIが担う業務と人が担う判断を、同社はどう分けたのか。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "問うべきは「AIを信頼できるか」ではない AWS幹部らが語る、エージェント活用に必要な“発想の転換”",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004304/",
+      "published": "2026-12-23T08:00:00+09:00",
+      "summary": "企業でAIエージェントを安全に活用するには、どうすれば良いのか。AWSの幹部らが年次イベント「AWS re:Invent 2026」で語った。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+      "published": "2026-12-23T07:01:37+09:00",
+      "summary": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「人間は作業禁止」の企業現る 「3つの仕事」以外はAIで 国内AI開発企業",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/",
+      "published": "2026-12-23T07:00:00+09:00",
+      "summary": "メタリアルが、同社とロゼッタの全従業員を対象に「作業禁止令」を導入。人間の仕事を3つに限り、それ以外の作業はAIに任せる。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "鴻池組、音声AIで仕上検査を33％短縮 自社の現場用語を辞書化し「言い方のクセ」を吸収",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news026.html",
+      "published": "2026-12-23T07:00:00+09:00",
+      "summary": "準大手ゼネコンの鴻池組は、話すだけで仕上検査の指摘事項を記録できる音声入力AI機能を共同開発した。自社の蓄積用語を辞書に使うことで、「汚れ」と「シミ」のような言い方の違いもAIが吸収する。実証実験では、検査時間を従来機能より平均33％短縮した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "日本語Siri AI対応でHomePodとApple TV 4Kがどう変わる!? 便利になること・気をつけたいこと",
+      "url": "https://ascii.jp/elem/000/004/463/4463033/?rss",
+      "published": "2026-12-23T10:00:00+09:00",
+      "summary": "日本語のSiri AI（ベータ版）に対応したHomePod mini 2と第4世代Apple TV 4Kをレポートします。 内蔵マイク操作や機器連携の便利さに加え、子どもアカウントによる制限、ホームシアター時の挙動、iCloud+ 200GBプランでも1日13〜16回で達する利用上限などの注意点も解説します。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "AI時代に揺るがないものと変わるもの Clarisが確信する「3つの基盤」",
+      "url": "https://ascii.jp/elem/000/004/462/4462590/?rss",
+      "published": "2026-12-23T10:00:00+09:00",
+      "summary": "AI時代を迎え、ソフトウェア開発のあり方は確実に、かつてない速さで変化している。「自社の業務システムをどう作り、どう維持していくべきか」という問いに、Clarisが明確な姿勢を示した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "広告を見ただけでiPhoneが感染？ 三菱UFJ銀行などが注意喚起、海外では実際に感染事例も",
+      "url": "https://ascii.jp/elem/000/004/463/4463399/?rss",
+      "published": "2026-12-23T09:40:00+09:00",
+      "summary": "三菱UFJ銀行と全国銀行協会は12月21日、スマートフォンの不正プログラム（マルウェア）への感染や、インターネットバンキングの不正利用について注意を呼びかけた。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "iPadをトイ・ストーリー「リリーパッド」に変身させるケースが1000円オフ",
+      "url": "https://ascii.jp/elem/000/004/463/4463397/?rss",
+      "published": "2026-12-23T09:30:00+09:00",
+      "summary": "ベルキンは2027年1月4日までの期間限定で、iPadケース「Disney Toy Story 5 Lilypad Case」を1000円でオフで販売中。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "人類最後の９つの点 ━━ Googleの右上にある9つの点が便利なのでブックマークもそうしてみた",
+      "url": "https://ascii.jp/elem/000/004/463/4463389/?rss",
+      "published": "2026-12-23T09:00:00+09:00",
+      "summary": "人類が最後まで手放してはいけない操作は、プログラミングでも文章作成でもなくクリックかもしれない。AIが仕事を肩代わりする時代に、あえて自分で選び、探し、迷う時間を守るためのChrome拡張が「九点ブックマーク」だ。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "アジャイルなフレームワーク更新で最新の脅威に対処するMITRE ATT&CKアップデート",
+      "url": "https://ascii.jp/elem/000/004/462/4462622/?rss",
+      "published": "2026-12-23T09:00:00+09:00",
+      "summary": "長年にわたり、サイバーセキュリティコミュニティはATT&CKのメジャーアップデートを年2回という予測可能なサイクルに依存してきました。このスケジュールは体系的である一方、新たな脅威活動とフレームワークへの正式な組み込みとの間にギャップが生じる可能性がありました。そのギャップを埋めるために、MITREはアジャイルリリースを導入しました。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "飛行機の中で無料Wi-Fiが400Mbps超え！ つながらないはずの中国上空でも使えた、なぜ!?",
+      "url": "https://ascii.jp/elem/000/004/463/4463166/?rss",
+      "published": "2026-12-23T07:30:00+09:00",
+      "summary": "搭乗したのはエミレーツ航空で羽田とドバイを結ぶボーイング777-300ERのエコノミークラス。高速なStarlink Wi-Fiだけでなく、長距離フライトを快適に過ごせる設備も充実していました。ところが、機内Wi-Fiを使っているうちに、ひとつ不思議な現象に遭遇したのです。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "自宅で使うなら大画面がうれしい！ DVDドライブ付き17.3型ノートPCが2万円オフ",
+      "url": "https://ascii.jp/elem/000/004/463/4463249/?rss",
+      "published": "2026-12-23T07:00:00+09:00",
+      "summary": "mouseの17.3型ノートPC「F7-I5U01BK-B」が冬の大感謝セールで2万円オフ。32GBメモリーや1TB SSD、DVDドライブを搭載し、大画面での作業や動画視聴に対応します。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "published": "2026-12-23T06:13:30+09:00",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "published": "2026-12-23T05:43:51+09:00",
+      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "published": "2026-12-23T01:41:50+09:00",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "published": "2026-12-23T00:45:15+09:00",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "published": "2026-12-22T22:33:18+09:00",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "published": "2026-12-22T06:55:48+09:00",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "published": "2026-12-22T06:35:40+09:00",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
+    }
+  ]
+}
