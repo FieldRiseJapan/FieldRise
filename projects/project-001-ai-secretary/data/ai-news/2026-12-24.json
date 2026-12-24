@@ -1,0 +1,204 @@
+{
+  "collected_at": "2026-12-24T10:33:11.984022+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+      "published": "2026-12-24T09:40:42+09:00",
+      "summary": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「どこもいない」AI人材、どう確保している？ AIソリューションを外販する矢崎総業に聞く",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
+      "published": "2026-12-24T09:30:00+09:00",
+      "summary": "「AI活用がなぜ成果につながらないのか」という問いに対し、「AI人材の不足」を挙げる企業は多い。では、AI活用を外販事業につなげている企業はAI人材をどのように確保しているのか。矢崎総業の丹下 博氏にその考え方と手法を聞いた。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+      "published": "2026-12-24T09:23:21+09:00",
+      "summary": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomous WAF」も発表した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "フィジカルAIが「どうせPoCだけ」と言われる理由 成否を分けるのはロボットだけではなかった",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+      "published": "2026-12-24T08:00:00+09:00",
+      "summary": "フィジカルAIを現場に入れようとすると、「どうせPoCだけではないのか」「人件費の方が安いのではないか」といった疑問が出るという。導入を前に進めるには何から始め、効果をどう示せばよいのか。エヌビディア、日立製作所、日立ヴァンタラの担当者の議論から探る。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "フィジカルAIでも「ベンダーロックイン」は起きるのか？ 手術ロボット市場に見る“教訓”",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
+      "published": "2026-12-24T08:00:00+09:00",
+      "summary": "フィジカルAIの社会実装が先鋭的な形で進む手術ロボット業界では、機械を売り切るモデルから、データとソフトウェアで価値を提供し続けるモデルへの転換が進んでいる。IT部門や経営層が持ち帰れる教訓を探る。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+      "published": "2026-12-24T07:00:00+09:00",
+      "summary": "「AIに企画を頼むといくつも出してくれる。でも、全く面白くない」。『サマーウォーズ』の細田守監督は、アイデアの質ではなく「自分の動機と結びつかないから空回りする」と指摘する。市場規模4兆4491億円に達したアニメ業界は人手不足でAI活用が進む一方、AIに対する観客の嫌悪感や米アカデミー賞での議論も続く。デジタル化の先に起きる「揺り戻し」と、AI時代に人間にしかできない仕事とは何なのか。細田監督に聞"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AIが「6000ページの資料」を作る時代 なぜ最先端企業ほど「昭和の会話」に戻るのか？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
+      "published": "2026-12-24T07:00:00+09:00",
+      "summary": "AIが資料づくりや情報共有、根回しまで担うようになった会社で、人間同士が直接話す機会が増えているという。AI開発会社のLaboro.AIで起きている変化から、AI時代の会議や組織、人間の仕事のあり方を考える。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "日経225で「AIエージェント」本番運用はわずか18社 「AIチャット」止まりの実態が浮き彫りに",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+      "published": "2026-12-24T07:00:00+09:00",
+      "summary": "生成AIを導入しても検索や文書作成の補助にとどまり、業務全体の自動化に至らない企業は多い。日経平均構成225社を対象にした調査では、生成AIを本番運用する企業は149社に上った一方、AIエージェントを本番運用する企業は18社にとどまった。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "競輪が不正アクセスで開催中止に 全国8ヵ所で順延、公式サイトもサービス停止",
+      "url": "https://ascii.jp/elem/000/004/463/4463817/?rss",
+      "published": "2026-12-24T10:25:00+09:00",
+      "summary": "競輪を統括する公益財団法人JKAは12月24日、競輪の基幹システム「車両情報システム（2022VIS）」の一部サーバーに不正アクセスがあったと発表した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "アップル「iOS 26」のセキュリティ更新を終了か iOS 27へのアップグレードが必要な状況に",
+      "url": "https://ascii.jp/elem/000/004/463/4463815/?rss",
+      "published": "2026-12-24T10:05:00+09:00",
+      "summary": "AppleがiPhone向けのiOS 26のセキュリティー更新を終了した可能性がある。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "犬の認知機能やネコの腎臓病治療に「知財」が貢献！ 特許庁広報誌「とっきょ」Vol.71「『家族』や『パートナー』へと進化する関係 知財が見守る人とペットの新しい絆」",
+      "url": "https://ascii.jp/elem/000/004/463/4463402/?rss",
+      "published": "2026-12-24T10:00:00+09:00",
+      "summary": "特許庁は最新の知財トピックをわかりやすく紹介する広報誌「とっきょ」の最新号Vol.71の配布を開始"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "お名前.com、全面復旧の翌日にまた不正アクセス",
+      "url": "https://ascii.jp/elem/000/004/463/4463810/?rss",
+      "published": "2026-12-24T09:55:00+09:00",
+      "summary": "大規模なサービス停止からようやく復旧したばかりの「お名前.com」で、また不正アクセスが発覚した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "「アイドルマスター ミリオンライブ！」に不正アクセス 最大約50万アカウントの情報漏えい、購入履歴など",
+      "url": "https://ascii.jp/elem/000/004/463/4463809/?rss",
+      "published": "2026-12-24T09:50:00+09:00",
+      "summary": "バンダイナムコエンターテインメントは12月23日、スマートフォン向けゲーム「アイドルマスター ミリオンライブ！ シアターデイズ」の開発環境が第三者の不正アクセスを受け、最大約50万アカウントの情報が漏えいしたと発表した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "ドスパラ、727万5328人分の情報漏えいのおそれ",
+      "url": "https://ascii.jp/elem/000/004/463/4463808/?rss",
+      "published": "2026-12-24T09:45:00+09:00",
+      "summary": "パソコン専門店「ドスパラ」を運営するサードウェーブは12月23日、自社システムへの不正アクセスにより、727万5328人の情報が漏えいした可能性があると発表した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "2026年GOTYに挙げたい！ 『ほの暮しの庭』時間を忘れて没頭できたスローライフゲーム",
+      "url": "https://ascii.jp/elem/000/004/463/4463778/?rss",
+      "published": "2026-12-24T09:00:00+09:00",
+      "summary": "Amazon.co.jpにて、日本一ソフトウェアのNintendo Switch 2ソフト『ほの暮しの庭』がセール中。時間を忘れてのめり込める、生活シミュレーションゲームです。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "サイバー犯罪者の追跡における実際の捜査、ボランティアの専門知識、そしてAIの役割",
+      "url": "https://ascii.jp/elem/000/004/462/4462623/?rss",
+      "published": "2026-12-24T09:00:00+09:00",
+      "summary": "ベオグラードで開催されたDigital Forensics Conferenceでは、約60名の参加者が実際の捜査案件を扱うワークショップに参加しました。Q&Aでは、Cornelissenがベオグラードでのワークショップを振り返り、40以上の組織から集まった75名以上のボランティア調査員がどのように協力しているかを説明するとともに、AIが双方の調査活動をどのように変えつつあるかについて述べています"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "published": "2026-12-24T07:19:38+09:00",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "published": "2026-12-24T03:51:10+09:00",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "published": "2026-12-24T01:43:29+09:00",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "published": "2026-12-23T06:13:30+09:00",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "published": "2026-12-23T05:43:51+09:00",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "published": "2026-12-23T01:41:50+09:00",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "published": "2026-12-23T00:45:15+09:00",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "published": "2026-12-23T00:00:00+09:00",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp"
+    }
+  ]
+}

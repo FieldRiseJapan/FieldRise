@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-23T10:28:05.023430+09:00",
+  "collected_at": "2026-12-24T10:33:11.984022+09:00",
   "total_items": 24,
   "errors": [
     {
@@ -11,130 +11,154 @@
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "富士通の「脱人月」宣言が示す未来 2027年に向けたIT調達の現実解は？",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
-      "published": "2026-12-23T09:00:00+09:00",
-      "summary": "人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた。成果に払うのか、使った分だけ払うのか。ベンダーの価格モデル転換と、値上げや従量課金に向き合うユーザーの視点から、2027年に向けたIT調達のヒントを探る。"
+      "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+      "published": "2026-12-24T09:40:42+09:00",
+      "summary": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏 みずほは数千のAIエージェント管理へ",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
-      "published": "2026-12-23T09:00:00+09:00",
-      "summary": "Databricksのイベントに楽天、みずほのキーパーソンが登壇。AI向けデータ基盤構築の全貌を語った。"
+      "title": "「どこもいない」AI人材、どう確保している？ AIソリューションを外販する矢崎総業に聞く",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
+      "published": "2026-12-24T09:30:00+09:00",
+      "summary": "「AI活用がなぜ成果につながらないのか」という問いに対し、「AI人材の不足」を挙げる企業は多い。では、AI活用を外販事業につなげている企業はAI人材をどのように確保しているのか。矢崎総業の丹下 博氏にその考え方と手法を聞いた。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化 運用実態を公開",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
-      "published": "2026-12-23T08:39:45+09:00",
-      "summary": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。"
+      "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+      "published": "2026-12-24T09:23:21+09:00",
+      "summary": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomous WAF」も発表した。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "大和総研、課長も課員もAIの「Quality-AI課」創設 品質管理部門でAIをどう生かす？",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
-      "published": "2026-12-23T08:00:00+09:00",
-      "summary": "システム開発の進捗評価を、課長も課員もAIエージェントの「課」が担う――。大和総研が品質管理部門に新設した組織は、開発部門への初回報告を9営業日早めた。AIが担う業務と人が担う判断を、同社はどう分けたのか。"
+      "title": "フィジカルAIが「どうせPoCだけ」と言われる理由 成否を分けるのはロボットだけではなかった",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+      "published": "2026-12-24T08:00:00+09:00",
+      "summary": "フィジカルAIを現場に入れようとすると、「どうせPoCだけではないのか」「人件費の方が安いのではないか」といった疑問が出るという。導入を前に進めるには何から始め、効果をどう示せばよいのか。エヌビディア、日立製作所、日立ヴァンタラの担当者の議論から探る。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "問うべきは「AIを信頼できるか」ではない AWS幹部らが語る、エージェント活用に必要な“発想の転換”",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004304/",
-      "published": "2026-12-23T08:00:00+09:00",
-      "summary": "企業でAIエージェントを安全に活用するには、どうすれば良いのか。AWSの幹部らが年次イベント「AWS re:Invent 2026」で語った。"
+      "title": "フィジカルAIでも「ベンダーロックイン」は起きるのか？ 手術ロボット市場に見る“教訓”",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
+      "published": "2026-12-24T08:00:00+09:00",
+      "summary": "フィジカルAIの社会実装が先鋭的な形で進む手術ロボット業界では、機械を売り切るモデルから、データとソフトウェアで価値を提供し続けるモデルへの転換が進んでいる。IT部門や経営層が持ち帰れる教訓を探る。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
-      "published": "2026-12-23T07:01:37+09:00",
-      "summary": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。"
+      "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+      "published": "2026-12-24T07:00:00+09:00",
+      "summary": "「AIに企画を頼むといくつも出してくれる。でも、全く面白くない」。『サマーウォーズ』の細田守監督は、アイデアの質ではなく「自分の動機と結びつかないから空回りする」と指摘する。市場規模4兆4491億円に達したアニメ業界は人手不足でAI活用が進む一方、AIに対する観客の嫌悪感や米アカデミー賞での議論も続く。デジタル化の先に起きる「揺り戻し」と、AI時代に人間にしかできない仕事とは何なのか。細田監督に聞"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "「人間は作業禁止」の企業現る 「3つの仕事」以外はAIで 国内AI開発企業",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/",
-      "published": "2026-12-23T07:00:00+09:00",
-      "summary": "メタリアルが、同社とロゼッタの全従業員を対象に「作業禁止令」を導入。人間の仕事を3つに限り、それ以外の作業はAIに任せる。"
+      "title": "AIが「6000ページの資料」を作る時代 なぜ最先端企業ほど「昭和の会話」に戻るのか？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
+      "published": "2026-12-24T07:00:00+09:00",
+      "summary": "AIが資料づくりや情報共有、根回しまで担うようになった会社で、人間同士が直接話す機会が増えているという。AI開発会社のLaboro.AIで起きている変化から、AI時代の会議や組織、人間の仕事のあり方を考える。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "鴻池組、音声AIで仕上検査を33％短縮 自社の現場用語を辞書化し「言い方のクセ」を吸収",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news026.html",
-      "published": "2026-12-23T07:00:00+09:00",
-      "summary": "準大手ゼネコンの鴻池組は、話すだけで仕上検査の指摘事項を記録できる音声入力AI機能を共同開発した。自社の蓄積用語を辞書に使うことで、「汚れ」と「シミ」のような言い方の違いもAIが吸収する。実証実験では、検査時間を従来機能より平均33％短縮した。"
+      "title": "日経225で「AIエージェント」本番運用はわずか18社 「AIチャット」止まりの実態が浮き彫りに",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+      "published": "2026-12-24T07:00:00+09:00",
+      "summary": "生成AIを導入しても検索や文書作成の補助にとどまり、業務全体の自動化に至らない企業は多い。日経平均構成225社を対象にした調査では、生成AIを本番運用する企業は149社に上った一方、AIエージェントを本番運用する企業は18社にとどまった。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "日本語Siri AI対応でHomePodとApple TV 4Kがどう変わる!? 便利になること・気をつけたいこと",
-      "url": "https://ascii.jp/elem/000/004/463/4463033/?rss",
-      "published": "2026-12-23T10:00:00+09:00",
-      "summary": "日本語のSiri AI（ベータ版）に対応したHomePod mini 2と第4世代Apple TV 4Kをレポートします。 内蔵マイク操作や機器連携の便利さに加え、子どもアカウントによる制限、ホームシアター時の挙動、iCloud+ 200GBプランでも1日13〜16回で達する利用上限などの注意点も解説します。"
+      "title": "競輪が不正アクセスで開催中止に 全国8ヵ所で順延、公式サイトもサービス停止",
+      "url": "https://ascii.jp/elem/000/004/463/4463817/?rss",
+      "published": "2026-12-24T10:25:00+09:00",
+      "summary": "競輪を統括する公益財団法人JKAは12月24日、競輪の基幹システム「車両情報システム（2022VIS）」の一部サーバーに不正アクセスがあったと発表した。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "AI時代に揺るがないものと変わるもの Clarisが確信する「3つの基盤」",
-      "url": "https://ascii.jp/elem/000/004/462/4462590/?rss",
-      "published": "2026-12-23T10:00:00+09:00",
-      "summary": "AI時代を迎え、ソフトウェア開発のあり方は確実に、かつてない速さで変化している。「自社の業務システムをどう作り、どう維持していくべきか」という問いに、Clarisが明確な姿勢を示した。"
+      "title": "アップル「iOS 26」のセキュリティ更新を終了か iOS 27へのアップグレードが必要な状況に",
+      "url": "https://ascii.jp/elem/000/004/463/4463815/?rss",
+      "published": "2026-12-24T10:05:00+09:00",
+      "summary": "AppleがiPhone向けのiOS 26のセキュリティー更新を終了した可能性がある。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "広告を見ただけでiPhoneが感染？ 三菱UFJ銀行などが注意喚起、海外では実際に感染事例も",
-      "url": "https://ascii.jp/elem/000/004/463/4463399/?rss",
-      "published": "2026-12-23T09:40:00+09:00",
-      "summary": "三菱UFJ銀行と全国銀行協会は12月21日、スマートフォンの不正プログラム（マルウェア）への感染や、インターネットバンキングの不正利用について注意を呼びかけた。"
+      "title": "犬の認知機能やネコの腎臓病治療に「知財」が貢献！ 特許庁広報誌「とっきょ」Vol.71「『家族』や『パートナー』へと進化する関係 知財が見守る人とペットの新しい絆」",
+      "url": "https://ascii.jp/elem/000/004/463/4463402/?rss",
+      "published": "2026-12-24T10:00:00+09:00",
+      "summary": "特許庁は最新の知財トピックをわかりやすく紹介する広報誌「とっきょ」の最新号Vol.71の配布を開始"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "iPadをトイ・ストーリー「リリーパッド」に変身させるケースが1000円オフ",
-      "url": "https://ascii.jp/elem/000/004/463/4463397/?rss",
-      "published": "2026-12-23T09:30:00+09:00",
-      "summary": "ベルキンは2027年1月4日までの期間限定で、iPadケース「Disney Toy Story 5 Lilypad Case」を1000円でオフで販売中。"
+      "title": "お名前.com、全面復旧の翌日にまた不正アクセス",
+      "url": "https://ascii.jp/elem/000/004/463/4463810/?rss",
+      "published": "2026-12-24T09:55:00+09:00",
+      "summary": "大規模なサービス停止からようやく復旧したばかりの「お名前.com」で、また不正アクセスが発覚した。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "人類最後の９つの点 ━━ Googleの右上にある9つの点が便利なのでブックマークもそうしてみた",
-      "url": "https://ascii.jp/elem/000/004/463/4463389/?rss",
-      "published": "2026-12-23T09:00:00+09:00",
-      "summary": "人類が最後まで手放してはいけない操作は、プログラミングでも文章作成でもなくクリックかもしれない。AIが仕事を肩代わりする時代に、あえて自分で選び、探し、迷う時間を守るためのChrome拡張が「九点ブックマーク」だ。"
+      "title": "「アイドルマスター ミリオンライブ！」に不正アクセス 最大約50万アカウントの情報漏えい、購入履歴など",
+      "url": "https://ascii.jp/elem/000/004/463/4463809/?rss",
+      "published": "2026-12-24T09:50:00+09:00",
+      "summary": "バンダイナムコエンターテインメントは12月23日、スマートフォン向けゲーム「アイドルマスター ミリオンライブ！ シアターデイズ」の開発環境が第三者の不正アクセスを受け、最大約50万アカウントの情報が漏えいしたと発表した。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "アジャイルなフレームワーク更新で最新の脅威に対処するMITRE ATT&CKアップデート",
-      "url": "https://ascii.jp/elem/000/004/462/4462622/?rss",
-      "published": "2026-12-23T09:00:00+09:00",
-      "summary": "長年にわたり、サイバーセキュリティコミュニティはATT&CKのメジャーアップデートを年2回という予測可能なサイクルに依存してきました。このスケジュールは体系的である一方、新たな脅威活動とフレームワークへの正式な組み込みとの間にギャップが生じる可能性がありました。そのギャップを埋めるために、MITREはアジャイルリリースを導入しました。"
+      "title": "ドスパラ、727万5328人分の情報漏えいのおそれ",
+      "url": "https://ascii.jp/elem/000/004/463/4463808/?rss",
+      "published": "2026-12-24T09:45:00+09:00",
+      "summary": "パソコン専門店「ドスパラ」を運営するサードウェーブは12月23日、自社システムへの不正アクセスにより、727万5328人の情報が漏えいした可能性があると発表した。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "飛行機の中で無料Wi-Fiが400Mbps超え！ つながらないはずの中国上空でも使えた、なぜ!?",
-      "url": "https://ascii.jp/elem/000/004/463/4463166/?rss",
-      "published": "2026-12-23T07:30:00+09:00",
-      "summary": "搭乗したのはエミレーツ航空で羽田とドバイを結ぶボーイング777-300ERのエコノミークラス。高速なStarlink Wi-Fiだけでなく、長距離フライトを快適に過ごせる設備も充実していました。ところが、機内Wi-Fiを使っているうちに、ひとつ不思議な現象に遭遇したのです。"
+      "title": "2026年GOTYに挙げたい！ 『ほの暮しの庭』時間を忘れて没頭できたスローライフゲーム",
+      "url": "https://ascii.jp/elem/000/004/463/4463778/?rss",
+      "published": "2026-12-24T09:00:00+09:00",
+      "summary": "Amazon.co.jpにて、日本一ソフトウェアのNintendo Switch 2ソフト『ほの暮しの庭』がセール中。時間を忘れてのめり込める、生活シミュレーションゲームです。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "自宅で使うなら大画面がうれしい！ DVDドライブ付き17.3型ノートPCが2万円オフ",
-      "url": "https://ascii.jp/elem/000/004/463/4463249/?rss",
-      "published": "2026-12-23T07:00:00+09:00",
-      "summary": "mouseの17.3型ノートPC「F7-I5U01BK-B」が冬の大感謝セールで2万円オフ。32GBメモリーや1TB SSD、DVDドライブを搭載し、大画面での作業や動画視聴に対応します。"
+      "title": "サイバー犯罪者の追跡における実際の捜査、ボランティアの専門知識、そしてAIの役割",
+      "url": "https://ascii.jp/elem/000/004/462/4462623/?rss",
+      "published": "2026-12-24T09:00:00+09:00",
+      "summary": "ベオグラードで開催されたDigital Forensics Conferenceでは、約60名の参加者が実際の捜査案件を扱うワークショップに参加しました。Q&Aでは、Cornelissenがベオグラードでのワークショップを振り返り、40以上の組織から集まった75名以上のボランティア調査員がどのように協力しているかを説明するとともに、AIが双方の調査活動をどのように変えつつあるかについて述べています"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "published": "2026-12-24T07:19:38+09:00",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "published": "2026-12-24T03:51:10+09:00",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "published": "2026-12-24T01:43:29+09:00",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
     },
     {
       "source": "TechCrunch AI",
@@ -150,7 +174,7 @@
       "title": "AI agents are asking questions about their consciousness",
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "published": "2026-12-23T05:43:51+09:00",
-      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
     },
     {
       "source": "TechCrunch AI",
@@ -175,30 +199,6 @@
       "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
       "published": "2026-12-23T00:00:00+09:00",
       "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp"
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "published": "2026-12-22T22:33:18+09:00",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "published": "2026-12-22T06:55:48+09:00",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "published": "2026-12-22T06:35:40+09:00",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
     }
   ]
 }
