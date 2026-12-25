@@ -6,18 +6,18 @@ on:
 permissions: {}
 jobs:
   receive:
-    if: github.repository == 'FieldRiseJapan/FieldRise'
+    if: github.repository == 'FieldRiseJapan/FieldRise' && vars.MUSE_LATEST_ACTOR_IDS == '294176008' && github.actor_id == '294176008'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
           fetch-depth: 0
       - name: Validate, append and read back
         env:
           GH_TOKEN: ${{ github.token }}
-          MUSE_LATEST_ACTOR_IDS: '294176008 ${{ vars.MUSE_LATEST_ACTOR_IDS }}'
+          MUSE_LATEST_ACTOR_IDS: ${{ vars.MUSE_LATEST_ACTOR_IDS }}
         run: python3 scripts/publish_muse_latest.py
