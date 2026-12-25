@@ -420,3 +420,17 @@ Muse本人の初回書き込み検証が必要。
 - Actions実行: 49190834881
 - 要点: Sunset in Girona は119.4M（約+4.3%）で増加継続も鈍化が進行。A Confident Push は約+32.0%と大きく伸び、Late-night solitude piano Chopin は約+20.6%。Mint Breeze 等の朝コーヒー系3曲は表示値が減少（要因未確認）。Self Aware は4週連続で地域制限のため使用動画数未確認。新規: Cozy Christmas Stroll、Slightly Japanese-style lounge music、In My Own Mind。Metricool英国版は要約（TLDR）と詳細が不一致。
 - 備考: latest_report.md への追記はGitHubコネクタ書き込みが2回ともサービス再起動で完了せず未反映。
+
+<!-- MUSE_LATEST_V1 1154 9d4728d504ca1acfb998b1b4986fde03f279cfdca71bab01bd309e8c0974e782 -->
+REPORT_ID: FR-MUSE-WEEKLY-20261221
+
+### TikTok Jazz週次調査 2026-12-21（定期実行・振替実施）
+
+- 状態: 完了／一部未確認あり・本番自動保存で保存済み（Actions成功、読み戻し一致）
+- 実際の調査実施日: 2026-12-25（2026-12-21分を振替実施）
+- 週次ファイル: docs/muse/research/weekly/2026-12-21_tiktok_jazz_weekly.md
+- 保存コミット: 1f57e0026d3b23da4d8a8167e7803108a85f8983
+- Actions実行: 51717274862
+- 要点: Metricoolグローバル2026-12-21版1位に季節Jazz「Santa's Christmas Jazz Party」／Ella Frostlightが新規掲載（191.8K、2026-12-25取得値）。英国詳細ではA Confident Push、Slightly Japanese-style lounge music.、Noru、In My Own Mindが掲載継続。使用動画数の多くは最新値を取得できず未確認として記録し、増減は次回2026-12-28調査で2026-12-14との14日間の変化として判断する。Self Awareは地域制限継続のため使用動画数未確認。日本のJazz流行も未確認。
+- 備考: 本節はlatest_report.md自動追記の本番初回実送信である（社長正式指示書2026-12-25）。
+<!-- MUSE_LATEST_END -->
