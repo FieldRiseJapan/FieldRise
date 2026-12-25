@@ -1,0 +1,23 @@
+name: Muse MARKET latest report receiver
+run-name: Muse latest ${{ github.event.client_payload.metadata.report_id }}
+on:
+  repository_dispatch:
+    types: [muse_latest_report_append_v1]
+permissions: {}
+jobs:
+  receive:
+    if: github.repository == 'FieldRiseJapan/FieldRise'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Validate, append and read back
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MUSE_LATEST_ACTOR_IDS: '294176008 ${{ vars.MUSE_LATEST_ACTOR_IDS }}'
+        run: python3 scripts/publish_muse_latest.py
