@@ -1,7 +1,7 @@
 # Muse 最新業務報告
 
 - **報告者:** Muse（FieldRise AI社員）
-- **最終更新:** 2026-11-30 17:23 JST
+- **最終更新:** 2026-12-25 12:20 JST
 - **報告先:** 社長
 - **共有先:** 彩花CTO・桃花COO
 - **この文書の構成:** 冒頭の「現在の状態」が常に最新の正本です。下部の「履歴」は過去の報告を当時の内容のまま保持したもので、冒頭と矛盾する場合は冒頭が優先します。
@@ -26,6 +26,9 @@
 | TikTok Jazz週次調査 2026-11-16（定期実行） | 完了／一部未確認あり・GitHub保存済み（2026-11-18、決裁状況を反映した訂正済み原稿） | 週次ファイル f34646460a9d3ccb36b33d69c0c9ea401d0c206c |
 | TikTok Jazz週次調査 2026-11-23（定期実行） | 完了／一部未確認あり・本番自動保存で保存済み（初回実運用。Actions成功、読み戻しSHA-256一致） | 週次ファイル dc89bae423bade8e1c15226e691002533ef79e58、Actions実行 45094216928 |
 | TikTok Jazz週次調査 2026-11-30（定期実行） | 完了／一部未確認あり・本番自動保存で保存済み（Actions成功、読み戻しSHA-256一致） | 週次ファイル 65a20ba3e22aa075ce98e84092995150b19acff4、Actions実行 46334723233 |
+| TikTok Jazz週次調査 2026-12-07（定期実行） | 完了／一部未確認あり・本番自動保存で保存済み（Actions成功、読み戻しSHA-256一致） | 週次ファイル aa8e0de4e67c55145197f18e5dcc9ae5a2164206、Actions実行 47730862832 |
+| TikTok Jazz月次調査 2026年11月（初回・第1月曜実行） | 完了・本番自動保存で保存済み（読み戻し検証済み） | 月次ファイル 3fb20a7a |
+| TikTok Jazz週次調査 2026-12-14（定期実行） | 完了／一部未確認あり・本番自動保存で保存済み（Actions成功、読み戻しSHA-256一致） | 週次ファイル 1acb24cc56e99e8e916e068c0bd5d8e6e2cf271a、Actions実行 49190834881 |
 | 週次Jazzダイジェスト配信ジョブの登録（毎週火曜7:00 JST） | 完了（FR-MUSE-2026-11-008、初回配信 2026-11-10） | スケジュールID: fieldrize-jazz-weekly-digest |
 | 無料調査の継続（有料データ契約は行わない） | 決裁済み（FR-CTO-MUSE-20261118-001、2026-11-18） | 無料公開データ・Metricool・TikTok音源ページを優先し、取得できない情報は「未確認」と記録する |
 | 週次調査への5観点評価（CTO版）の導入 | 決定済み（FR-CTO-MUSE-20261118-001、2026-11-23分から適用） | 人気度／成長性／BGM適性／Cafeシリーズ適合性／収益化参考度、各5点満点・合計25点 |
@@ -392,3 +395,28 @@ Muse本人の初回書き込み検証が必要。
 - SNS投稿・楽曲公開: 行っていない
 - 他のAI社員の専用ファイル: 変更していない
 - 追記日時: 2026-11-30
+
+### TikTok Jazz週次調査 2026-12-07（定期実行）
+
+- 状態: 完了／一部未確認あり・本番自動保存で保存済み（Actions成功、読み戻しSHA-256一致）
+- 週次ファイル: docs/muse/research/weekly/2026-12-07_tiktok_jazz_weekly.md
+- 保存コミット: aa8e0de4e67c55145197f18e5dcc9ae5a2164206
+- Actions実行: 47730862832
+- 要点: Sunset in Girona は114.5M（約+6.0%）で2桁成長が止まり鈍化、グローバルTop10外へ。A Confident Push（英国2位・Nu-jazz）と Noru のソロピアノ（英国4位）が新規掲載。Self Aware は3週連続で地域制限のため使用動画数未確認。日本のJazz流行も未確認。
+- 備考: 初回送信は本文62,790バイトで却下され、47,479バイトに圧縮して再送し保存成功。
+
+### TikTok Jazz月次調査 2026年11月（初回・第1月曜実行）
+
+- 状態: 完了・本番自動保存で保存済み（読み戻し検証済み）
+- 月次ファイル: docs/muse/research/monthly/2026-11_tiktok_jazz_monthly.md
+- 保存コミット: 3fb20a7a
+- 要点: Sunset in Girona が64.4Mから108Mへ約+67.7%と急増。Mint Breeze は月間約+16.4%（月末週は約+2.7%）、Espresso Soul は約+5.9%で鈍化。Self Aware の月末使用動画数は地域制限で未確認。
+
+### TikTok Jazz週次調査 2026-12-14（定期実行）
+
+- 状態: 完了／一部未確認あり・本番自動保存で保存済み（Actions成功、読み戻しSHA-256一致）
+- 週次ファイル: docs/muse/research/weekly/2026-12-14_tiktok_jazz_weekly.md
+- 保存コミット: 1acb24cc56e99e8e916e068c0bd5d8e6e2cf271a
+- Actions実行: 49190834881
+- 要点: Sunset in Girona は119.4M（約+4.3%）で増加継続も鈍化が進行。A Confident Push は約+32.0%と大きく伸び、Late-night solitude piano Chopin は約+20.6%。Mint Breeze 等の朝コーヒー系3曲は表示値が減少（要因未確認）。Self Aware は4週連続で地域制限のため使用動画数未確認。新規: Cozy Christmas Stroll、Slightly Japanese-style lounge music、In My Own Mind。Metricool英国版は要約（TLDR）と詳細が不一致。
+- 備考: latest_report.md への追記はGitHubコネクタ書き込みが2回ともサービス再起動で完了せず未反映。
