@@ -2,71 +2,71 @@
   "location": "香川県まんのう町",
   "latitude": 34.19,
   "longitude": 133.83,
-  "collected_at": "2026-12-24T10:33:11.802442+09:00",
+  "collected_at": "2026-12-25T10:25:57.637086+09:00",
   "source": "Open-Meteo (https://open-meteo.com/)",
   "forecast": [
     {
-      "date": "2026-12-24",
-      "weather": "曇り",
-      "temp_max_c": 12.8,
-      "temp_min_c": 6.3,
-      "precipitation_mm": 0.0,
-      "precipitation_probability_pct": 35,
-      "wind_max_kmh": 10.5
-    },
-    {
       "date": "2026-12-25",
       "weather": "雨",
-      "temp_max_c": 9.8,
-      "temp_min_c": 7.1,
-      "precipitation_mm": 20.6,
+      "temp_max_c": 11.6,
+      "temp_min_c": 5.4,
+      "precipitation_mm": 21.5,
       "precipitation_probability_pct": 100,
-      "wind_max_kmh": 17.9
+      "wind_max_kmh": 20.3
     },
     {
       "date": "2026-12-26",
       "weather": "一部曇り",
-      "temp_max_c": 7.1,
-      "temp_min_c": 2.0,
+      "temp_max_c": 5.4,
+      "temp_min_c": 1.4,
       "precipitation_mm": 0.0,
-      "precipitation_probability_pct": 39,
-      "wind_max_kmh": 21.6
+      "precipitation_probability_pct": 24,
+      "wind_max_kmh": 20.5
     },
     {
       "date": "2026-12-27",
-      "weather": "一部曇り",
-      "temp_max_c": 5.4,
-      "temp_min_c": 1.2,
+      "weather": "晴れ",
+      "temp_max_c": 4.3,
+      "temp_min_c": 0.3,
       "precipitation_mm": 0.0,
-      "precipitation_probability_pct": 16,
-      "wind_max_kmh": 30.8
+      "precipitation_probability_pct": 8,
+      "wind_max_kmh": 18.1
     },
     {
       "date": "2026-12-28",
       "weather": "霧雨（弱）",
-      "temp_max_c": 8.6,
-      "temp_min_c": 1.6,
-      "precipitation_mm": 4.5,
-      "precipitation_probability_pct": 77,
-      "wind_max_kmh": 20.0
+      "temp_max_c": 8.7,
+      "temp_min_c": 1.2,
+      "precipitation_mm": 3.0,
+      "precipitation_probability_pct": 79,
+      "wind_max_kmh": 21.3
     },
     {
       "date": "2026-12-29",
       "weather": "霧雨（強）",
-      "temp_max_c": 9.6,
-      "temp_min_c": 4.6,
-      "precipitation_mm": 5.7,
-      "precipitation_probability_pct": 73,
+      "temp_max_c": 9.8,
+      "temp_min_c": 4.7,
+      "precipitation_mm": 4.2,
+      "precipitation_probability_pct": 83,
       "wind_max_kmh": 19.0
     },
     {
       "date": "2026-12-30",
-      "weather": "曇り",
+      "weather": "霧",
       "temp_max_c": 8.8,
-      "temp_min_c": 2.9,
+      "temp_min_c": 0.6,
       "precipitation_mm": 0.0,
-      "precipitation_probability_pct": 2,
-      "wind_max_kmh": 13.6
+      "precipitation_probability_pct": 0,
+      "wind_max_kmh": 11.6
+    },
+    {
+      "date": "2026-12-31",
+      "weather": "にわか雨（弱）",
+      "temp_max_c": 7.4,
+      "temp_min_c": -0.6,
+      "precipitation_mm": 9.8,
+      "precipitation_probability_pct": 67,
+      "wind_max_kmh": 9.6
     }
   ]
 }

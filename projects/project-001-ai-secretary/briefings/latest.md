@@ -1,6 +1,6 @@
-# 2026-12-24（木）朝の定時報告
+# 2026-12-25（金）朝の定時報告
 
-**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 10:33 JST
+**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 10:26 JST
 
 ---
 
@@ -16,11 +16,14 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 | 日付 | 天気 | 最高/最低気温 | 降水量 | 降水確率 | 最大風速 |
 |---|---|---|---|---|---|
-| 2026-12-24（木） | 曇り | 12.8°C / 6.3°C | 0.0mm | 35% | 10.5km/h |
-| 2026-12-25（金） | 雨 | 9.8°C / 7.1°C | 20.6mm | 100% | 17.9km/h |
-| 2026-12-26（土） | 一部曇り | 7.1°C / 2.0°C | 0.0mm | 39% | 21.6km/h |
-| 2026-12-27（日） | 一部曇り | 5.4°C / 1.2°C | 0.0mm | 16% | 30.8km/h |
-| 2026-12-28（月） | 霧雨（弱） | 8.6°C / 1.6°C | 4.5mm | 77% | 20.0km/h |
+| 2026-12-25（金） | 雨 | 11.6°C / 5.4°C | 21.5mm | 100% | 20.3km/h |
+| 2026-12-26（土） | 一部曇り | 5.4°C / 1.4°C | 0.0mm | 24% | 20.5km/h |
+| 2026-12-27（日） | 晴れ | 4.3°C / 0.3°C | 0.0mm | 8% | 18.1km/h |
+| 2026-12-28（月） | 霧雨（弱） | 8.7°C / 1.2°C | 3.0mm | 79% | 21.3km/h |
+| 2026-12-29（火） | 霧雨（強） | 9.8°C / 4.7°C | 4.2mm | 83% | 19.0km/h |
+
+**【農業アラート】**
+- 降水確率70%以上。屋外作業の予定調整をおすすめします。
 
 
 ---
@@ -29,21 +32,21 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 **国内AIニュース**
 
-- [Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」](https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/) — ITmedia AI+
-- [「どこもいない」AI人材、どう確保している？ AIソリューションを外販する矢崎総業に聞く](https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html) — ITmedia AI+
-- [Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増](https://www.itmedia.co.jp/news/article/2612/24/2000004362/) — ITmedia AI+
-- [フィジカルAIが「どうせPoCだけ」と言われる理由 成否を分けるのはロボットだけではなかった](https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html) — ITmedia AI+
-- [フィジカルAIでも「ベンダーロックイン」は起きるのか？ 手術ロボット市場に見る“教訓”](https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html) — ITmedia AI+
-- [細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……](https://www.itmedia.co.jp/business/articles/2612/24/news013.html) — ITmedia AI+
+- [AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか](https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/) — ITmedia AI+
+- [imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携](https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html) — ITmedia AI+
+- [7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発／運用工程は？ 点検のポイントは？](https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html) — ITmedia AI+
+- [AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報](https://www.itmedia.co.jp/news/article/2612/25/2000004393/) — ITmedia AI+
+- [Claude APIの「課金トリック」 同じ単価なのに“請求4倍”のカラクリ：911th Lap](https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/) — ITmedia AI+
+- [九州電力がCopilotエージェントを全社展開 共有で閲覧権限が広がるリスクをどう防いだ？](https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/) — ITmedia AI+
 
 **海外AIニュース**
 
+- [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/) — TechCrunch AI
+- [Why tech made us feel insane this year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/) — TechCrunch AI
+- [Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/) — TechCrunch AI
 - [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/) — TechCrunch AI
 - [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/) — TechCrunch AI
-- [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/) — TechCrunch AI
-- [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/) — TechCrunch AI
-- [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/) — TechCrunch AI
-- [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/) — TechCrunch AI
+- [Palo Alto Networks to acquire Terra Security to tackle AI security threats](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/) — TechCrunch AI
 
 
 ---
@@ -62,10 +65,10 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 ## 4. 本日のワンポイントコメント
 
 🌾 **農業**
-良好な天気が予想されます。農作業を進めるのに適した一日です。
+雨の予報です。屋外作業の予定調整をおすすめします。
 
 🎵 **音楽**
-朝です。Cafeシリーズのコンセプト整理に集中するのに適した時間帯です。
+週末です。Cafeシリーズのアイデアを整理するのに適した一日です。
 
 🤖 **システム**
 GitHub・各システムは正常稼働中です。

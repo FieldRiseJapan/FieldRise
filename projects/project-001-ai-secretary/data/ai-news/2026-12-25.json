@@ -1,0 +1,204 @@
+{
+  "collected_at": "2026-12-25T10:25:57.979928+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+      "published": "2026-12-25T09:10:01+09:00",
+      "summary": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
+      "published": "2026-12-25T08:30:00+09:00",
+      "summary": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発／運用工程は？ 点検のポイントは？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
+      "published": "2026-12-25T08:00:00+09:00",
+      "summary": "Ninja Codeがエンジニアの生成AI利用に関する調査結果を公表。仕事で生成AIを使った94人のうち、指示や確認・修正を含む実作業時間が減った人は61.7％で、成果物の品質向上を感じた人は74.5％だった。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "published": "2026-12-25T07:42:53+09:00",
+      "summary": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Claude APIの「課金トリック」 同じ単価なのに“請求4倍”のカラクリ：911th Lap",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
+      "published": "2026-12-25T07:00:00+09:00",
+      "summary": "ClaudeのAPIは、同じ料金設定なら、どのモデルを使ってもコストに大差はないはず……と思われるが、実際には4倍もの差がつくことがあるという。あるソフトウェアエンジニアは、そのカラクリを探ろうと自腹で検証してみた。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "九州電力がCopilotエージェントを全社展開 共有で閲覧権限が広がるリスクをどう防いだ？",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
+      "published": "2026-12-25T07:00:00+09:00",
+      "summary": "九州電力はCopilotのエージェント作成機能を全社に展開した。事前の検証で見つかった権限のリスクにどう対処し、約1万6000人が使うMicrosoft 365の管理の手間をどう減らしたのか。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "データセンター特需で「空調の会社」はもうかる？ ダイキンと高砂熱学、冷却技術を生かせるか",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
+      "published": "2026-12-25T07:00:00+09:00",
+      "summary": "データセンターでは、AIサーバなどの排熱を冷却する必要がある。そこで、冷却技術に強みを持つ「空調の会社」に商機があるのではないか。空調設備のダイキンと、空調工事の高砂熱学のビジネス動向を解剖する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "確定申告の準備や旅行も「Muse」におまかせ？ 新たに7社と連携するMeta、日本市場に攻勢",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
+      "published": "2026-12-24T20:25:45+09:00",
+      "summary": "日本での提供開始から2カ月、Metaの「Muse」はApp Storeの無料ランキングで首位をほぼ守り続けている。利用者は何を任せ、次にどのサービスとつながるのか。日本法人代表は説明会で、新たに加わる国内7社や仕事での利用の広がり、モデルから自社で手掛ける考えを語った。一方で、説明会では触れられなかった新機能もある。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "マックに「鬼滅の刃」バーガー！ なぜ炭治郎は炭火焼き、伊之助はダブルてりやき？",
+      "url": "https://ascii.jp/elem/000/004/464/4464146/?rss",
+      "published": "2026-12-25T10:05:00+09:00",
+      "summary": "マクドナルドはアニメ「鬼滅の刃」とコラボしたバーガー3種を2027年1月6日から発売します。バーガーのどこがキャラクター風？"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "来年にはMacBook Proで「Claude Fable 5」レベルのAIモデルが動いている可能性",
+      "url": "https://ascii.jp/elem/000/004/464/4464224/?rss",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "Epoch AIは12月22日、ノートPCに収まるオープンウェイトAIモデルが、最先端モデルと同等のスコアに平均11.2ヵ月遅れで到達したとする分析を公開した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "ロジクールのゲーミングデバイスが特価！ 年末年始セール開催",
+      "url": "https://ascii.jp/elem/000/004/464/4464209/?rss",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "ソフマップは2027年1月13日まで「Logicool年末年始特価」を開催。X2 SUPERSTRIKE、PRO X2 RAPID、PRO X3 Lightspeedなど、ロジクールの人気ゲーミングデバイスや新製品を特別価格で販売する。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "自分がボトルネックになってしまった「ひとり情シス」 どうやってkintoneの作り手を60人に増やしたのか",
+      "url": "https://ascii.jp/elem/000/004/464/4464208/?rss",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "2026年11月13日、幕張メッセで開催された「Cybozu Days Japan 2026」で、全国6地区の代表が業務改善の事例を披露する「kintone AWARD 2026」が開かれた。最後の6番手を務めたのは、九州・沖縄地区代表の一般財団法人 沖縄美ら島財団。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "休日に外出する人、初めて半数を下回る 20代は買い物のための移動も減少",
+      "url": "https://ascii.jp/elem/000/004/464/4464221/?rss",
+      "published": "2026-12-25T09:45:00+09:00",
+      "summary": "国土交通省は12月22日、2025年の全国都市交通特性調査の速報を公表した。休日に1回以上外出した人の割合は48.9％となり、1987年の調査開始以来、初めて半数を下回った。休日の外出や買い物のための移動は、特に20代で減少している。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "カシオ、135万867件の個人情報漏えいのおそれ 委託先に不正アクセス",
+      "url": "https://ascii.jp/elem/000/004/464/4464220/?rss",
+      "published": "2026-12-25T09:40:00+09:00",
+      "summary": "カシオ計算機は12月22日、外部業務委託先の米Yotpoへの不正アクセスにより、135万867件の個人情報が漏えいした可能性があると発表した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "GMO、不正アクセス受けたクラウドサービス終了 利用者の保存データは原則返却できず",
+      "url": "https://ascii.jp/elem/000/004/464/4464216/?rss",
+      "published": "2026-12-25T09:25:00+09:00",
+      "summary": "GMOインターネットグループとGMOインターネットは12月24日、不正アクセスを受けて停止していた「お名前.com デスクトップクラウド」を同日で終了すると発表した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "Intel Arc A380搭載、厚さ18mmの1スロットグラボ登場",
+      "url": "https://ascii.jp/elem/000/004/464/4464214/?rss",
+      "published": "2026-12-25T09:00:00+09:00",
+      "summary": "CFD販売は12月26日、CrowxisブランドからIntel Arc A380搭載グラフィックボード「CXI-A380-6G/SF/LP/BK」を発売する。厚さ18mmの1スロット設計で、ロープロファイルやAV1ハードウェアエンコードに対応。価格は4万7800円前後の見込みだ。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published": "2026-12-25T07:32:42+09:00",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "published": "2026-12-25T01:01:28+09:00",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "published": "2026-12-24T07:19:38+09:00",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "published": "2026-12-24T03:51:10+09:00",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "published": "2026-12-24T03:12:10+09:00",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "published": "2026-12-24T01:43:29+09:00",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "published": "2026-12-23T06:13:30+09:00",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+    }
+  ]
+}
