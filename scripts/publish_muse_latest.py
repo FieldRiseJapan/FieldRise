@@ -17,7 +17,7 @@ REMOTE = "refs/remotes/origin/main"
 MAIN = "refs/heads/main"
 MAX_BYTES = 45_000
 MAX_ATTEMPTS = 3
-IDS = rb"FR-MUSE-(?:WEEKLY-[0-9]{8}|MONTHLY-[0-9]{6}|[0-9]{8}-[0-9]{3})"
+IDS = rb"FR-MUSE-(?:WEEKLY-[0-9]{8}|MONTHLY-[0-9]{6})"
 MARKER = re.compile(rb"REPORT_ID: (" + IDS + rb")")
 RESERVED = re.compile(rb"^\s*(?:REPORT_ID\s*:|<!--\s*MUSE_LATEST_)", re.I)
 FRAME = re.compile(rb"<!-- MUSE_LATEST_V1 ([1-9][0-9]{0,4}) ([0-9a-f]{64}) -->\n")
@@ -48,7 +48,7 @@ def section_id(data):
 
 def decode(event, allowed):
     sender = str(event.get("sender", {}).get("id", ""))
-    if sender not in allowed or sender != os.environ.get("GITHUB_ACTOR_ID"):
+    if allowed != {"294176008"} or sender not in allowed or sender != os.environ.get("GITHUB_ACTOR_ID"):
         raise ValueError("dispatch actor is not authorized")
     if event.get("action") != "muse_latest_report_append_v1":
         raise ValueError("invalid dispatch event")
@@ -101,12 +101,31 @@ def ledger(data):
     return records
 
 
+def source_path(report_id):
+    fields = report_id.split("-")
+    cadence = fields[2].lower()
+    stamp = fields[3]
+    period = f"{stamp[:4]}-{stamp[4:6]}" + (f"-{stamp[6:8]}" if cadence == "weekly" else "")
+    return f"docs/muse/research/{cadence}/{period}_tiktok_jazz_{cadence}.md"
+
+
+def legacy_exists(previous, report_id):
+    # Historical sections predate the framed format. Do not duplicate their sources.
+    path = source_path(report_id).encode("ascii")
+    key = report_id.encode("ascii")
+    # Only inspect the unframed historical prefix, not newer framed summaries.
+    historical = previous.split(b"<!-- MUSE_LATEST_V1 ", 1)[0]
+    return key in historical or path in historical
+
+
 def append(previous, report_id, data):
     found = ledger(previous).get(report_id)
     if found is not None:
         if found != data:
             raise ValueError("report ID already has different content")
         return previous
+    if legacy_exists(previous, report_id):
+        raise ValueError("report already referenced in historical ledger; manual duplicate reconciliation required")
     separator = b"\n" if previous.endswith(b"\n") else b"\n\n"
     frame = f"<!-- MUSE_LATEST_V1 {len(data)} {digest(data)} -->\n".encode()
     return previous + (separator if previous else b"") + frame + data + END
@@ -157,6 +176,11 @@ def publish(report_id, data):
                 verify(REMOTE, acknowledged, report_id, data)
                 return
             before = read(REMOTE)
+            if not before:
+                raise ValueError("existing production ledger missing or empty")
+            source = git("show", f"{REMOTE}:{source_path(report_id)}").stdout
+            if source.splitlines()[0:1] != [f"REPORT_ID: {report_id}".encode("ascii")]:
+                raise ValueError("formal source report marker mismatch")
             after = append(before, report_id, data)
             if before == after:
                 verify(REMOTE, before, report_id, data)
