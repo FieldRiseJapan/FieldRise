@@ -1,0 +1,204 @@
+{
+  "collected_at": "2026-12-26T10:18:40.284100+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+      "published": "2026-12-26T08:00:00+09:00",
+      "summary": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+      "published": "2026-12-26T07:00:00+09:00",
+      "summary": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「AIが鉄砲なら、データは火薬と鉛」 元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+      "published": "2026-12-25T12:00:00+09:00",
+      "summary": "AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有しているだけ」の状態から抜け出すには何が必要か。AIST Solutions、みずほフィナンシャルグループ、日立ヴァンタラの3者の議論から探る。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "published": "2026-12-25T10:38:45+09:00",
+      "summary": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "published": "2026-12-25T10:04:20+09:00",
+      "summary": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "DeNAでさえ苦戦した 「AIで生まれた余力」、どう再配分するか問題を考える",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
+      "published": "2026-12-25T10:00:00+09:00",
+      "summary": "AIの活用で生まれた余力の振り向け先を尋ねた調査では、「既存業務の品質向上・高度化」が最多でした。余力が担当業務の中で使われていくと、企業には何が起きるのでしょうか。余力を経営資源として配分する考え方を筆者が提言します。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+      "published": "2026-12-25T09:10:01+09:00",
+      "summary": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
+      "published": "2026-12-25T08:30:00+09:00",
+      "summary": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "RTX 5060搭載ゲーミングPCが25万9800円！ 年末年始特価",
+      "url": "https://ascii.jp/elem/000/004/464/4464210/?rss",
+      "published": "2026-12-26T10:00:00+09:00",
+      "summary": "ソフマップは2027年1月3日まで「ゲーミングPC年末年始特価」を開催。RTX 5060とRyzen 5 7500F搭載モデルを25万9800円、RTX 5070とRyzen 7 7800X3D搭載モデルを35万9800円で販売する。ノートPCも特価対象となる。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "【今月の自作PCレシピ】ガチプレイヤーが選んだ「Path of Exile 2」向け最新ゲーミングPC",
+      "url": "https://ascii.jp/elem/000/004/462/4462560/?rss",
+      "published": "2026-12-26T10:00:00+09:00",
+      "summary": "秋葉原の主要パーツショップ店員に聞いたオススメパーツ構成を紹介。コスト重視の激安から、最新ゲームをヌルヌル表示でプレイできるゲーミング構成まで、さまざまなPC構成をお届けしよう。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "Googleフォトは使いにくい──ありがたいけどね。",
+      "url": "https://ascii.jp/elem/000/004/464/4464599/?rss",
+      "published": "2026-12-26T09:00:00+09:00",
+      "summary": "Googleフォトの写真、使いたいのに扱いにくいところがある――そんな不満から生まれたChrome拡張「HG3トレイ」。写真や動画の一コマを“仕事の机”のように並べ、X、note、Facebookへ自在に渡せる新しい写真の作業場を紹介します。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "もうバッテリー交換もできない iPhone XS Maxと6s Plus、アップルの正規修理が終了",
+      "url": "https://ascii.jp/elem/000/004/464/4464586/?rss",
+      "published": "2026-12-26T09:00:00+09:00",
+      "summary": "AppleがiPhone XS MaxとiPhone 6s Plusをオブソリート製品に追加。バッテリー交換や画面修理などの正規修理が終了した。中古で購入する際は、電池の状態と、販売店の保証を確認したい。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "チキン12個入りで1200円！ 今年最後の「とりの日」は3日間【本日から】",
+      "url": "https://ascii.jp/elem/000/004/464/4464511/?rss",
+      "published": "2026-12-26T08:30:00+09:00",
+      "summary": "bb.q CHICKENは12月26日～28日の3日間、「とりの日」を特別開催。人気チキン3種類とディップソース2種類が入った「トリオボックス」を1200円で販売します。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "ホンダ、米国で売るEVがなくなる？ GMとの27年の提携に幕",
+      "url": "https://ascii.jp/elem/000/004/464/4464584/?rss",
+      "published": "2026-12-26T07:00:00+09:00",
+      "summary": "ホンダと米GMが約27年にわたる提携に幕を下ろす。米国で2025年に約3万9000台を販売したEV「プロローグ」は12月末で生産を終了。燃料電池システムの共同生産も終え、ホンダは独自開発に切り替える。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "16型にRTX 5060！レノボ「Legion 7i Gen 10」は遊びも仕事も本気でいける1台",
+      "url": "https://ascii.jp/elem/000/004/464/4464153/?rss",
+      "published": "2026-12-26T07:00:00+09:00",
+      "summary": "ゲームも重い作業も、妥協せずに楽しみたい。そんな人にピッタリなのが、レノボの「Legion 7i Gen 10」だ。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "Core Ultra 7＆RTX 5080搭載PCが9万円引き！ パソコンショップSEVEN限定セール",
+      "url": "https://ascii.jp/elem/000/004/463/4463606/?rss",
+      "published": "2026-12-26T00:00:00+09:00",
+      "summary": "パソコンショップSEVENは、12月26日に24時間限定セールを開催する。ゲーミングPCやデスクトップPCなど全10商品が最大9万円オフ。Core Ultra 7 265KFとGeForce RTX 5080を搭載した「ZEFT Z55HS」は74万9800円（税抜）で販売する。対象商品はすべて送料無料。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "published": "2026-12-26T08:25:29+09:00",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published": "2026-12-25T07:32:42+09:00",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "published": "2026-12-25T01:01:28+09:00",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published": "2026-12-25T00:00:00+09:00",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "published": "2026-12-24T07:19:38+09:00",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "published": "2026-12-24T03:51:10+09:00",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "published": "2026-12-24T03:12:10+09:00",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "published": "2026-12-24T01:43:29+09:00",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+    }
+  ]
+}
