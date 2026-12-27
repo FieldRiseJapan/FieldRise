@@ -1,0 +1,16 @@
+{
+  "week": "2026-W52",
+  "idempotency_key": "fieldrise-market-2026-W52",
+  "kind": "reconciled_stop",
+  "status": "stopped_before_reservation",
+  "scheduled_date_jst": "2026-12-25",
+  "reconciled_date_jst": "2026-12-28",
+  "is_reservation": false,
+  "generation_calls_used": 0,
+  "clip_ids": [],
+  "retry_allowed": false,
+  "counts_for_generation_no": false,
+  "reason": "weekly_report_unavailable_at_run",
+  "source": "docs/muse/research/weekly/2026-12-21_tiktok_jazz_weekly.md",
+  "source_commit": "1f57e0026d3b23da4d8a8167e7803108a85f8983"
+}
