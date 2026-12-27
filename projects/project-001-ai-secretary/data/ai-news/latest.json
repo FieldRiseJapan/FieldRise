@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-26T10:18:40.284100+09:00",
+  "collected_at": "2026-12-27T09:55:55.033477+09:00",
   "total_items": 24,
   "errors": [
     {
@@ -8,6 +8,38 @@
     }
   ],
   "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+      "published": "2026-12-27T08:00:00+09:00",
+      "summary": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+      "published": "2026-12-27T08:00:00+09:00",
+      "summary": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+      "published": "2026-12-27T08:00:00+09:00",
+      "summary": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+      "published": "2026-12-27T08:00:00+09:00",
+      "summary": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。"
+    },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
@@ -41,100 +73,84 @@
       "summary": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。"
     },
     {
-      "source": "ITmedia AI+",
+      "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
-      "published": "2026-12-25T10:04:20+09:00",
-      "summary": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "lang": "ja",
-      "title": "DeNAでさえ苦戦した 「AIで生まれた余力」、どう再配分するか問題を考える",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
-      "published": "2026-12-25T10:00:00+09:00",
-      "summary": "AIの活用で生まれた余力の振り向け先を尋ねた調査では、「既存業務の品質向上・高度化」が最多でした。余力が担当業務の中で使われていくと、企業には何が起きるのでしょうか。余力を経営資源として配分する考え方を筆者が提言します。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "lang": "ja",
-      "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
-      "published": "2026-12-25T09:10:01+09:00",
-      "summary": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "lang": "ja",
-      "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
-      "published": "2026-12-25T08:30:00+09:00",
-      "summary": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。"
+      "title": "パソコンショップSEVENの年末セール、RTX 5080搭載ゲーミングPCが特価",
+      "url": "https://ascii.jp/elem/000/004/463/4463987/?rss",
+      "published": "2026-12-27T00:00:00+09:00",
+      "summary": "パソコンショップSEVENは、12月27日に24時間限定セールを開催する。Ryzen 9 9900XとGeForce RTX 5080を搭載した「ZEFT R62N」が10万円引きの88万9800円（税抜）に。ゲーミングPCやデスクトップPCなど全10商品を特価で販売する。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "RTX 5060搭載ゲーミングPCが25万9800円！ 年末年始特価",
-      "url": "https://ascii.jp/elem/000/004/464/4464210/?rss",
-      "published": "2026-12-26T10:00:00+09:00",
-      "summary": "ソフマップは2027年1月3日まで「ゲーミングPC年末年始特価」を開催。RTX 5060とRyzen 5 7500F搭載モデルを25万9800円、RTX 5070とRyzen 7 7800X3D搭載モデルを35万9800円で販売する。ノートPCも特価対象となる。"
+      "title": "いよいよ始まった「グラブルフェス2026」！注目の展示内容を一部紹介",
+      "url": "https://ascii.jp/elem/000/004/464/4464672/?rss",
+      "published": "2026-12-26T22:35:00+09:00",
+      "summary": "CygamesがiOS／Android／AndApp／ブラウザ（Mobage／GREE／DMM／Yahoo! JAPAN）でサービス中の『グランブルーファンタジー』のイベント「グラブルフェス2026」が2026年12月26日と27日の2日間に渡って開催。その会場の模様をお届け！"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "【今月の自作PCレシピ】ガチプレイヤーが選んだ「Path of Exile 2」向け最新ゲーミングPC",
-      "url": "https://ascii.jp/elem/000/004/462/4462560/?rss",
-      "published": "2026-12-26T10:00:00+09:00",
-      "summary": "秋葉原の主要パーツショップ店員に聞いたオススメパーツ構成を紹介。コスト重視の激安から、最新ゲームをヌルヌル表示でプレイできるゲーミング構成まで、さまざまなPC構成をお届けしよう。"
+      "title": "ワイヤレス全盛のいま、あえて有線！ Boseの「充電いらず」USB-C接続ノイキャンイヤホンが売れている",
+      "url": "https://ascii.jp/elem/000/004/464/4464142/?rss",
+      "published": "2026-12-26T21:30:00+09:00",
+      "summary": "ボーズの有線イヤホン「Bose Noise Cancelling Wired Earbuds」がAmazonで割引対象。参考価格16,500円から9％オフの15,000円で販売中。USB-C接続で充電不要ながら、ノイズキャンセリング機能を搭載する。過去1か月で1000点以上購入されており、イヤホンの充電を面倒に感じている人にもおすすめだ。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "Googleフォトは使いにくい──ありがたいけどね。",
-      "url": "https://ascii.jp/elem/000/004/464/4464599/?rss",
-      "published": "2026-12-26T09:00:00+09:00",
-      "summary": "Googleフォトの写真、使いたいのに扱いにくいところがある――そんな不満から生まれたChrome拡張「HG3トレイ」。写真や動画の一コマを“仕事の机”のように並べ、X、note、Facebookへ自在に渡せる新しい写真の作業場を紹介します。"
+      "title": "Core i7搭載の14型ノートPCが3万円オフ！ 16：10液晶で仕事も画像編集も快適に",
+      "url": "https://ascii.jp/elem/000/004/464/4464438/?rss",
+      "published": "2026-12-26T20:00:00+09:00",
+      "summary": "マウスコンピューターの14型ノートPC「mouse B4-I7U01SR-A」が冬の大感謝セールで3万円オフ。Core i7や16GBメモリーを搭載し、20万6800円から販売中です。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "もうバッテリー交換もできない iPhone XS Maxと6s Plus、アップルの正規修理が終了",
-      "url": "https://ascii.jp/elem/000/004/464/4464586/?rss",
-      "published": "2026-12-26T09:00:00+09:00",
-      "summary": "AppleがiPhone XS MaxとiPhone 6s Plusをオブソリート製品に追加。バッテリー交換や画面修理などの正規修理が終了した。中古で購入する際は、電池の状態と、販売店の保証を確認したい。"
+      "title": "ゲーミングPCを買うなら、所有欲を満たしてくれるデザインにもこだわろう！",
+      "url": "https://ascii.jp/elem/000/004/462/4462994/?rss",
+      "published": "2026-12-26T20:00:00+09:00",
+      "summary": "せっかくゲーミングPCを購入するなら、性能はもちろん、所有欲を満たしてくれるようなデザインにもこだわりたいところ。デスク周りの雰囲気をガラリと変えてくれそうな1台を紹介しよう。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "チキン12個入りで1200円！ 今年最後の「とりの日」は3日間【本日から】",
-      "url": "https://ascii.jp/elem/000/004/464/4464511/?rss",
-      "published": "2026-12-26T08:30:00+09:00",
-      "summary": "bb.q CHICKENは12月26日～28日の3日間、「とりの日」を特別開催。人気チキン3種類とディップソース2種類が入った「トリオボックス」を1200円で販売します。"
+      "title": "アイドルの本音が知りたいなら必見！ 「石田萌依の萌えドル放送局！ vol.3」開催",
+      "url": "https://ascii.jp/elem/000/004/462/4462975/?rss",
+      "published": "2026-12-26T19:00:00+09:00",
+      "summary": "ソフマップAKIBA アミューズメント館のトークショー「石田萌依の萌えドル放送局！ vol.3」が12月17日に開催され、石田萌依さん、神楽らん。さん、胡桃めるさん、小枝夢萌さん、さぁやちゃん、桜羽のえるさん、篠原ののかさんの7人が登場した。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "ホンダ、米国で売るEVがなくなる？ GMとの27年の提携に幕",
-      "url": "https://ascii.jp/elem/000/004/464/4464584/?rss",
-      "published": "2026-12-26T07:00:00+09:00",
-      "summary": "ホンダと米GMが約27年にわたる提携に幕を下ろす。米国で2025年に約3万9000台を販売したEV「プロローグ」は12月末で生産を終了。燃料電池システムの共同生産も終え、ホンダは独自開発に切り替える。"
+      "title": "ORICO、MagSafe対応磁気カードリーダーを発表--SD/TF 3.0デュアル同時読み取り最大104MB/s・ProRes動画直接保存・100W PD充電・幅広い互換性で創作効率を強力サポート",
+      "url": "https://ascii.jp/elem/000/004/464/4464684/?rss",
+      "published": "2026-12-26T18:12:39+09:00",
+      "summary": "ORICO、MagSafe対応磁気カードリーダーを発表--SD/TF 3.0デュアル同時読み取り最大104MB/s・ProRes動画直接保存・100W PD充電・幅広い互換性で創作効率を強力サポート"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "16型にRTX 5060！レノボ「Legion 7i Gen 10」は遊びも仕事も本気でいける1台",
-      "url": "https://ascii.jp/elem/000/004/464/4464153/?rss",
-      "published": "2026-12-26T07:00:00+09:00",
-      "summary": "ゲームも重い作業も、妥協せずに楽しみたい。そんな人にピッタリなのが、レノボの「Legion 7i Gen 10」だ。"
+      "title": "日本コロムビアグループ、魔暦28（2026）年12月17日（木）配信シングル聖飢魔II『押忍-Os-』の全編生成AI活用MVを制作",
+      "url": "https://ascii.jp/elem/000/004/464/4464685/?rss",
+      "published": "2026-12-26T18:00:00+09:00",
+      "summary": "日本コロムビアグループ、魔暦28（2026）年12月17日（木）配信シングル聖飢魔II『押忍-Os-』の全編生成AI活用MVを制作"
     },
     {
-      "source": "ASCII.jp AI",
-      "lang": "ja",
-      "title": "Core Ultra 7＆RTX 5080搭載PCが9万円引き！ パソコンショップSEVEN限定セール",
-      "url": "https://ascii.jp/elem/000/004/463/4463606/?rss",
-      "published": "2026-12-26T00:00:00+09:00",
-      "summary": "パソコンショップSEVENは、12月26日に24時間限定セールを開催する。ゲーミングPCやデスクトップPCなど全10商品が最大9万円オフ。Core Ultra 7 265KFとGeForce RTX 5080を搭載した「ZEFT Z55HS」は74万9800円（税抜）で販売する。対象商品はすべて送料無料。"
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "published": "2026-12-27T06:30:32+09:00",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published": "2026-12-27T03:25:12+09:00",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
     },
     {
       "source": "TechCrunch AI",
@@ -183,22 +199,6 @@
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "published": "2026-12-24T03:51:10+09:00",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e"
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "published": "2026-12-24T03:12:10+09:00",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "published": "2026-12-24T01:43:29+09:00",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
     }
   ]
 }

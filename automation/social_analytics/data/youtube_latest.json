@@ -1,6 +1,6 @@
 {
   "platform": "youtube",
-  "captured_at": "2026-12-26T01:18:50+00:00",
+  "captured_at": "2026-12-27T00:56:07+00:00",
   "source": "YouTube Data API public channel statistics via API key",
   "account": {
     "channel_url": "https://www.youtube.com/channel/UCHmI-5eV-xPLSVtcO8QOd7A",
@@ -182,7 +182,7 @@
     {
       "id": "y7uqHSYFcg4",
       "title": "Fly! first　#jazzfusion #jazzEDM",
-      "views": 258,
+      "views": 259,
       "age_label": "2024-09-23T02:45:46Z",
       "category": "edm"
     },
