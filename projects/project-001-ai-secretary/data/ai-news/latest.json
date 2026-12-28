@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-27T09:55:55.033477+09:00",
+  "collected_at": "2026-12-28T10:20:18.872896+09:00",
   "total_items": 24,
   "errors": [
     {
@@ -11,130 +11,154 @@
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
-      "published": "2026-12-27T08:00:00+09:00",
-      "summary": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。"
+      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+      "published": "2026-12-28T08:00:00+09:00",
+      "summary": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
-      "published": "2026-12-27T08:00:00+09:00",
-      "summary": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。"
+      "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+      "published": "2026-12-28T08:00:00+09:00",
+      "summary": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
-      "published": "2026-12-27T08:00:00+09:00",
-      "summary": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。"
+      "title": "九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
+      "published": "2026-12-28T08:00:00+09:00",
+      "summary": "Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷が増していた九州電力。約1万6000人が使う環境の管理を自動化し、利用申請への対応にかかる管理者の作業時間を月80時間から20時間に減らした。どの作業を、どのように自動化したのか。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
-      "published": "2026-12-27T08:00:00+09:00",
-      "summary": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。"
+      "title": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
+      "published": "2026-12-28T08:00:00+09:00",
+      "summary": "2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
-      "published": "2026-12-26T08:00:00+09:00",
-      "summary": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。"
+      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+      "published": "2026-12-28T07:58:56+09:00",
+      "summary": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
-      "published": "2026-12-26T07:00:00+09:00",
-      "summary": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。"
+      "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+      "published": "2026-12-28T07:00:00+09:00",
+      "summary": "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "「AIが鉄砲なら、データは火薬と鉛」 元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
-      "published": "2026-12-25T12:00:00+09:00",
-      "summary": "AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有しているだけ」の状態から抜け出すには何が必要か。AIST Solutions、みずほフィナンシャルグループ、日立ヴァンタラの3者の議論から探る。"
+      "title": "キリンビール、“SQL頼み”の購買分析を転換 商談中にAIが答える仕組みへ",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/",
+      "published": "2026-12-28T07:00:00+09:00",
+      "summary": "データはあっても、商談中に使えなければ提案には生かしにくい。キリンビールは、専門担当者への分析依頼に頼っていた営業現場を変え、AIを使った即時分析を可能にした。"
     },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
-      "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
-      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
-      "published": "2026-12-25T10:38:45+09:00",
-      "summary": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。"
+      "title": "ふるさと納税も「サイト離れ」に備える 電算がMCP対応を進めた理由",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
+      "published": "2026-12-28T07:00:00+09:00",
+      "summary": "後納型ふるさと納税サービス「あとふる」を手掛ける電算は、MCPに対応し、外部のAIアシスタントから機能を呼び出せるようにした。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "パソコンショップSEVENの年末セール、RTX 5080搭載ゲーミングPCが特価",
-      "url": "https://ascii.jp/elem/000/004/463/4463987/?rss",
-      "published": "2026-12-27T00:00:00+09:00",
-      "summary": "パソコンショップSEVENは、12月27日に24時間限定セールを開催する。Ryzen 9 9900XとGeForce RTX 5080を搭載した「ZEFT R62N」が10万円引きの88万9800円（税抜）に。ゲーミングPCやデスクトップPCなど全10商品を特価で販売する。"
+      "title": "10のグラフで振り返るAIの2026年／今年「やらかした」テクノロジー6選",
+      "url": "https://ascii.jp/elem/000/004/464/4464710/?rss",
+      "published": "2026-12-28T09:00:00+09:00",
+      "summary": "世界最先端のテクノロジー情報をお届けするグローバルメディア「MITテクノロジーレビュー」から、ビジネスに役立つ注目のテック企業の最新動向、イノベーションにつながる最新の研究内容をピックアップして紹介します。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "いよいよ始まった「グラブルフェス2026」！注目の展示内容を一部紹介",
-      "url": "https://ascii.jp/elem/000/004/464/4464672/?rss",
-      "published": "2026-12-26T22:35:00+09:00",
-      "summary": "CygamesがiOS／Android／AndApp／ブラウザ（Mobage／GREE／DMM／Yahoo! JAPAN）でサービス中の『グランブルーファンタジー』のイベント「グラブルフェス2026」が2026年12月26日と27日の2日間に渡って開催。その会場の模様をお届け！"
+      "title": "予算5万円以下、パラパラブック工房の作り方",
+      "url": "https://ascii.jp/elem/000/004/464/4464625/?rss",
+      "published": "2026-12-28T09:00:00+09:00",
+      "summary": "小学校の職員室の奥にあった、あの「触ってはいけない」機械に憧れたことはありませんか。裁断機、カラー印刷対応プリンター、強力ホチキスまでそろえ、自宅で“パラパラブック出版社”を立ち上げた筆者。試行錯誤の末にたどり着いた、紙と印刷と工作の快楽を語る。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "ワイヤレス全盛のいま、あえて有線！ Boseの「充電いらず」USB-C接続ノイキャンイヤホンが売れている",
-      "url": "https://ascii.jp/elem/000/004/464/4464142/?rss",
-      "published": "2026-12-26T21:30:00+09:00",
-      "summary": "ボーズの有線イヤホン「Bose Noise Cancelling Wired Earbuds」がAmazonで割引対象。参考価格16,500円から9％オフの15,000円で販売中。USB-C接続で充電不要ながら、ノイズキャンセリング機能を搭載する。過去1か月で1000点以上購入されており、イヤホンの充電を面倒に感じている人にもおすすめだ。"
+      "title": "議事録、面接ログ、顧客の声 サイロ化する音声データがもったいない",
+      "url": "https://ascii.jp/elem/000/004/464/4464619/?rss",
+      "published": "2026-12-28T09:00:00+09:00",
+      "summary": "せっかくデジタル化された音声データがサイロ化されていないだろうか？"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "Core i7搭載の14型ノートPCが3万円オフ！ 16：10液晶で仕事も画像編集も快適に",
-      "url": "https://ascii.jp/elem/000/004/464/4464438/?rss",
-      "published": "2026-12-26T20:00:00+09:00",
-      "summary": "マウスコンピューターの14型ノートPC「mouse B4-I7U01SR-A」が冬の大感謝セールで3万円オフ。Core i7や16GBメモリーを搭載し、20万6800円から販売中です。"
+      "title": "業務SaaSのMCP活用最前線 Salesforce、Slack、kintoneから会計・ERPまで",
+      "url": "https://ascii.jp/elem/000/004/464/4464613/?rss",
+      "published": "2026-12-28T09:00:00+09:00",
+      "summary": "生成AIを単なるチャットツールにとどめず、社内の業務システムと直接つないで実務を任せるための標準規格「MCP（Model Context Protocol）」が急速に広がっている。2024年11月にAnthropicがMCPを公開して以降、ClaudeやChatGPT、Microsoft CopilotといったAIツールから各種SaaSやデータベースへ直接接続する動きが加速してきた。 こうした中、"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "ゲーミングPCを買うなら、所有欲を満たしてくれるデザインにもこだわろう！",
-      "url": "https://ascii.jp/elem/000/004/462/4462994/?rss",
-      "published": "2026-12-26T20:00:00+09:00",
-      "summary": "せっかくゲーミングPCを購入するなら、性能はもちろん、所有欲を満たしてくれるようなデザインにもこだわりたいところ。デスク周りの雰囲気をガラリと変えてくれそうな1台を紹介しよう。"
+      "title": "【Tripo Maker Tour Japan 第一弾】静岡・用宗で生成AI×3Dプリンターによるオリジナルフィギュアづくりワークショップを2027年1月10日に開催！",
+      "url": "https://ascii.jp/elem/000/004/464/4464747/?rss",
+      "published": "2026-12-28T08:00:00+09:00",
+      "summary": "【Tripo Maker Tour Japan 第一弾】静岡・用宗で生成AI×3Dプリンターによるオリジナルフィギュアづくりワークショップを2027年1月10日に開催！"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "アイドルの本音が知りたいなら必見！ 「石田萌依の萌えドル放送局！ vol.3」開催",
-      "url": "https://ascii.jp/elem/000/004/462/4462975/?rss",
-      "published": "2026-12-26T19:00:00+09:00",
-      "summary": "ソフマップAKIBA アミューズメント館のトークショー「石田萌依の萌えドル放送局！ vol.3」が12月17日に開催され、石田萌依さん、神楽らん。さん、胡桃めるさん、小枝夢萌さん、さぁやちゃん、桜羽のえるさん、篠原ののかさんの7人が登場した。"
+      "title": "キャリアボット、中村学園大学で実証実験を重ねた「ES作成AIサポート」を刷新し本格導入",
+      "url": "https://ascii.jp/elem/000/004/464/4464737/?rss",
+      "published": "2026-12-28T08:00:00+09:00",
+      "summary": "キャリアボット、中村学園大学で実証実験を重ねた「ES作成AIサポート」を刷新し本格導入"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "ORICO、MagSafe対応磁気カードリーダーを発表--SD/TF 3.0デュアル同時読み取り最大104MB/s・ProRes動画直接保存・100W PD充電・幅広い互換性で創作効率を強力サポート",
-      "url": "https://ascii.jp/elem/000/004/464/4464684/?rss",
-      "published": "2026-12-26T18:12:39+09:00",
-      "summary": "ORICO、MagSafe対応磁気カードリーダーを発表--SD/TF 3.0デュアル同時読み取り最大104MB/s・ProRes動画直接保存・100W PD充電・幅広い互換性で創作効率を強力サポート"
+      "title": "スマホで撮った愛車の動画も応募可能。世界73の国と地域から500作品以上が集まる日本発の自動車映画祭、1月1日から作品募集",
+      "url": "https://ascii.jp/elem/000/004/464/4464736/?rss",
+      "published": "2026-12-28T08:00:00+09:00",
+      "summary": "スマホで撮った愛車の動画も応募可能。世界73の国と地域から500作品以上が集まる日本発の自動車映画祭、1月1日から作品募集"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "日本コロムビアグループ、魔暦28（2026）年12月17日（木）配信シングル聖飢魔II『押忍-Os-』の全編生成AI活用MVを制作",
-      "url": "https://ascii.jp/elem/000/004/464/4464685/?rss",
-      "published": "2026-12-26T18:00:00+09:00",
-      "summary": "日本コロムビアグループ、魔暦28（2026）年12月17日（木）配信シングル聖飢魔II『押忍-Os-』の全編生成AI活用MVを制作"
+      "title": "「公式の暗記」だけでは共通テスト物理は解けない。正答率12.5％の問題を最難関大学受験専門塾・厚胤塾が解説",
+      "url": "https://ascii.jp/elem/000/004/464/4464731/?rss",
+      "published": "2026-12-28T08:00:00+09:00",
+      "summary": "「公式の暗記」だけでは共通テスト物理は解けない。正答率12.5％の問題を最難関大学受験専門塾・厚胤塾が解説"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published": "2026-12-28T07:15:00+09:00",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published": "2026-12-28T04:32:22+09:00",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "published": "2026-12-28T02:00:00+09:00",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
     },
     {
       "source": "TechCrunch AI",
@@ -175,30 +199,6 @@
       "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "published": "2026-12-25T01:01:28+09:00",
       "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "published": "2026-12-25T00:00:00+09:00",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "published": "2026-12-24T07:19:38+09:00",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "published": "2026-12-24T03:51:10+09:00",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e"
     }
   ]
 }

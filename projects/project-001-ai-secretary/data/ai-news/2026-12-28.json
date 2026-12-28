@@ -1,0 +1,204 @@
+{
+  "collected_at": "2026-12-28T10:20:18.872896+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+      "published": "2026-12-28T08:00:00+09:00",
+      "summary": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+      "published": "2026-12-28T08:00:00+09:00",
+      "summary": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
+      "published": "2026-12-28T08:00:00+09:00",
+      "summary": "Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷が増していた九州電力。約1万6000人が使う環境の管理を自動化し、利用申請への対応にかかる管理者の作業時間を月80時間から20時間に減らした。どの作業を、どのように自動化したのか。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
+      "published": "2026-12-28T08:00:00+09:00",
+      "summary": "2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+      "published": "2026-12-28T07:58:56+09:00",
+      "summary": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+      "published": "2026-12-28T07:00:00+09:00",
+      "summary": "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "キリンビール、“SQL頼み”の購買分析を転換 商談中にAIが答える仕組みへ",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/",
+      "published": "2026-12-28T07:00:00+09:00",
+      "summary": "データはあっても、商談中に使えなければ提案には生かしにくい。キリンビールは、専門担当者への分析依頼に頼っていた営業現場を変え、AIを使った即時分析を可能にした。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "ふるさと納税も「サイト離れ」に備える 電算がMCP対応を進めた理由",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
+      "published": "2026-12-28T07:00:00+09:00",
+      "summary": "後納型ふるさと納税サービス「あとふる」を手掛ける電算は、MCPに対応し、外部のAIアシスタントから機能を呼び出せるようにした。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "10のグラフで振り返るAIの2026年／今年「やらかした」テクノロジー6選",
+      "url": "https://ascii.jp/elem/000/004/464/4464710/?rss",
+      "published": "2026-12-28T09:00:00+09:00",
+      "summary": "世界最先端のテクノロジー情報をお届けするグローバルメディア「MITテクノロジーレビュー」から、ビジネスに役立つ注目のテック企業の最新動向、イノベーションにつながる最新の研究内容をピックアップして紹介します。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "予算5万円以下、パラパラブック工房の作り方",
+      "url": "https://ascii.jp/elem/000/004/464/4464625/?rss",
+      "published": "2026-12-28T09:00:00+09:00",
+      "summary": "小学校の職員室の奥にあった、あの「触ってはいけない」機械に憧れたことはありませんか。裁断機、カラー印刷対応プリンター、強力ホチキスまでそろえ、自宅で“パラパラブック出版社”を立ち上げた筆者。試行錯誤の末にたどり着いた、紙と印刷と工作の快楽を語る。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "議事録、面接ログ、顧客の声 サイロ化する音声データがもったいない",
+      "url": "https://ascii.jp/elem/000/004/464/4464619/?rss",
+      "published": "2026-12-28T09:00:00+09:00",
+      "summary": "せっかくデジタル化された音声データがサイロ化されていないだろうか？"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "業務SaaSのMCP活用最前線 Salesforce、Slack、kintoneから会計・ERPまで",
+      "url": "https://ascii.jp/elem/000/004/464/4464613/?rss",
+      "published": "2026-12-28T09:00:00+09:00",
+      "summary": "生成AIを単なるチャットツールにとどめず、社内の業務システムと直接つないで実務を任せるための標準規格「MCP（Model Context Protocol）」が急速に広がっている。2024年11月にAnthropicがMCPを公開して以降、ClaudeやChatGPT、Microsoft CopilotといったAIツールから各種SaaSやデータベースへ直接接続する動きが加速してきた。 こうした中、"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "【Tripo Maker Tour Japan 第一弾】静岡・用宗で生成AI×3Dプリンターによるオリジナルフィギュアづくりワークショップを2027年1月10日に開催！",
+      "url": "https://ascii.jp/elem/000/004/464/4464747/?rss",
+      "published": "2026-12-28T08:00:00+09:00",
+      "summary": "【Tripo Maker Tour Japan 第一弾】静岡・用宗で生成AI×3Dプリンターによるオリジナルフィギュアづくりワークショップを2027年1月10日に開催！"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "キャリアボット、中村学園大学で実証実験を重ねた「ES作成AIサポート」を刷新し本格導入",
+      "url": "https://ascii.jp/elem/000/004/464/4464737/?rss",
+      "published": "2026-12-28T08:00:00+09:00",
+      "summary": "キャリアボット、中村学園大学で実証実験を重ねた「ES作成AIサポート」を刷新し本格導入"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "スマホで撮った愛車の動画も応募可能。世界73の国と地域から500作品以上が集まる日本発の自動車映画祭、1月1日から作品募集",
+      "url": "https://ascii.jp/elem/000/004/464/4464736/?rss",
+      "published": "2026-12-28T08:00:00+09:00",
+      "summary": "スマホで撮った愛車の動画も応募可能。世界73の国と地域から500作品以上が集まる日本発の自動車映画祭、1月1日から作品募集"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "「公式の暗記」だけでは共通テスト物理は解けない。正答率12.5％の問題を最難関大学受験専門塾・厚胤塾が解説",
+      "url": "https://ascii.jp/elem/000/004/464/4464731/?rss",
+      "published": "2026-12-28T08:00:00+09:00",
+      "summary": "「公式の暗記」だけでは共通テスト物理は解けない。正答率12.5％の問題を最難関大学受験専門塾・厚胤塾が解説"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published": "2026-12-28T07:15:00+09:00",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published": "2026-12-28T04:32:22+09:00",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "published": "2026-12-28T02:00:00+09:00",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "published": "2026-12-27T06:30:32+09:00",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published": "2026-12-27T03:25:12+09:00",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "published": "2026-12-26T08:25:29+09:00",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published": "2026-12-25T07:32:42+09:00",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "published": "2026-12-25T01:01:28+09:00",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+    }
+  ]
+}
