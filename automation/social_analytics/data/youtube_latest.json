@@ -1,6 +1,6 @@
 {
   "platform": "youtube",
-  "captured_at": "2026-12-28T01:20:30+00:00",
+  "captured_at": "2026-12-29T03:46:25+00:00",
   "source": "YouTube Data API public channel statistics via API key",
   "account": {
     "channel_url": "https://www.youtube.com/channel/UCHmI-5eV-xPLSVtcO8QOd7A",
@@ -91,7 +91,7 @@
     {
       "id": "W8J6ksdA-Xc",
       "title": "Centennial Love　#music #snow #winter #lovesong",
-      "views": 933,
+      "views": 934,
       "age_label": "2024-11-04T12:36:33Z",
       "category": "winter"
     },
@@ -168,7 +168,7 @@
     {
       "id": "BJUp4hV2Ms8",
       "title": "Snow Bunny　#music #snow #bunnygirl",
-      "views": 78,
+      "views": 79,
       "age_label": "2024-09-25T13:53:09Z",
       "category": "winter"
     },
