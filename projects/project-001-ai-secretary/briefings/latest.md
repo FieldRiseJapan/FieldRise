@@ -1,6 +1,6 @@
-# 2026-12-29（火）朝の定時報告
+# 2026-12-30（水）朝の定時報告
 
-**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 12:46 JST
+**FieldRise AI協働本部 COO・秘書の桃花です。** | **生成時刻**: 10:55 JST
 
 ---
 
@@ -16,14 +16,11 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 | 日付 | 天気 | 最高/最低気温 | 降水量 | 降水確率 | 最大風速 |
 |---|---|---|---|---|---|
-| 2026-12-29（火） | 霧雨（弱） | 9.4°C / 3.2°C | 0.1mm | 96% | 15.6km/h |
-| 2026-12-30（水） | 曇り | 8.8°C / 0.8°C | 0.0mm | 0% | 9.8km/h |
-| 2026-12-31（木） | にわか雨 | 10.9°C / 2.8°C | 12.83mm | 100% | 12.5km/h |
-| 2027-01-01（金） | にわか雪（弱） | 8.5°C / 2.6°C | 4.5mm | 98% | 38.2km/h |
-| 2027-01-02（土） | 霧雨 | 5.9°C / 2.5°C | 2.0mm | 68% | 29.7km/h |
-
-**【農業アラート】**
-- 降水確率70%以上。屋外作業の予定調整をおすすめします。
+| 2026-12-30（水） | 曇り | 8.6°C / 0.2°C | 0.0mm | 0% | 9.5km/h |
+| 2026-12-31（木） | 雨 | 9.5°C / 3.9°C | 10.7mm | 100% | 11.9km/h |
+| 2027-01-01（金） | 霧雨（弱） | 10.2°C / 1.5°C | 0.7mm | 63% | 28.2km/h |
+| 2027-01-02（土） | 霧雨（弱） | 6.7°C / 1.8°C | 1.4mm | 61% | 28.8km/h |
+| 2027-01-03（日） | 霧雨（弱） | 5.6°C / 2.6°C | 0.3mm | 65% | 23.6km/h |
 
 
 ---
@@ -32,21 +29,21 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 
 **国内AIニュース**
 
-- [AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も](https://www.itmedia.co.jp/news/article/2612/29/2000004459/) — ITmedia AI+
-- [「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明](https://www.itmedia.co.jp/news/article/2612/29/2000004472/) — ITmedia AI+
-- [「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか](https://www.itmedia.co.jp/business/articles/2612/29/news014.html) — ITmedia AI+
-- [2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る](https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/) — ITmedia AI+
-- [中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明](https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html) — ITmedia AI+
-- [ダイキン「問い合わせ仕分け」に限界 年間4000件をオラクルのAIでどうさばく？](https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/) — ITmedia AI+
+- [米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で](https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/) — ITmedia AI+
+- [半導体でかせぐ企業たち ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】](https://www.itmedia.co.jp/business/articles/2612/30/news017.html) — ITmedia AI+
+- [ロボットが“空気”を読む!? 富士通が描く「空間を理解するフィジカルAI」の正体](https://www.itmedia.co.jp/business/articles/2612/30/news007.html) — ITmedia AI+
+- [【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説](https://www.itmedia.co.jp/business/articles/2612/30/news001.html) — ITmedia AI+
+- [結局、「M365 Copilot」は元が取れるのか？ 2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】](https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html) — ITmedia AI+
+- [Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出](https://www.itmedia.co.jp/news/article/2612/30/2000004477/) — ITmedia AI+
 
 **海外AIニュース**
 
+- [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/) — TechCrunch AI
+- [We dug, we pestered, we published: our favorite scoops of 2026](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/) — TechCrunch AI
+- [XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/) — TechCrunch AI
+- [Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/) — TechCrunch AI
+- [AI will get cheaper to use, and pricier to build, in 2027](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/) — TechCrunch AI
 - [AI’s gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/) — TechCrunch AI
-- [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/) — TechCrunch AI
-- [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/) — TechCrunch AI
-- [Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/) — TechCrunch AI
-- [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/) — TechCrunch AI
-- [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/) — TechCrunch AI
 
 
 ---
@@ -65,7 +62,7 @@ https://fieldrisejapan.github.io/FieldRise/ai-control-dashboard/
 ## 4. 本日のワンポイントコメント
 
 🌾 **農業**
-雨の予報です。屋外作業の予定調整をおすすめします。
+良好な天気が予想されます。農作業を進めるのに適した一日です。
 
 🎵 **音楽**
 朝です。Cafeシリーズのコンセプト整理に集中するのに適した時間帯です。
