@@ -1,0 +1,204 @@
+{
+  "collected_at": "2026-12-31T10:45:24.461427+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+      "published": "2026-12-31T10:00:00+09:00",
+      "summary": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspark」のサービスごと試した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+      "published": "2026-12-31T09:23:52+09:00",
+      "summary": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+      "published": "2026-12-31T08:00:00+09:00",
+      "summary": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+      "published": "2026-12-31T08:00:00+09:00",
+      "summary": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+      "published": "2026-12-30T09:00:20+09:00",
+      "summary": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "半導体でかせぐ企業たち ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+      "published": "2026-12-30T08:00:00+09:00",
+      "summary": "AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "ロボットが“空気”を読む!? 富士通が描く「空間を理解するフィジカルAI」の正体",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+      "published": "2026-12-30T08:00:00+09:00",
+      "summary": "AIをロボットや車両などに組み込み、現実世界で動かすフィジカルAIへの関心が急速に高まっている。富士通の時田隆仁社長は「ロボットが人に応じて振る舞う技術を、あらゆる産業に展開することが重要」と話す。フィジカルAIが直面する本質的な課題と、富士通が描く展望を見ていく。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+      "published": "2026-12-30T08:00:00+09:00",
+      "summary": "2026年は「AI」が大きな話題となった。2027年は、どのようなテクノロジーが注目されるのか。OpenAIやSpaceXに出資してきた米投資家が「10のキーワード」を解説する。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "安いイヤホン＝妥協、はもう古い！ 欲しい機能が全部詰まったコスパ機「SOUNDPEATS Air6 Pro」を試してみた",
+      "url": "https://ascii.jp/elem/000/004/465/4465201/?rss",
+      "published": "2026-12-31T10:30:00+09:00",
+      "summary": "「種類が多すぎてどれを買えばいいか分からない…」という方は必見！ 1万円台前半で強力ノイキャンからハイレゾまで“欲しい機能”が全部入り。イヤホン選びの正解と言える「SOUNDPEATS Air6 Pro」を徹底レビューします。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "このド派手ヘッドホン欲しいでしょ！ Nothingならではの透明デザインが魅力的すぎる1台を実際に着けてみた",
+      "url": "https://ascii.jp/elem/000/004/465/4465200/?rss",
+      "published": "2026-12-31T10:00:00+09:00",
+      "summary": "中身が透けるガラス張りのイヤーカップが目を引く、Nothingの最上位モデル「Headphone (1) Pro」の実機レビューです。3つのドライバーと「Flat EQ」による素直な音質、強力なノイズキャンセリングを備え、派手な外観と本格的な原音再生のギャップが魅力の1台です。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "【CD再評価/ブーム】ディスク捨てられない民は注目！ 2万円台で全部入りのCDラジオ",
+      "url": "https://ascii.jp/elem/000/004/465/4465199/?rss",
+      "published": "2026-12-31T09:30:00+09:00",
+      "summary": "FIIOのサブブランドから登場した「Snowsky BEAT BOX」の実機レビューです。約2.2万円で2.1chスピーカー、LDAC対応Bluetooth、FMラジオ、PC不要のCDリッピングまで凝縮。ジャケ飾りも楽しめ、棚に眠るCDを“ときどき”聴きたい人に最適な1台です。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "復刻したソニーのヘッドホン、平成生まれの俺もめっちゃ好き!! 初代ウォークマン同時発売",
+      "url": "https://ascii.jp/elem/000/004/465/4465198/?rss",
+      "published": "2026-12-31T09:00:00+09:00",
+      "summary": "受注開始直後から大人気で、お届け遅延のお知らせが出たほど注目を集めたヘッドホンが、ソニーの「MDR-3R」。初代ウォークマンと同時発売の、伝説のヘッドホンが現代に復活です！"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "Core Ultra 5 322搭載マシンなどが特価に！ FMVが「新春！福袋セール」",
+      "url": "https://ascii.jp/elem/000/004/465/4465035/?rss",
+      "published": "2026-12-31T09:00:00+09:00",
+      "summary": "FMVパソコン通販サイト「FMV Store」では、「新春！福袋セール」を開催中。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "FMVが「新春！福袋セール」を実施中！ Core Ultra 5 322搭載ノートPCが、特別価格！",
+      "url": "https://ascii.jp/elem/000/004/465/4465032/?rss",
+      "published": "2026-12-31T08:00:00+09:00",
+      "summary": "FMVパソコン通販サイト「FMV Store」では、「新春！福袋セール」を開催中。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "編集・運営メンバーが選ぶ、この10年の個人的ベスト記事34本",
+      "url": "https://ascii.jp/elem/000/004/465/4465205/?rss",
+      "published": "2026-12-31T06:54:20+09:00",
+      "summary": "MITテクノロジーレビュー［日本版］は2026年10月、創刊10周年を迎えた。これまでに公開した記事は約1万本。その中から編集・運営に携わる6人のメンバーが、いまも記憶に残る記事を個人的な視点で選んだ。年末年始の読書のお供に、気になる1本を見つけてほしい。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "見えない光が室内の空気を安全に？ 期待集まるファーUVCの実力",
+      "url": "https://ascii.jp/elem/000/004/465/4465206/?rss",
+      "published": "2026-12-31T06:39:49+09:00",
+      "summary": "従来の殺菌用紫外線より皮膚や目を傷つけにくい「ファーUVC」のランプは、人が過ごす部屋の空気から病原体を取り除ける可能性があり、すでに製品化されている。ただ、実際の建物での効果をめぐって科学者の見方は分かれており、オゾンの発生などの懸念も残る。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "published": "2026-12-31T00:27:00+09:00",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "published": "2026-12-30T09:02:26+09:00",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "published": "2026-12-30T08:23:56+09:00",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published": "2026-12-30T05:15:00+09:00",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "published": "2026-12-30T01:05:00+09:00",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "published": "2026-12-30T00:45:00+09:00",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "published": "2026-12-29T07:30:28+09:00",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "published": "2026-12-29T06:27:00+09:00",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+    }
+  ]
+}
