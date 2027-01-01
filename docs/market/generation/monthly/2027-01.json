@@ -1,0 +1,23 @@
+{
+  "status": "reserved",
+  "series": "MARKET月次",
+  "generation_no": 1,
+  "requested_at_jst": "2027-01-01T09:40:41+09:00",
+  "title": "2027-01-01 0940 MARKET月次 第001回",
+  "model": "v6.1",
+  "idempotency_key": "fieldrise-market-monthly-2027-01",
+  "instrumental": true,
+  "style": "Original instrumental cafe jazz, 50 BPM, about 180 seconds. Start immediately with warm upright bass alone for two seconds. Then introduce soft felt piano, a short rising question and a lower answering chord, plenty of rests between phrases. Quiet brushes later. Keep the middle register open for narration over reading and product videos. Avoid busy runs and repeated strikes. Intimate dry room, steady dynamics. Return to the opening harmony in the final eight bars and leave room for the bass pickup to loop naturally.",
+  "negative_style": "vocals, spoken words, claps, handclaps, rhythmic clapping, clap percussion, finger snaps, crowd noise, abrupt cuts, opening silence, applause",
+  "duration": 180,
+  "duration_guidance": true,
+  "duration_strict": false,
+  "controls": {
+    "variety": 0
+  },
+  "max_mode": false,
+  "reason": "12月の読書・商品説明用途に合わせて発話の余白を優先。50 BPMは休符を長く取る仮説。72 BPM対照案と92 BPMのボサノバ案も比較。",
+  "market_sha": "e5fc5ca4d211e815352cb29df02f19d1046d0370",
+  "checks": "3 proposals + final passed, exit 0",
+  "clips": []
+}
