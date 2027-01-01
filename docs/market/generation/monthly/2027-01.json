@@ -1,5 +1,5 @@
 {
-  "status": "reserved",
+  "status": "accepted",
   "series": "MARKET月次",
   "generation_no": 1,
   "requested_at_jst": "2027-01-01T09:40:41+09:00",
@@ -19,5 +19,14 @@
   "reason": "12月の読書・商品説明用途に合わせて発話の余白を優先。50 BPMは休符を長く取る仮説。72 BPM対照案と92 BPMのボサノバ案も比較。",
   "market_sha": "e5fc5ca4d211e815352cb29df02f19d1046d0370",
   "checks": "3 proposals + final passed, exit 0",
-  "clips": []
+  "clips": [
+    {
+      "take": "A",
+      "id": "60b921e0-a16f-43b1-bbe1-435b818ebde6"
+    },
+    {
+      "take": "B",
+      "id": "183b7329-9abc-4741-8e8d-0fcc42083a4f"
+    }
+  ]
 }
