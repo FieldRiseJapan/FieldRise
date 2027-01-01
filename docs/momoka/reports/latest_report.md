@@ -1020,3 +1020,14 @@ AI Support要約はPhase5-Eの社長申告U1のまま。新しい提供元回答
 |docs/momoka/tiktok_review/2026-10-15/phase5g_provider_response_evaluation.md|74a049fc893860eedeea0aa9e3dc572d82851027bafec33f7c9154ca6b33ac92|
 
 5資料＋正式報告追記のみを feature/tiktok-public-inbox-20261011 へCommit/Push。機密パターン/空白検査、最終remote全文一致を確認し、最終SHAは完了回答に提示。今回は認証/追加開示のブロッカーが残るため、2社への正式受付完了とはしない。
+
+## 2027-01-02 JST｜彩花：TikTok再審査用Web版の修正・判定
+
+**再提出保留**。対象 feature/tiktok-public-inbox-20261011、親 c5668d00f3c6cea6acc5a64f62f5d4664cebeca8。[申請原稿・録画台本・提出条件](../../../apps/tiktok-public/docs/REVIEW_PUBLIC.md)。従来の申請資料は履歴。公開版v14をこの版に置き換えていない。
+
+- 過去の審査コメント記録は Scopes mismatch。Login Kit (user.info.basic) と Content Posting API (video.upload) のみを候補に整理。写真は手動、Inboxは指定MP4のみ。Direct Post・video.publishは申請案から除外。現行Portal値は要照合、申請・実録未完了。
+- 隔離Workersで受付IDありの状態照会が500になることを再現。リダイレクトを手動拒否に統一し、同じテストで200と通知送信状態を確認。旧版の初期送信502の原因や過去の到着は確定していない。空の受付ID・終端状態・古い応答・認識不能な状態を拒否。履歴に受付IDを露出せず照会可否を返す。
+- 画面で写真書き出しとMP4転送を分離。宛先・同意・下書き版・検証期限を確認し、送信要求後は再利用不可。旧90秒診断を利用者向け画面から外し、送信用素材検証は維持。サポート・利用規約・プライバシー案を調整。削除例外の運用確定は別途必要。
+- 対象：apps/tiktok-public/ の app/{page,studio/studio,support/page,terms/page,privacy/page}.tsx、lib/server.ts、lib/send-ui.mjs、tests/{inbox-safety-fixture,inbox-workers-phase1.test,public-api.test,send-ui.test}.cjs、docs/REVIEW_PUBLIC.md と本報告。
+- Linuxで node --test --test-concurrency=2 tests/*.test.cjs tests/*.test.mjs：149 PASS / 0 FAIL / 0 SKIP。外部通信を模擬したWorkers・D1・R2と合成素材で実施。旧9件は既存合成バイト列に統一。TypeScript、Sitesビルド成功。クラウドChromeの開発版でホーム、規約、Privacy、Support、Studioサインイン入口まで確認。実認可・実転送・Inbox到着・実録動画は今回未検証。
+- 既送信の結果不明を解消せずに再送しない。旧版書込の全面停止と処理終了の証拠（B04）、履歴保全と移行、特定アカウント・MP4に限定されない一般提供条件、同一ドメインでのSandbox通し実録が未完了。現況照合と安全条件充足が次工程。公開Site、DB、認証、課金、main、Windows版、SNS投稿に変更なし。

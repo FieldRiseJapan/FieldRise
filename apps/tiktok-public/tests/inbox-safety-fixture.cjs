@@ -6,7 +6,13 @@ async function inboxFixture(scenario='normal'){
  let script=code.outputFiles[0].text;if(['transport','timeout','abort'].includes(scenario))script=`const realFetch=globalThis.fetch;globalThis.fetch=(u,o)=>{if(String(u).startsWith('https://open.tiktokapis.com/')){const e=new Error('canary-private-exception');e.name=${JSON.stringify(scenario==='timeout'?'TimeoutError':scenario==='abort'?'AbortError':'TypeError')};return Promise.reject(e)}return realFetch(u,o)};\n`+script;
  const mf=new Miniflare({modules:true,script,compatibilityDate:'2026-05-15',compatibilityFlags:['nodejs_compat'],d1Databases:['DB'],r2Buckets:['BUCKET'],bindings:{SITE_ORIGIN:'http://localhost',TIKTOK_ENABLED:'true',TIKTOK_CLIENT_KEY:'synthetic',TIKTOK_CLIENT_SECRET:'synthetic',TOKEN_ENCRYPTION_KEY:'11'.repeat(32),TIKTOK_MODE:'sandbox',MEDIA_DOMAIN_VERIFIED:'true'},outboundService:async r=>{
   const u=new URL(r.url);if(u.origin==='http://localhost'&&u.pathname.startsWith('/api/media/pull/')){pulls++;return new MR(bytes)}
-  assert.equal(u.hostname,'open.tiktokapis.com');assert.equal(u.pathname,'/v2/post/publish/inbox/video/init/');assert.equal(r.method,'POST');calls++;
+  assert.equal(u.hostname,'open.tiktokapis.com');
+  if(u.pathname==='/v2/post/publish/status/fetch/'){
+   assert.equal(r.method,'POST');
+   assert.deepEqual(await r.json(),{publish_id:'synthetic-publish'});
+   return MR.json({data:{status:'SEND_TO_USER_INBOX'},error:{code:'ok'}});
+  }
+  assert.equal(u.pathname,'/v2/post/publish/inbox/video/init/');assert.equal(r.method,'POST');calls++;
   return scenario==='bad-json'?new MR('canary-private-body'):new MR(JSON.stringify({data:{publish_id:'synthetic-publish'},error:{code:'ok'}}),{status:scenario==='redirect'?302:200,headers:scenario==='redirect'?{Location:'https://forbidden.invalid/'}:{}});
  }});
  try{

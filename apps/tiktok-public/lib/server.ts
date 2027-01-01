@@ -23,9 +23,9 @@ async function tiktok(path:string,token:string,payload?:unknown,trace?:Diagnose)
  const inbox=path==='/v2/post/publish/inbox/video/init/';
  trace?.('BEFORE_API');let r:Response;
  trace?.('COMMUNICATION_START');
- try{r=await fetch('https://open.tiktokapis.com'+path,{method:payload?'POST':'GET',headers:{Authorization:'Bearer '+token,...(payload?{'Content-Type':'application/json'}:{})},body:payload?JSON.stringify(payload):undefined,redirect:inbox?'manual':'error',signal:AbortSignal.timeout(20000)});}
+ try{r=await fetch('https://open.tiktokapis.com'+path,{method:payload?'POST':'GET',headers:{Authorization:'Bearer '+token,...(payload?{'Content-Type':'application/json'}:{})},body:payload?JSON.stringify(payload):undefined,redirect:'manual',signal:AbortSignal.timeout(20000)});}
  catch(e){trace?.('COMMUNICATION_START',undefined,'FAILED');if(inbox){const name=e&&typeof e==='object'&&'name' in e?e.name:undefined;const category=name==='TimeoutError'?'TIMEOUT':name==='AbortError'?'ABORT':name==='TypeError'?'TYPE_ERROR':'OTHER';console.info(JSON.stringify({event:'FIELD_RISE_INBOX_STAGE',stage:'COMMUNICATION_START',category}));}throw e;}
- trace?.('HTTP_RESPONSE',r.status);if(inbox&&r.status>=300&&r.status<400)throw new AppError('TIKTOK_UNEXPECTED_REDIRECT',502);let d:any;
+ trace?.('HTTP_RESPONSE',r.status);if(r.status>=300&&r.status<400)throw new AppError('TIKTOK_UNEXPECTED_REDIRECT',502);let d:any;
  try{d=await r.json();trace?.('JSON_PARSE',r.status);}catch(e){trace?.('JSON_PARSE',r.status,'FAILED');throw e;}
  if(!r.ok||d?.error?.code!=='ok')throw new AppError('TIKTOK_'+String(d?.error?.code||'REQUEST_FAILED').replace(/[^a-zA-Z0-9_]/g,''),502);return d.data;
 }
@@ -185,7 +185,9 @@ async function dispatch(request:Request,path:string[],diagnostic:{stage:string})
   try{const result=await verifyTransferUrl(siteOrigin+'/api/media/pull/'+key);return json({verified:true,transferKey:key,...result,expires,account:c.name,mode:'sandbox',mediaVerified:true});}
   catch(e){await run('DELETE FROM leases WHERE hash=? AND owner=?',await hash(key),owner);throw e;}
  }
- if(route==='jobs'&&method==='GET')return json(await all('SELECT id,draft_id,state,error,created FROM jobs WHERE owner=? ORDER BY created DESC LIMIT 100',owner));
+ if(route==='jobs'&&method==='GET')return json(await all(`SELECT id,draft_id,state,error,created,
+ CASE WHEN length(trim(publish_id))>0 AND state IN ('PROCESSING','INBOX_SENT') THEN 1 ELSE 0 END AS can_check
+ FROM jobs WHERE owner=? ORDER BY created DESC LIMIT 100`,owner));
  if(route==='jobs'&&method==='POST'){
  gate();check(config().TIKTOK_MODE==='sandbox','SEND_SAFETY_NOT_READY',403);check(config().MEDIA_DOMAIN_VERIFIED==='true','MEDIA_DOMAIN_NOT_VERIFIED',503);
  const b=await body(request);check(b.consent===true,'CONSENT_REQUIRED');check(b.confirmSend===true,'EXPLICIT_SEND_CONFIRMATION_REQUIRED',403);const requestKey=identifier(b.requestKey);
@@ -205,14 +207,28 @@ async function dispatch(request:Request,path:string[],diagnostic:{stage:string})
  const c=await connection(owner);check(c.open_id===current.open_id,'ACCOUNT_MISMATCH',403);
  const a=await reserveAttempt(config().DB,context,{...attemptInput,now:now()});if(a.replay){const row=await one('SELECT id,state,error FROM jobs WHERE owner=? AND id=?',owner,a.id);return json(row||{state:'STATUS_UNKNOWN'});}
  check(await claimDispatch(config().DB,context,a.id,now()),'SEND_DISPATCH_BLOCKED',409);
- try{const result=await tiktok('/v2/post/publish/inbox/video/init/',c.token,inboxPayload(d,[preparedUrl]),diagnose);check(typeof result?.publish_id==='string','TIKTOK_MISSING_PUBLISH_ID',502);
+ try{const result=await tiktok('/v2/post/publish/inbox/video/init/',c.token,inboxPayload(d,[preparedUrl]),diagnose);check(typeof result?.publish_id==='string'&&result.publish_id.trim().length>0,'TIKTOK_MISSING_PUBLISH_ID',502);
  diagnose('D1_SAVE');await saveOutcome(config().DB,context,a.id,'PENDING','',result.publish_id,now());diagnose('D1_SAVED');return json({id:a.id,state:'PROCESSING'});
  }catch(e){if(e instanceof AppError&&e.message==='SEND_RESULT_SAVE_FAILED')diagnose('D1_SAVE',undefined,'FAILED');const definitive=e instanceof AppError&&/^TIKTOK_(invalid_param|scope_not_authorized|url_ownership_unverified|access_token_invalid|spam_risk_|rate_limit_exceeded)/.test(e.message);const state=definitive?'FAILED':'STATUS_UNKNOWN';const error=e instanceof AppError?e.message:'NETWORK_RESULT_UNKNOWN';
  diagnose('D1_SAVE');try{await saveOutcome(config().DB,context,a.id,definitive?'DEFINITIVE_REJECT':'UNKNOWN',error,null,now());diagnose('D1_SAVED');}catch{diagnose('D1_SAVE',undefined,'FAILED');return json({id:a.id,state:'STATUS_UNKNOWN',error:'SEND_RESULT_SAVE_FAILED'},502)}
  return json({id:a.id,state,error},502);}
  }
  if(path[0]==='jobs'&&path.length===2&&method==='POST'){
- const id=identifier(path[1]);const j=await one('SELECT * FROM jobs WHERE owner=? AND id=?',owner,id);check(j,'JOB_NOT_FOUND',404);check(j.publish_id,'CHECK_INBOX_BEFORE_RETRY',409);const c=await connection(owner);check(c.open_id===j.open_id,'ORIGINAL_TIKTOK_ACCOUNT_REQUIRED',409);const throttle=await run('UPDATE jobs SET checked=? WHERE owner=? AND id=? AND checked<?',now(),owner,id,now()-10);check(throttle.meta.changes===1,'STATUS_RATE_LIMIT',429);const data=await tiktok('/v2/post/publish/status/fetch/',c.token,{publish_id:j.publish_id});const state=statusLabel(data.status);await run('UPDATE jobs SET state=?,error=? WHERE owner=? AND id=?',state,state==='FAILED'?String(data.fail_reason||'TIKTOK_FAILED').slice(0,100):null,owner,id);return json({id,state});
+ const id=identifier(path[1]);const j=await one('SELECT * FROM jobs WHERE owner=? AND id=?',owner,id);check(j,'JOB_NOT_FOUND',404);check(j.publish_id?.trim(),'CHECK_INBOX_BEFORE_RETRY',409);
+ check(['PROCESSING','INBOX_SENT'].includes(j.state),'STATUS_NOT_CHECKABLE',409);
+ const c=await connection(owner);check(c.open_id===j.open_id,'ORIGINAL_TIKTOK_ACCOUNT_REQUIRED',409);
+ const checked=now();
+ const throttle=await run('UPDATE jobs SET checked=? WHERE owner=? AND id=? AND state=? AND checked<?',checked,owner,id,j.state,checked-10);
+ check(throttle.meta.changes===1,'STATUS_RATE_LIMIT',429);
+ const data=await tiktok('/v2/post/publish/status/fetch/',c.token,{publish_id:j.publish_id});
+ check(['PROCESSING_UPLOAD','PROCESSING_DOWNLOAD','SEND_TO_USER_INBOX','PUBLISH_COMPLETE','FAILED'].includes(data?.status),'TIKTOK_STATUS_UNRECOGNIZED',502);
+ const state=statusLabel(data.status);
+ check(!(j.state==='INBOX_SENT'&&state==='PROCESSING'),'TIKTOK_STATUS_STALE',409);
+ const reason=typeof data.fail_reason==='string'&&/^[a-zA-Z0-9_]{1,80}$/.test(data.fail_reason)?data.fail_reason:'TIKTOK_FAILED';
+ // A slow response must never replace a newer observation.
+ const updated=await run('UPDATE jobs SET state=?,error=? WHERE owner=? AND id=? AND checked=? AND state=?',state,state==='FAILED'?reason:null,owner,id,checked,j.state);
+ check(updated.meta.changes===1,'TIKTOK_STATUS_STALE',409);
+ return json({id,state});
  }
  throw new AppError('NOT_FOUND',404);
 }

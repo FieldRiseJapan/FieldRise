@@ -4,3 +4,15 @@ test('T12 actual API rejects missing approval and explicit confirmation',async()
 test('T02 actual simultaneous requests dispatch only once',async()=>{const f=await inboxFixture();try{await f.approve();const r=await Promise.all([f.request('jobs','POST',f.payload),f.request('jobs','POST',{...f.payload,requestKey:'other'})]);assert.equal(r.filter(x=>x.status===200).length,1);assert.equal(f.calls(),1)}finally{await f.dispose()}});
 test('T05 actual UNKNOWN deletion keeps history and source metadata',async()=>{const f=await inboxFixture('bad-json');try{await f.approve();await f.request('jobs','POST',f.payload);const before=(await f.db.prepare('SELECT * FROM jobs').all()).results;const r=await f.request('account','DELETE');assert.equal(r.status,202);assert.deepEqual((await f.db.prepare('SELECT * FROM jobs').all()).results,before);assert.equal((await f.db.prepare('SELECT state FROM send_grants').first()).state,'CONSUMED');assert.equal(f.calls(),1)}finally{await f.dispose()}});
 test('T03b actual handler rejects replay with changed payload or account',async()=>{const f=await inboxFixture();try{await f.approve();assert.equal((await f.request('jobs','POST',f.payload)).status,200);const current=JSON.parse((await f.db.prepare('SELECT body FROM drafts').first()).body);await f.db.prepare('UPDATE drafts SET body=?,revision=2').bind(JSON.stringify({...current,title:'changed'})).run();const changed=await f.request('jobs','POST',{...f.payload,revision:2});assert.equal(changed.status,409);assert.equal((await changed.json()).error,'IDEMPOTENCY_CONFLICT');await f.db.prepare("UPDATE connections SET open_id='another-synthetic-open'").run();const account=await f.request('jobs','POST',{...f.payload,revision:2});assert.equal(account.status,409);assert.equal((await account.json()).error,'IDEMPOTENCY_CONFLICT');assert.equal(f.calls(),1)}finally{await f.dispose()}});
+
+test('Worker can check receipt without resending or publishing',async()=>{
+ const f=await inboxFixture();
+ try{
+  await f.approve();
+  const job=await (await f.request('jobs','POST',f.payload)).json();
+  const r=await f.request('jobs/'+job.id,'POST',{});
+  assert.equal(r.status,200);
+  assert.equal((await r.json()).state,'INBOX_SENT');
+  assert.equal(f.calls(),1);
+ }finally{await f.dispose()}
+});

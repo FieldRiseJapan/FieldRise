@@ -1,58 +1,63 @@
-# Public edition review package — do not submit yet
+# FieldRise Creator Studio | TikTok 再審査用資料
 
-## Candidate products and scopes
+2027-01-02 JST • Web • 提出保留。下記は開発版に合わせた原稿で、動画や実送信成功の証明ではありません。
 
-Login Kit + Content Posting API, user.info.basic (account display) and video.upload (photo/video Inbox). No video.publish or Direct Post. Existing Portal scopes are unchanged and unverified because login is required.
+## 採用する申請範囲
 
-## 日本語申請草案（実機試験完了後に事実を再確認すること）
+前回の記録は Scopes mismatch。従来のDirect Post用動画・写真API説明を流用しない。次の表はPortalの目標値であり、現在値を変更した記録ではない。
 
-FieldRise Creator Studioは外部のクリエイターが自分の写真・動画を準備するWebサービスです。利用者はChatGPTによるサインイン後にFieldRiseに登録し、自分のTikTokアカウントをLogin Kitで接続します。user.info.basicで取得した表示名・アバターを接続先の確認に使用します。写真のトリミング・並べ替え、タイトル・説明文の編集、動画プレビュー、個人の下書き保存を提供します。利用者の明示的な同意後にvideo.uploadでTikTok Inboxへ送信し、状態を表示します。写真はMEDIA_UPLOAD、動画はInbox uploadを使用します。動画の説明文はコピーしてTikTok内で入力します。最終編集、利用可能な音源の選択、公開は利用者がTikTok内で行います。Direct Post、予約公開、自動音源指定は提供しません。
+| 項目 | 候補値・確認方法 |
+|---|---|
+| App name / platform | FieldRise Creator Studio / Web。アイコン・名称をサイトと統一 |
+| Website | https://fieldrise-creator-studio.wryrice16.chatgpt.site/ |
+| Terms | https://fieldrise-creator-studio.wryrice16.chatgpt.site/terms |
+| Privacy | https://fieldrise-creator-studio.wryrice16.chatgpt.site/privacy |
+| Support | https://fieldrise-creator-studio.wryrice16.chatgpt.site/support |
+| Login Kit Web redirect | https://fieldrise-creator-studio.wryrice16.chatgpt.site/api/tiktok/callback （末尾スラッシュなし） |
+| Login Kit / user.info.basic | 接続先の表示名・アバター。アカウント照合にopen_idを内部利用 |
+| Content Posting API / video.upload | 明示操作でMP4をInboxへ。ユーザーがTikTokで編集を続ける |
+| 不使用 | Direct Post OFF、video.publishなし。写真API、分析権限、予約公開、音源ID指定なし |
 
-注意：現時点ではTikTok接続設定と実機試験が未完了。上記を「稼働確認済み」として提出しない。
+旧GitHub Pages・Supabaseの別アプリ用URLと混ぜない。実際の公開先の変更時は上記全URL、所有権、PULL_FROM_URL、認可リダイレクト、実録のドメインを同時に照合。旧アプリの設定を無断転用しない。
 
-## English draft (verify all claims after live testing)
+## Portal掲載文案（一般提供と実際の動作確認が前提）
 
-FieldRise Creator Studio is a web service for external creators to prepare their own photos and videos. Users sign in with ChatGPT, register with FieldRise, and separately connect their own TikTok account through Login Kit. We use user.info.basic to display the connected account's display name and avatar. Users crop and order photos, edit captions, preview videos, and save private drafts. After explicit consent, video.upload transfers their selected content to TikTok Inbox and we show the reported transfer status. Photos use MEDIA_UPLOAD; videos use the Inbox video upload endpoint. Video captions are copied for entry inside TikTok. Users complete editing, select an available sound, and publish inside TikTok. We do not provide Direct Post, scheduled publication or automatic official-sound selection.
+**Short description**
 
-Current status: TikTok runtime configuration and end-to-end testing are incomplete. Do not submit this as a statement of verified operational readiness.
+Prepare photos, preview MP4 videos and save captions. Send a video to TikTok to finish editing in the app.
 
-## Actual-operation demo storyboard
+**Products and scopes — English**
 
-Record the deployed public edition, readable 1920x1080 target, MP4 under 50 MB; maximum five review videos per official guideline. Hide email/password, tokens and developer credentials. Capture actual screens; no fabricated success frames. Do not reuse the eight-second title movie.
+FieldRise Creator Studio helps creators prepare their own media and captions on the web. After signing in with ChatGPT, a creator connects TikTok separately via Login Kit. We use user.info.basic to show the destination account’s display name and avatar before transfer. The creator previews one MP4, saves a private draft, confirms the destination and rights, verifies the video, and explicitly requests transfer. The Content Posting API uses video.upload to send the video to TikTok’s Inbox. We show the reported transfer status. The creator opens the Inbox notification, pastes the caption, chooses any eligible sound and decides whether to publish in TikTok. Photos are exported as JPEGs and added manually. We do not request Direct Post or video.publish.
 
-1. 0:00–0:30 Public home, actual features, Terms/Privacy/Support; identify Sandbox test environment.
-2. 0:30–1:15 Sign-in and FieldRise registration (credentials entry omitted safely); Login Kit consent, return and display of real TikTok name/avatar. Explain user.info.basic.
-3. 1:15–2:00 Select actual rights-cleared image, crop, JPEG preview, reorder, title/description, save. Show real connected target and explicit consent.
-4. 2:00–3:00 Send photo to Inbox with video.upload; show actual processing and actual inbox result. In TikTok demonstrate continued editing and sound choice if available. Do not publish.
-5. 3:00–4:00 Select MP4, preview, explain caption copy, consent, actual Inbox transfer/status. This requires specific permission for Sandbox transfer.
-6. 4:00–4:30 Show history/errors and disconnect. Distinguish Inbox arrival from publication. If a scope path cannot be demonstrated, mark missing and do not claim readiness.
+**日本語確認用**
 
-## Feedback response
+写真はJPEGとして書き出す。動画はプレビュー・下書き保存後、接続先・権利・素材を確認し、本人が明示操作したMP4だけをTikTokに引き継ぐ。通知を開き、コピーした投稿文を貼り付け、利用可能な音源と公開範囲を確認し、公開は本人が判断する。送信結果の不明・通知送信・公開は別の状態。
 
-- Prior Scopes mismatch: new real end-to-end demo required; pending.
-- Prior demo legibility: high-resolution recording required; pending.
-- Icon consistency: already completed, unchanged asset reused; no repeated investigation.
-- Private-only use: now implementing genuine external-user service, not merely rewriting application text. Hosted multi-user and API testing remain pending.
+**再審査コメント案（変更・録画を確認した後だけ使用）**
 
-## Submission checklist
+We removed Direct Post and video.publish from this request. The new recording shows the Login Kit consent flow, the connected account, the MP4 upload action and the resulting TikTok Inbox notification. Photo export does not use the Content Posting API.
 
-[ ] Public end-to-end user journey confirmed with two isolated users.
-[ ] Real Sandbox OAuth, basic profile, token refresh, photo/video Inbox demonstrated.
-[ ] Verified media domain and callback; current Portal products/scopes inspected.
-[ ] Actual video watched end-to-end, readable and contains no credentials.
-[ ] Sound-selection limitations accurately disclosed; no royalty promise.
-[ ] App description, website and scope list match real deployment.
-[ ] President reviews URL, tests, impact, final JA/EN text and video.
-[ ] President explicitly approves final submission.
-[ ] Submit, then record Portal receipt/status/time/evidence (not yet done).
+## 実録台本・証拠チェック
 
-## Official references checked 2026-10-11
+同一Webドメイン上で初回未承認アプリのSandboxを使う。読める倍率、原則1本、最大5本、各50MB以下。認証情報・一時URL・他の通知を録画に残さない。実際の権限画面と結果は省略しない。テロップは映像で示せたものだけを使用する。
 
-- https://developers.tiktok.com/docs/en/app-review-guidelines
-- https://developers.tiktok.com/docs/en/content-posting-api-get-started-upload-content
-- https://developers.tiktok.com/docs/en/content-posting-api-reference-photo-post
-- https://developers.tiktok.com/docs/en/content-posting-api-media-transfer-guide
-- https://developers.tiktok.com/docs/en/login-kit-web
-- https://developers.tiktok.com/docs/en/tiktok-api-v2-get-user-info
+| 目安 | 実操作 | 英語テロップ |
+|---|---|---|
+| 0:00 | サービス名・アドレス・規約とPrivacyを表示し、Studioへ | Prepare your own content on the web |
+| 0:15 | サービス登録後「接続・設定」→「TikTokに接続」。TikTok側の同意項目を表示 | Login Kit · Review permissions |
+| 0:40 | 戻った画面で表示名・アバターを確認 | user.info.basic · Verify the destination |
+| 0:55 | 制作→動画→権利確認済みMP4を再生→投稿文作成・コピー→下書き保存 | Preview the MP4 and copy the caption |
+| 1:20 | 送信先と一時URLの説明→同意→MP4検証。ここでは未送信 | Verify the file before sending |
+| 1:40 | 既送信の未確定がなく安全確認が全て済んだ場合のみ、1回だけ明示送信 | video.upload · Send to Inbox, not a public post |
+| 2:00 | 実履歴と通知を確認。TikTokで該当通知を開き、同じ動画で編集に進む。公開しない | Finish editing in TikTok |
+| 2:25 | 公開範囲と利用可能な音源の選択場所を示して終了 | You decide whether to publish |
 
-App Review disallows private/personal and still-in-development/testing apps. An incomplete public preview is not ready for submission. Photo upload requires verified public URLs, MEDIA_UPLOAD and video.upload. Official media guide lists JPEG/WebP; PNG input here is converted to JPEG. Creator Info/video.publish are intentionally unnecessary for Inbox.
+## 提出を止める条件
+
+- 未確定の既送信は再送しない。受付IDがない場合はAPI照会できない。ID・処理中だけでは到着証明にならない。通知の送信と実機で開けたことも区別する。
+- 旧版の全書込経路停止・処理終了を担保できない間はDB移行・本番反映を行わない。過去の履歴や消費済み許可を維持。現行の指定ユーザー・指定MP4限定の検証機能を一般向け機能として申告しない。
+- 一般クリエイターが使える完成サービス、データ削除運用、アクセス制御、利用規約・Privacy整合、実際に動作する公開URLが必要。内部専用・テスト段階のまま提出しない。
+- 現行Portalの申請範囲・URL・動画の再照合と、同一版で全権限を示す実録が揃うまで提出しない。過去の断片動画や合成テストは代用不可。
+
+[App Review Guidelines](https://developers.tiktok.com/docs/en/app-review-guidelines) · [Upload a Video as a Draft](https://developers.tiktok.com/docs/en/content-posting-api-reference-upload-video) · [Get Post Status](https://developers.tiktok.com/docs/en/content-posting-api-reference-get-video-status)

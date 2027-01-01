@@ -95,9 +95,9 @@ test('callback user info malformed success rejected before database bind',async(
 test('preflight anonymous cannot issue URL',async()=>{owner=null;assert.equal((await req('media/preflight','POST',{assetId:'asset-a',consent:true})).status,401);assert.equal(calls.length,0)});
 test('preflight foreign asset cannot issue URL',async()=>{await register();env.TIKTOK_MODE='sandbox';sqlite.prepare('INSERT INTO assets VALUES(?,?,?,?,?,?)').run('foreign','bob',2971884,'video/mp4',1,0);assert.equal((await req('media/preflight','POST',{assetId:'foreign',consent:true})).status,404);assert.equal(calls.length,0)});
 test('preflight requires consent before exposing media',async()=>{await register();env.TIKTOK_MODE='sandbox';assert.equal((await req('media/preflight','POST',{assetId:'x',consent:false})).status,400)});
-test('preflight authentic signed full media and expiration without TikTok', {skip:!process.env.FIELD_RISE_PREFLIGHT_FIXTURE},async()=>{
+test('preflight authentic signed full media and expiration without TikTok', async()=>{
  await register();env.TIKTOK_MODE='sandbox';env.TOKEN_ENCRYPTION_KEY='11'.repeat(32);
- const bytes=fs.readFileSync(process.env.FIELD_RISE_PREFLIGHT_FIXTURE);assert.equal(bytes.length,100);
+ const bytes=Buffer.from(syntheticBytes);assert.equal(bytes.length,100);
  sqlite.prepare('INSERT INTO assets VALUES(?,?,?,?,?,?)').run('target',owner,bytes.length,'video/mp4',1,0);
  env.BUCKET.get=async()=>({body:bytes,size:bytes.length,arrayBuffer:async()=>bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength)});
  const r=await req('media/preflight','POST',{assetId:'target',consent:true});assert.equal(r.status,200);const p=await r.json();const u=new URL(p.url);owner=null;
@@ -109,40 +109,40 @@ test('preflight authentic signed full media and expiration without TikTok', {ski
 });
 async function transferFixture(){trackPulls=true;
  await enable();sqlite.prepare('UPDATE connections SET name=?').run('Runa-Girl8215');
- const bytes=fs.readFileSync(process.env.FIELD_RISE_PREFLIGHT_FIXTURE);
+ const bytes=Buffer.from(syntheticBytes);
  sqlite.prepare('UPDATE assets SET size=?,type=?').run(bytes.length,'video/mp4');
  env.BUCKET.get=async()=>({body:bytes,size:bytes.length,arrayBuffer:async()=>bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength)});
  const id=(await(await req('drafts','POST',{...draft,kind:'VIDEO',assets:['asset-a']})).json()).id;
  apiResponse=(url)=>{assert(url.startsWith('https://studio.example/api/media/pull/'));return Promise.resolve(new Response(bytes,{headers:{'Content-Length':String(bytes.length)}}));};
  return {id,bytes,request:{draftId:id,revision:1,consent:true}};
 }
-test('transfer prepare validates full actual URL without TikTok or job', {skip:!process.env.FIELD_RISE_PREFLIGHT_FIXTURE},async()=>{
+test('transfer prepare validates full actual URL without TikTok or job', async()=>{
  const x=await transferFixture();const r=await req('tiktok/prepare-inbox','POST',x.request);assert.equal(r.status,200);const p=await r.json();assert.equal(p.verified,true);assert.equal(calls.length,1);assert.equal(calls[0].options.headers,undefined);assert.equal(calls[0].options.redirect,'manual');assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM jobs').get().n,0);
 });
-test('transfer prepare rejects redirect and never calls TikTok',{skip:!process.env.FIELD_RISE_PREFLIGHT_FIXTURE},async()=>{
+test('transfer prepare rejects redirect and never calls TikTok',async()=>{
  const x=await transferFixture();apiResponse=()=>new Response(null,{status:302,headers:{Location:'https://evil.example'}});assert.equal((await req('tiktok/prepare-inbox','POST',x.request)).status,502);assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM jobs').get().n,0);assert(calls.every(x=>x.url.startsWith('https://studio.example/')));
 });
-test('transfer prepare rejects wrong full hash and no automatic send',{skip:!process.env.FIELD_RISE_PREFLIGHT_FIXTURE},async()=>{
+test('transfer prepare rejects wrong full hash and no automatic send',async()=>{
  const x=await transferFixture();apiResponse=()=>new Response(new Uint8Array(x.bytes.length));assert.equal((await req('tiktok/prepare-inbox','POST',x.request)).status,502);assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM jobs').get().n,0);
 });
-test('transfer prepare stops timeout without retry',{skip:!process.env.FIELD_RISE_PREFLIGHT_FIXTURE},async()=>{
+test('transfer prepare stops timeout without retry',async()=>{
  const x=await transferFixture();apiResponse=()=>{throw Error('synthetic sensitive timeout')};assert.equal((await req('tiktok/prepare-inbox','POST',x.request)).status,502);assert.equal(calls.length,1);
 });
-test('transfer send uses exact verified URL only after explicit action',{skip:!process.env.FIELD_RISE_PREFLIGHT_FIXTURE},async()=>{
+test('transfer send uses exact verified URL only after explicit action',async()=>{
  const x=await transferFixture();const p=await(await req('tiktok/prepare-inbox','POST',x.request)).json();const verifiedUrl=calls[0].url;
  const b={...x.request,requestKey:'approved-once',transferKey:p.transferKey,confirmSend:false};assert.equal((await req('jobs','POST',b)).status,403);assert.equal(calls.length,1);
  apiResponse=url=>url.startsWith('https://studio.example/')?new Response(x.bytes,{headers:{'Content-Length':String(x.bytes.length)}}):Response.json({data:{publish_id:'synthetic-p'},error:{code:'ok'}});
  assert.equal((await req('jobs','POST',{...b,confirmSend:true})).status,200);assert.equal(calls[1].url,verifiedUrl);assert.equal(JSON.parse(calls[2].options.body).source_info.video_url,verifiedUrl);
  assert.equal((await req('jobs','POST',{...b,confirmSend:true,requestKey:'second'})).status,409);assert.equal(calls.length,3);
 });
-test('transfer prepared URL expiry blocks before any TikTok call',{skip:!process.env.FIELD_RISE_PREFLIGHT_FIXTURE},async()=>{
+test('transfer prepared URL expiry blocks before any TikTok call',async()=>{
  const x=await transferFixture();const p=await(await req('tiktok/prepare-inbox','POST',x.request)).json();sqlite.prepare("UPDATE leases SET expires=0 WHERE job_id LIKE 'ready:%'").run();
  assert.equal((await req('jobs','POST',{...x.request,requestKey:'one',transferKey:p.transferKey,confirmSend:true})).status,403);assert.equal(calls.length,1);
 });
-test('transfer partial response stops before TikTok init',{skip:!process.env.FIELD_RISE_PREFLIGHT_FIXTURE},async()=>{
+test('transfer partial response stops before TikTok init',async()=>{
  const x=await transferFixture();apiResponse=()=>new Response(x.bytes.subarray(0,50),{headers:{'Content-Length':String(x.bytes.length)}});assert.equal((await req('tiktok/prepare-inbox','POST',x.request)).status,502);assert.equal(calls.length,1);
 });
-test('transfer complete body with absent length header remains fully verified',{skip:!process.env.FIELD_RISE_PREFLIGHT_FIXTURE},async()=>{
+test('transfer complete body with absent length header remains fully verified',async()=>{
  const x=await transferFixture();apiResponse=()=>new Response(x.bytes);
  const r=await req('tiktok/prepare-inbox','POST',x.request);assert.equal(r.status,200);assert.equal((await r.json()).size,x.bytes.length);assert.equal(sqlite.prepare('SELECT COUNT(*) n FROM jobs').get().n,0);
 });
@@ -206,3 +206,37 @@ test('B02 rescue refuses unauthenticated owner',async()=>{await register();env.T
 function isolatedBarrier(){let stopped=false,inflight=0,waiters=[];return {stop(){stopped=true},async route(handler,request){if(stopped)return new Response(null,{status:503});inflight++;try{return await handler(request)}finally{if(--inflight===0){for(const r of waiters)r();waiters=[]}}},async drain(){if(inflight)await new Promise(r=>waiters.push(r))},get inflight(){return inflight}}}
 test('B04 modeled outer barrier blocks actual old and new handlers across version paths',async()=>{const id=await enable();const old=compile('tests/fixtures/version14-server.fixture.txt',{'cloudflare:workers':{env},'../app/chatgpt-auth':{getChatGPTUser:async()=>({userId:owner,displayName:owner})},'./policy.mjs':policy,'./security':security}).handle;const barrier=isolatedBarrier();barrier.stop();for(const handler of [old,handle])for(const origin of ['https://studio.example','https://preview.example','https://old.example']){const request=new Request(origin+'/api/jobs',{method:'POST',headers:{Origin:origin,'Content-Type':'application/json'},body:JSON.stringify({draftId:id,revision:1,requestKey:'blocked',consent:true,confirmSend:true,transferKey:'aa'.repeat(32)})});assert.equal((await barrier.route(r=>handler(r,['jobs']),request)).status,503)}assert.equal(calls.length,0)});
 test('B04 modeled drain waits for pre-stop inflight transport instead of claiming cancellation',async()=>{const id=await enable();let start,release;const begun=new Promise(r=>start=r),pending=new Promise(r=>release=r);apiResponse=async()=>{start();await pending;return Response.json({data:{publish_id:'synthetic-publish'},error:{code:'ok'}})};const barrier=isolatedBarrier();const request=new Request('https://studio.example/api/jobs',{method:'POST',headers:{Origin:'https://studio.example','Content-Type':'application/json'},body:JSON.stringify({draftId:id,revision:1,requestKey:'inflight',consent:true,confirmSend:true,transferKey:'aa'.repeat(32)})});const first=barrier.route(r=>handle(r,['jobs']),request);await begun;barrier.stop();let drained=false;const drain=barrier.drain().then(()=>drained=true);await Promise.resolve();assert.equal(drained,false);assert.equal((await barrier.route(r=>handle(r,['jobs']),request)).status,503);release();await first;await drain;assert.equal(drained,true);assert.equal(calls.length,1)});
+
+async function submitFixture(){
+ const id=await enable();
+ return (await req('jobs','POST',{draftId:id,revision:1,requestKey:'once',consent:true})).json();
+}
+test('missing receipt stays unknown and cannot poll or expose a receipt',async()=>{
+ apiResponse=()=>Response.json({error:{code:'ok'},data:{publish_id:'  '}});
+ const job=await submitFixture();
+ assert.equal(job.state,'STATUS_UNKNOWN');
+ const [row]=await (await req('jobs')).json();
+ assert.equal(row.can_check,0);
+ assert.equal('publish_id' in row,false);
+ const n=calls.length;
+ assert.equal((await req('jobs/'+job.id,'POST',{})).status,409);
+ assert.equal(calls.length,n);
+});
+for(const scenario of ['redirect','unrecognized','stale','terminal'])test('status safety: '+scenario,async()=>{
+ const job=await submitFixture();
+ const [row]=await (await req('jobs')).json();
+ assert.equal(row.can_check,1);
+ assert.equal('publish_id' in row,false);
+ const before=scenario==='terminal'?'PUBLISH_COMPLETE':'INBOX_SENT';
+ sqlite.prepare('UPDATE jobs SET state=?').run(before);
+ const n=calls.length;
+ apiResponse=(url,options)=>{
+  assert.equal(options.redirect,'manual');
+  return scenario==='redirect'?new Response(null,{status:307,headers:{Location:'https://forbidden.invalid'}}):
+   Response.json({error:{code:'ok'},data:{status:scenario==='unrecognized'?'NEW_EVENT':'PROCESSING_DOWNLOAD'}});
+ };
+ const r=await req('jobs/'+job.id,'POST',{});
+ assert.equal(r.status,['redirect','unrecognized'].includes(scenario)?502:409);
+ assert.equal(calls.length,n+(scenario==='terminal'?0:1));
+ assert.equal(sqlite.prepare('SELECT state FROM jobs').get().state,before);
+});
