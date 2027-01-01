@@ -1,5 +1,5 @@
 {
-  "status": "accepted",
+  "status": "complete",
   "series": "MARKET月次",
   "generation_no": 1,
   "requested_at_jst": "2027-01-01T09:40:41+09:00",
@@ -22,11 +22,20 @@
   "clips": [
     {
       "take": "A",
-      "id": "60b921e0-a16f-43b1-bbe1-435b818ebde6"
+      "id": "60b921e0-a16f-43b1-bbe1-435b818ebde6",
+      "returned_title": "2027-01-01 0940 MARKET月次 第001回",
+      "status": "complete",
+      "duration_s": 177.6,
+      "bpm_estimate": 87
     },
     {
       "take": "B",
-      "id": "183b7329-9abc-4741-8e8d-0fcc42083a4f"
+      "id": "183b7329-9abc-4741-8e8d-0fcc42083a4f",
+      "returned_title": "2027-01-01 0940 MARKET月次 第001回",
+      "status": "complete",
+      "duration_s": 177,
+      "bpm_estimate": 65.5
     }
-  ]
+  ],
+  "quality": "review_required: tempo, opening and loop differ from design; no regeneration"
 }
