@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-31T10:45:24.461427+09:00",
+  "collected_at": "2027-01-01T10:56:17.009614+09:00",
   "total_items": 24,
   "errors": [
     {
@@ -8,6 +8,22 @@
     }
   ],
   "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+      "published": "2027-01-01T08:00:00+09:00",
+      "summary": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "published": "2026-12-31T12:00:00+09:00",
+      "summary": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。"
+    },
     {
       "source": "ITmedia AI+",
       "lang": "ja",
@@ -57,84 +73,84 @@
       "summary": "AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか。"
     },
     {
-      "source": "ITmedia AI+",
+      "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "ロボットが“空気”を読む!? 富士通が描く「空間を理解するフィジカルAI」の正体",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
-      "published": "2026-12-30T08:00:00+09:00",
-      "summary": "AIをロボットや車両などに組み込み、現実世界で動かすフィジカルAIへの関心が急速に高まっている。富士通の時田隆仁社長は「ロボットが人に応じて振る舞う技術を、あらゆる産業に展開することが重要」と話す。フィジカルAIが直面する本質的な課題と、富士通が描く展望を見ていく。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "lang": "ja",
-      "title": "【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
-      "published": "2026-12-30T08:00:00+09:00",
-      "summary": "2026年は「AI」が大きな話題となった。2027年は、どのようなテクノロジーが注目されるのか。OpenAIやSpaceXに出資してきた米投資家が「10のキーワード」を解説する。"
+      "title": "6.8インチ大型スマホ「Pixel 11 Pro XL」を使い倒して、大画面ってやっぱりいい！と思った",
+      "url": "https://ascii.jp/elem/000/004/465/4465276/?rss",
+      "published": "2027-01-01T10:30:00+09:00",
+      "summary": "グーグルの最上位スマホ「Pixel 11 Pro XL」の実機レビューです。6.8型の大画面は明るく見やすく、226gの重さもすぐに慣れると評価。Tensor G6による高速なローカルAI処理や、全レンズ高画素で最大120倍ズーム対応のカメラなど、妥協のないスペックを解説します。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "安いイヤホン＝妥協、はもう古い！ 欲しい機能が全部詰まったコスパ機「SOUNDPEATS Air6 Pro」を試してみた",
-      "url": "https://ascii.jp/elem/000/004/465/4465201/?rss",
-      "published": "2026-12-31T10:30:00+09:00",
-      "summary": "「種類が多すぎてどれを買えばいいか分からない…」という方は必見！ 1万円台前半で強力ノイキャンからハイレゾまで“欲しい機能”が全部入り。イヤホン選びの正解と言える「SOUNDPEATS Air6 Pro」を徹底レビューします。"
+      "title": "これが今のスマホ界の頂点だ！ iPhoneすら相手にならない史上最高のアンドロイド",
+      "url": "https://ascii.jp/elem/000/004/465/4465275/?rss",
+      "published": "2027-01-01T10:00:00+09:00",
+      "summary": "Galaxy S26 Ultraは、性能・カメラ・AI・Sペンなどすべてが最高レベルでまとまった最上位スマホです。のぞき見防止機能など実用性も高く、価格は高額ながら長く使える1台として有力な選択肢です。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "このド派手ヘッドホン欲しいでしょ！ Nothingならではの透明デザインが魅力的すぎる1台を実際に着けてみた",
-      "url": "https://ascii.jp/elem/000/004/465/4465200/?rss",
-      "published": "2026-12-31T10:00:00+09:00",
-      "summary": "中身が透けるガラス張りのイヤーカップが目を引く、Nothingの最上位モデル「Headphone (1) Pro」の実機レビューです。3つのドライバーと「Flat EQ」による素直な音質、強力なノイズキャンセリングを備え、派手な外観と本格的な原音再生のギャップが魅力の1台です。"
+      "title": "ソフマップ初売り2027、Office搭載ノートPCが13万9980円",
+      "url": "https://ascii.jp/elem/000/004/464/4464759/?rss",
+      "published": "2027-01-01T10:00:00+09:00",
+      "summary": "ソフマップは2027年1月1日から1月11日まで「2027年新春初売りセール」を開催する。Microsoft Office搭載の15.6型ノートPC「Dell 15 DC15250 ND55-GWM3SD」を13万9980円で販売。ゲーミングPCや液晶テレビ、PCパーツなども特別価格で提供する。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "【CD再評価/ブーム】ディスク捨てられない民は注目！ 2万円台で全部入りのCDラジオ",
-      "url": "https://ascii.jp/elem/000/004/465/4465199/?rss",
-      "published": "2026-12-31T09:30:00+09:00",
-      "summary": "FIIOのサブブランドから登場した「Snowsky BEAT BOX」の実機レビューです。約2.2万円で2.1chスピーカー、LDAC対応Bluetooth、FMラジオ、PC不要のCDリッピングまで凝縮。ジャケ飾りも楽しめ、棚に眠るCDを“ときどき”聴きたい人に最適な1台です。"
+      "title": "中古iPhoneやiPadがお得！ ソフマップの2027年新春セール",
+      "url": "https://ascii.jp/elem/000/004/464/4464757/?rss",
+      "published": "2027-01-01T10:00:00+09:00",
+      "summary": "ソフマップは2027年1月1日から1月11日まで、中古iPhoneやiPad、Windows PC、カメラを対象とした「新春期間限定特価」を開催。レッツノート QV9が4万6980円、第6世代iPad mini（64GB・Wi-Fi）が4万9980円、ソニー「α7R V」のボディが28万9800円で販売される。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "復刻したソニーのヘッドホン、平成生まれの俺もめっちゃ好き!! 初代ウォークマン同時発売",
-      "url": "https://ascii.jp/elem/000/004/465/4465198/?rss",
-      "published": "2026-12-31T09:00:00+09:00",
-      "summary": "受注開始直後から大人気で、お届け遅延のお知らせが出たほど注目を集めたヘッドホンが、ソニーの「MDR-3R」。初代ウォークマンと同時発売の、伝説のヘッドホンが現代に復活です！"
+      "title": "Switch・PS5の中古ソフト3本で5000円！ ソフマップ福袋",
+      "url": "https://ascii.jp/elem/000/004/464/4464755/?rss",
+      "published": "2027-01-01T10:00:00+09:00",
+      "summary": "ソフマップは2027年1月1日から「中古Switchソフトお楽しみ袋」と「中古PS5ソフトお楽しみ袋」を各5000円で販売する。Nintendo SwitchまたはPlayStation 5向けの中古ゲームソフトが3本入った数量限定商品で、中身は届いてからのお楽しみ。なくなり次第終了となる見込みだ。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "Core Ultra 5 322搭載マシンなどが特価に！ FMVが「新春！福袋セール」",
-      "url": "https://ascii.jp/elem/000/004/465/4465035/?rss",
-      "published": "2026-12-31T09:00:00+09:00",
-      "summary": "FMVパソコン通販サイト「FMV Store」では、「新春！福袋セール」を開催中。"
+      "title": "Galaxy Z Fold8はどんな人に向いているのか？ 買ってから後悔しないために知っておきたい最適解",
+      "url": "https://ascii.jp/elem/000/004/465/4465274/?rss",
+      "published": "2027-01-01T09:30:00+09:00",
+      "summary": "「Galaxy Z Fold8」は、電子書籍や動画が見やすい4:3のメイン画面とパスポートサイズの持ちやすさが魅力です。上位機Ultraと同じ最高峰のチップやGalaxy AIを搭載する一方、カメラは2眼でフレックスモードには非対応。コンテンツ閲覧を重視する人におすすめのモデルです。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "FMVが「新春！福袋セール」を実施中！ Core Ultra 5 322搭載ノートPCが、特別価格！",
-      "url": "https://ascii.jp/elem/000/004/465/4465032/?rss",
-      "published": "2026-12-31T08:00:00+09:00",
-      "summary": "FMVパソコン通販サイト「FMV Store」では、「新春！福袋セール」を開催中。"
+      "title": "ライカライカライカ！ デザインも撮影モードもライカ、究極カメラスマホはやっぱりこれな",
+      "url": "https://ascii.jp/elem/000/004/465/4465273/?rss",
+      "published": "2027-01-01T09:00:00+09:00",
+      "summary": "シャオミとライカが完全融合した究極のカメラスマホ「Leica Leitzphone」のレビューです。憧れのライカデザインや本格的な撮影モード、最高峰のスマホ性能が魅力。約25万円でFeliCa非対応と尖っていますが、写真を愛する人には価格以上の価値がある至高の1台です。"
     },
     {
       "source": "ASCII.jp AI",
       "lang": "ja",
-      "title": "編集・運営メンバーが選ぶ、この10年の個人的ベスト記事34本",
-      "url": "https://ascii.jp/elem/000/004/465/4465205/?rss",
-      "published": "2026-12-31T06:54:20+09:00",
-      "summary": "MITテクノロジーレビュー［日本版］は2026年10月、創刊10周年を迎えた。これまでに公開した記事は約1万本。その中から編集・運営に携わる6人のメンバーが、いまも記憶に残る記事を個人的な視点で選んだ。年末年始の読書のお供に、気になる1本を見つけてほしい。"
+      "title": "氷点下35度でも動く！ 1万2300mAhの巨大バッテリーを積んだスマホが登場へ",
+      "url": "https://ascii.jp/elem/000/004/465/4465268/?rss",
+      "published": "2027-01-01T09:00:00+09:00",
+      "summary": "中国のvivoは、1万2300mAhの大容量バッテリーを搭載する新型のスマホ「Y700 Pro Max」を2027年1月5日に発表する。第2世代の半固体電池技術を採用し、極寒の環境でも使えるとうたう。"
     },
     {
-      "source": "ASCII.jp AI",
-      "lang": "ja",
-      "title": "見えない光が室内の空気を安全に？ 期待集まるファーUVCの実力",
-      "url": "https://ascii.jp/elem/000/004/465/4465206/?rss",
-      "published": "2026-12-31T06:39:49+09:00",
-      "summary": "従来の殺菌用紫外線より皮膚や目を傷つけにくい「ファーUVC」のランプは、人が過ごす部屋の空気から病原体を取り除ける可能性があり、すでに製品化されている。ただ、実際の建物での効果をめぐって科学者の見方は分かれており、オゾンの発生などの懸念も残る。"
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published": "2027-01-01T04:27:58+09:00",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "published": "2027-01-01T03:30:00+09:00",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
     },
     {
       "source": "TechCrunch AI",
@@ -183,22 +199,6 @@
       "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "published": "2026-12-30T00:45:00+09:00",
       "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place"
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "published": "2026-12-29T07:30:28+09:00",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
-    },
-    {
-      "source": "TechCrunch AI",
-      "lang": "en",
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "published": "2026-12-29T06:27:00+09:00",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
     }
   ]
 }

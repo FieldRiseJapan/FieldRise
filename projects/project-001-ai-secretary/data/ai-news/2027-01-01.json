@@ -1,0 +1,204 @@
+{
+  "collected_at": "2027-01-01T10:56:17.009614+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+      "published": "2027-01-01T08:00:00+09:00",
+      "summary": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "published": "2026-12-31T12:00:00+09:00",
+      "summary": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+      "published": "2026-12-31T10:00:00+09:00",
+      "summary": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspark」のサービスごと試した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+      "published": "2026-12-31T09:23:52+09:00",
+      "summary": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+      "published": "2026-12-31T08:00:00+09:00",
+      "summary": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+      "published": "2026-12-31T08:00:00+09:00",
+      "summary": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+      "published": "2026-12-30T09:00:20+09:00",
+      "summary": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "半導体でかせぐ企業たち ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+      "published": "2026-12-30T08:00:00+09:00",
+      "summary": "AIブームを商機と捉える半導体企業たち。一方で、供給不足やデータセンター投資の減速論など警戒感も広がっている。東京エレクトロン、富士通、JSRなど半導体関連企業は、ビジネス戦略をどうねっているのか。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "6.8インチ大型スマホ「Pixel 11 Pro XL」を使い倒して、大画面ってやっぱりいい！と思った",
+      "url": "https://ascii.jp/elem/000/004/465/4465276/?rss",
+      "published": "2027-01-01T10:30:00+09:00",
+      "summary": "グーグルの最上位スマホ「Pixel 11 Pro XL」の実機レビューです。6.8型の大画面は明るく見やすく、226gの重さもすぐに慣れると評価。Tensor G6による高速なローカルAI処理や、全レンズ高画素で最大120倍ズーム対応のカメラなど、妥協のないスペックを解説します。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "これが今のスマホ界の頂点だ！ iPhoneすら相手にならない史上最高のアンドロイド",
+      "url": "https://ascii.jp/elem/000/004/465/4465275/?rss",
+      "published": "2027-01-01T10:00:00+09:00",
+      "summary": "Galaxy S26 Ultraは、性能・カメラ・AI・Sペンなどすべてが最高レベルでまとまった最上位スマホです。のぞき見防止機能など実用性も高く、価格は高額ながら長く使える1台として有力な選択肢です。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "ソフマップ初売り2027、Office搭載ノートPCが13万9980円",
+      "url": "https://ascii.jp/elem/000/004/464/4464759/?rss",
+      "published": "2027-01-01T10:00:00+09:00",
+      "summary": "ソフマップは2027年1月1日から1月11日まで「2027年新春初売りセール」を開催する。Microsoft Office搭載の15.6型ノートPC「Dell 15 DC15250 ND55-GWM3SD」を13万9980円で販売。ゲーミングPCや液晶テレビ、PCパーツなども特別価格で提供する。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "中古iPhoneやiPadがお得！ ソフマップの2027年新春セール",
+      "url": "https://ascii.jp/elem/000/004/464/4464757/?rss",
+      "published": "2027-01-01T10:00:00+09:00",
+      "summary": "ソフマップは2027年1月1日から1月11日まで、中古iPhoneやiPad、Windows PC、カメラを対象とした「新春期間限定特価」を開催。レッツノート QV9が4万6980円、第6世代iPad mini（64GB・Wi-Fi）が4万9980円、ソニー「α7R V」のボディが28万9800円で販売される。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "Switch・PS5の中古ソフト3本で5000円！ ソフマップ福袋",
+      "url": "https://ascii.jp/elem/000/004/464/4464755/?rss",
+      "published": "2027-01-01T10:00:00+09:00",
+      "summary": "ソフマップは2027年1月1日から「中古Switchソフトお楽しみ袋」と「中古PS5ソフトお楽しみ袋」を各5000円で販売する。Nintendo SwitchまたはPlayStation 5向けの中古ゲームソフトが3本入った数量限定商品で、中身は届いてからのお楽しみ。なくなり次第終了となる見込みだ。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "Galaxy Z Fold8はどんな人に向いているのか？ 買ってから後悔しないために知っておきたい最適解",
+      "url": "https://ascii.jp/elem/000/004/465/4465274/?rss",
+      "published": "2027-01-01T09:30:00+09:00",
+      "summary": "「Galaxy Z Fold8」は、電子書籍や動画が見やすい4:3のメイン画面とパスポートサイズの持ちやすさが魅力です。上位機Ultraと同じ最高峰のチップやGalaxy AIを搭載する一方、カメラは2眼でフレックスモードには非対応。コンテンツ閲覧を重視する人におすすめのモデルです。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "ライカライカライカ！ デザインも撮影モードもライカ、究極カメラスマホはやっぱりこれな",
+      "url": "https://ascii.jp/elem/000/004/465/4465273/?rss",
+      "published": "2027-01-01T09:00:00+09:00",
+      "summary": "シャオミとライカが完全融合した究極のカメラスマホ「Leica Leitzphone」のレビューです。憧れのライカデザインや本格的な撮影モード、最高峰のスマホ性能が魅力。約25万円でFeliCa非対応と尖っていますが、写真を愛する人には価格以上の価値がある至高の1台です。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "氷点下35度でも動く！ 1万2300mAhの巨大バッテリーを積んだスマホが登場へ",
+      "url": "https://ascii.jp/elem/000/004/465/4465268/?rss",
+      "published": "2027-01-01T09:00:00+09:00",
+      "summary": "中国のvivoは、1万2300mAhの大容量バッテリーを搭載する新型のスマホ「Y700 Pro Max」を2027年1月5日に発表する。第2世代の半固体電池技術を採用し、極寒の環境でも使えるとうたう。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published": "2027-01-01T04:27:58+09:00",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "published": "2027-01-01T03:30:00+09:00",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "published": "2026-12-31T00:27:00+09:00",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "published": "2026-12-30T09:02:26+09:00",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "published": "2026-12-30T08:23:56+09:00",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published": "2026-12-30T05:15:00+09:00",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "published": "2026-12-30T01:05:00+09:00",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "published": "2026-12-30T00:45:00+09:00",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place"
+    }
+  ]
+}
