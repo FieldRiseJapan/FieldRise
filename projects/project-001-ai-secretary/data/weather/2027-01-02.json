@@ -1,0 +1,72 @@
+{
+  "location": "香川県まんのう町",
+  "latitude": 34.19,
+  "longitude": 133.83,
+  "collected_at": "2027-01-02T11:01:16.703873+09:00",
+  "source": "Open-Meteo (https://open-meteo.com/)",
+  "forecast": [
+    {
+      "date": "2027-01-02",
+      "weather": "曇り",
+      "temp_max_c": 5.1,
+      "temp_min_c": 1.9,
+      "precipitation_mm": 0.0,
+      "precipitation_probability_pct": 29,
+      "wind_max_kmh": 21.6
+    },
+    {
+      "date": "2027-01-03",
+      "weather": "一部曇り",
+      "temp_max_c": 4.6,
+      "temp_min_c": 2.4,
+      "precipitation_mm": 0.0,
+      "precipitation_probability_pct": 8,
+      "wind_max_kmh": 17.1
+    },
+    {
+      "date": "2027-01-04",
+      "weather": "雨（弱）",
+      "temp_max_c": 8.9,
+      "temp_min_c": 0.3,
+      "precipitation_mm": 5.0,
+      "precipitation_probability_pct": 76,
+      "wind_max_kmh": 10.1
+    },
+    {
+      "date": "2027-01-05",
+      "weather": "雨",
+      "temp_max_c": 7.2,
+      "temp_min_c": 2.3,
+      "precipitation_mm": 5.95,
+      "precipitation_probability_pct": 53,
+      "wind_max_kmh": 19.4
+    },
+    {
+      "date": "2027-01-06",
+      "weather": "霧雨（弱）",
+      "temp_max_c": 7.3,
+      "temp_min_c": 0.2,
+      "precipitation_mm": 0.8,
+      "precipitation_probability_pct": 38,
+      "wind_max_kmh": 20.7
+    },
+    {
+      "date": "2027-01-07",
+      "weather": "にわか雪（弱）",
+      "temp_max_c": 6.1,
+      "temp_min_c": -0.9,
+      "precipitation_mm": 6.6,
+      "precipitation_probability_pct": 53,
+      "wind_max_kmh": 36.5
+    },
+    {
+      "date": "2027-01-08",
+      "weather": "にわか雪（弱）",
+      "temp_max_c": 6.1,
+      "temp_min_c": -1.7,
+      "precipitation_mm": 0.7,
+      "precipitation_probability_pct": 24,
+      "wind_max_kmh": 14.8
+    }
+  ]
+}

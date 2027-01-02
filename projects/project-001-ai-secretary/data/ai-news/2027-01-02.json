@@ -1,0 +1,204 @@
+{
+  "collected_at": "2027-01-02T11:01:16.978747+09:00",
+  "total_items": 24,
+  "errors": [
+    {
+      "source": "VentureBeat AI",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "items": [
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+      "published": "2027-01-02T08:00:00+09:00",
+      "summary": "ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+      "published": "2027-01-02T05:00:00+09:00",
+      "summary": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+      "published": "2027-01-01T08:00:00+09:00",
+      "summary": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "published": "2026-12-31T12:00:00+09:00",
+      "summary": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+      "published": "2026-12-31T10:00:00+09:00",
+      "summary": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspark」のサービスごと試した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+      "published": "2026-12-31T09:23:52+09:00",
+      "summary": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+      "published": "2026-12-31T08:00:00+09:00",
+      "summary": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "lang": "ja",
+      "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+      "published": "2026-12-31T08:00:00+09:00",
+      "summary": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "ローカルAI環境がすぐ手に入る！ RTX Sparkの実力を14のベンチマークで測定特集",
+      "url": "https://ascii.jp/elem/000/004/465/4465363/?rss",
+      "published": "2027-01-02T10:00:00+09:00",
+      "summary": "120B級のAIモデルすらローカルで動作する“ゲームチェンジャー”として登場したNVIDIAのRTX Spark。見た目は普通のノートPCなのにローカルAI環境という注目アーキテクチャのAI処理性能と実力をベンチマークテストで詳しくチェックする。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "中国、スマホ補助金を廃止 最大1万2000円の“実質値上げ”に？",
+      "url": "https://ascii.jp/elem/000/004/465/4465360/?rss",
+      "published": "2027-01-02T09:00:00+09:00",
+      "summary": "中国は2027年、新エネルギー車の購入補助を拡充。下取りや廃車なしでも最大約32万円を補助する。一方スマホやタブレットは国の補助対象から外れ、スマホの購入負担は最大約1万2000円増える可能性がある。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "クルマの「何でもタッチパネル」に待った 中国が物理ボタンを義務化",
+      "url": "https://ascii.jp/elem/000/004/465/4465357/?rss",
+      "published": "2027-01-02T09:00:00+09:00",
+      "summary": "中国はウインカーやシフト、ワイパーなど9つの重要機能に車載画面から独立した物理的な操作装置を義務付ける。新たに型式認証を申請する車種は2028年7月から、認証済みの車種は2029年1月から対象となる。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "トップ営業の提案力を、営業組織全体に。顧客ごとに最適な提案内容を導出するAIエージェントをリリース",
+      "url": "https://ascii.jp/elem/000/004/465/4465366/?rss",
+      "published": "2027-01-01T23:11:46+09:00",
+      "summary": "トップ営業の提案力を、営業組織全体に。顧客ごとに最適な提案内容を導出するAIエージェントをリリース"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "もうデジカメでいいのでは？ ファーウェイ、約60万円のカメラ付き折りたたみスマホ",
+      "url": "https://ascii.jp/elem/000/004/465/4465359/?rss",
+      "published": "2027-01-01T19:00:00+09:00",
+      "summary": "ファーウェイは、折りたたみスマホ「Mate X8」と外付けカメラ「睿影 Z10」のセットを中国で発売した。価格は約59万5000円。カメラは1型撮像センサーを搭載し、光学10倍の連続ズームに対応する。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "中国車、米国で15年間ほぼ販売できず トランプ大統領が法案に署名",
+      "url": "https://ascii.jp/elem/000/004/465/4465356/?rss",
+      "published": "2027-01-01T19:00:00+09:00",
+      "summary": "米国で中国車の輸入や販売などを原則禁止する法律が成立した。車載機器を通じたデータ流出への懸念が背景にあり、禁止期間は成立から原則15年間。米商務長官が安全保障上必要と判断すれば、5年単位で延長できる。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "須賀美月と松下ひめのが初参加！ 2026年最後の「コスマップ撮影会 vol.32」開催",
+      "url": "https://ascii.jp/elem/000/004/465/4465168/?rss",
+      "published": "2027-01-01T19:00:00+09:00",
+      "summary": "ソフマップAKIBA アミューズメント館のトークイベント「コスマップ撮影会 vol.32」が12月21日に開催され、奥寺テーラさん、愛Risさん、イノリエマさん、うなぁさん、須賀美月さん、夏夢うららさん、松下ひめのさん、みうちゃんの8人が登場した。"
+    },
+    {
+      "source": "ASCII.jp AI",
+      "lang": "ja",
+      "title": "埼玉県川越市からJリーグを目指す「COEDO KAWAGOE F.C」、2027シーズンユニフォームは川越市鳥「雁(かり)」がテーマ。「共翔(きょうしょう)」で川越市と共にJFL昇格へ",
+      "url": "https://ascii.jp/elem/000/004/465/4465367/?rss",
+      "published": "2027-01-01T18:00:00+09:00",
+      "summary": "埼玉県川越市からJリーグを目指す「COEDO KAWAGOE F.C」、2027シーズンユニフォームは川越市鳥「雁(かり)」がテーマ。「共翔(きょうしょう)」で川越市と共にJFL昇格へ"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "published": "2027-01-02T03:00:00+09:00",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you"
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published": "2027-01-01T04:27:58+09:00",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "published": "2027-01-01T03:30:00+09:00",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "published": "2026-12-31T00:27:00+09:00",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "published": "2026-12-30T09:02:26+09:00",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "published": "2026-12-30T08:23:56+09:00",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published": "2026-12-30T05:15:00+09:00",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
+    },
+    {
+      "source": "TechCrunch AI",
+      "lang": "en",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "published": "2026-12-30T01:05:00+09:00",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+    }
+  ]
+}
